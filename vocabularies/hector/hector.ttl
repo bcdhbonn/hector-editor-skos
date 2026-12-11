@@ -20583,12 +20583,6 @@ ha:concept_20f934ba a skos:Concept ;
     skos:prefLabel "Verona-Maler"@de,
         "Verona Painter"@en .
 
-ha:concept_20fb0cda a skos:Concept ;
-    skos:broader ha:concept_02c98a2e ;
-    skos:inScheme hector:scheme ;
-    skos:prefLabel "Nische"@de,
-        "Niche"@en .
-
 ha:concept_21228013 a skos:Concept ;
     skos:broader ha:concept_e48c4701 ;
     skos:inScheme hector:scheme ;
@@ -50067,33 +50061,6 @@ ha:concept_lvr_0af852f7 a skos:Concept ;
     skos:prefLabel "Radiokarbonprobe"@de,
         "radiocarbon sample"@en .
 
-ha:concept_lvr_0b0ab948 a skos:Concept ;
-    skos:altLabel "Brennofen"@de ;
-    skos:broader ha:concept_lvr_23a4c8bb ;
-    skos:definition "Backtechnik"@de,
-        "enclosed chamber for heating other objects, often used to prepare food, finish ceramics, and purify substances"@en ;
-    skos:exactMatch <http://vocab.getty.edu/aat/300003650>,
-        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/concept_f9fe1448>,
-        <http://www.wikidata.org/entity/Q36539>,
-        <https://d-nb.info/gnd/4004148-7> ;
-    skos:inScheme hector:scheme ;
-    skos:prefLabel "الفرن"@ar,
-        "forn"@ca,
-        "ovn"@da,
-        "Ofen"@de,
-        "Φούρνος"@el,
-        "oven"@en,
-        "horno"@es,
-        "four"@fr,
-        "forno"@it,
-        "オーブン"@ja,
-        "oven"@nl,
-        "piekarnik"@pl,
-        "forno"@pt,
-        "ugn"@sv,
-        "Fırın"@tr,
-        "烤爐"@zh .
-
 ha:concept_lvr_0b2833b0 a skos:Concept ;
     skos:broader ha:concept_lvr_759a4771 ;
     skos:exactMatch <http://lvr.vocnet.org/wnk/wk020071>,
@@ -52854,7 +52821,7 @@ ha:concept_lvr_4054c1e4 a skos:Concept ;
         "pump"@en .
 
 ha:concept_lvr_4059be6e a skos:Concept ;
-    skos:broader ha:concept_lvr_e2b68b4f ;
+    skos:broader ha:concept_ede4a1b9 ;
     skos:definition "Ein Höhlenheiligtum ist ein Naturheiligtum, in dessen Umgebung kultische Handlungen, verbunden mit Höhlen, vollzogen werden."@de ;
     skos:exactMatch <http://lvr.vocnet.org/wnk/wk004150>,
         <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/concept_c27ba113> ;
@@ -57004,7 +56971,7 @@ ha:concept_lvr_8d6234cb a skos:Concept ;
         "plaster"@en .
 
 ha:concept_lvr_8dc5ced5 a skos:Concept ;
-    skos:broader ha:concept_lvr_e2b68b4f ;
+    skos:broader ha:concept_lvr_0b0ab948 ;
     skos:exactMatch <http://lvr.vocnet.org/wnk/wk008507>,
         <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/concept_9c22162e> ;
     skos:inScheme hector:scheme ;
@@ -57198,14 +57165,6 @@ ha:concept_lvr_917df77a a skos:Concept ;
     skos:inScheme hector:scheme ;
     skos:prefLabel "Mühlengraben"@de,
         "mill race"@en .
-
-ha:concept_lvr_91acb825 a skos:Concept ;
-    skos:broader ha:concept_lvr_e2b68b4f ;
-    skos:editorialNote "Benutzt in Kombination mit den jeweiligen Grabtyp"@de ;
-    skos:exactMatch <http://lvr.vocnet.org/wnk/wk013757>,
-        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/concept_3a4b4aa2> ;
-    skos:inScheme hector:scheme ;
-    skos:prefLabel "Beigabennische"@de .
 
 ha:concept_lvr_920ef04a a skos:Concept ;
     skos:altLabel "Lesefund"@de ;
@@ -60122,7 +60081,7 @@ ha:concept_lvr_ce234dba a skos:Concept ;
         "grenade"@en .
 
 ha:concept_lvr_ce31e19d a skos:Concept ;
-    skos:broader ha:concept_lvr_e2b68b4f ;
+    skos:broader ha:concept_02c98a2e ;
     skos:definition "Ein Fußboden ist ein Bauteil, der einen Raum als begehbare Fläche nach unten hin begrenzt."@de ;
     skos:exactMatch <http://d-nb.info/gnd/4018987-9>,
         <http://lvr.vocnet.org/wnk/wk004135>,
@@ -64044,6 +64003,13 @@ ha:concept_20e7405e a skos:Concept ;
     skos:inScheme hector:scheme ;
     skos:prefLabel "Heraklesfeld"@de,
         "Field of Heracles"@en .
+
+ha:concept_20fb0cda a skos:Concept ;
+    skos:broader ha:concept_02c98a2e ;
+    skos:inScheme hector:scheme ;
+    skos:narrower ha:concept_lvr_91acb825 ;
+    skos:prefLabel "Nische"@de,
+        "Niche"@en .
 
 ha:concept_20ff56cb a skos:Concept ;
     skos:broader ha:concept_7edf4b2d,
@@ -70145,6 +70111,34 @@ ha:concept_fff475b9 a skos:Concept ;
     skos:inScheme hector:scheme ;
     skos:prefLabel "Thymötes"@de .
 
+ha:concept_lvr_0b0ab948 a skos:Concept ;
+    skos:altLabel "Brennofen"@de ;
+    skos:broader ha:concept_lvr_23a4c8bb ;
+    skos:definition "Backtechnik"@de,
+        "enclosed chamber for heating other objects, often used to prepare food, finish ceramics, and purify substances"@en ;
+    skos:exactMatch <http://vocab.getty.edu/aat/300003650>,
+        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/concept_f9fe1448>,
+        <http://www.wikidata.org/entity/Q36539>,
+        <https://d-nb.info/gnd/4004148-7> ;
+    skos:inScheme hector:scheme ;
+    skos:narrower ha:concept_lvr_8dc5ced5 ;
+    skos:prefLabel "الفرن"@ar,
+        "forn"@ca,
+        "ovn"@da,
+        "Ofen"@de,
+        "Φούρνος"@el,
+        "oven"@en,
+        "horno"@es,
+        "four"@fr,
+        "forno"@it,
+        "オーブン"@ja,
+        "oven"@nl,
+        "piekarnik"@pl,
+        "forno"@pt,
+        "ugn"@sv,
+        "Fırın"@tr,
+        "烤爐"@zh .
+
 ha:concept_lvr_12621596 a skos:Concept ;
     skos:altLabel "Kochtöpfe"@de ;
     skos:broader ha:concept_lvr_9e45ec1b ;
@@ -70278,6 +70272,15 @@ ha:concept_lvr_849fc8a4 a skos:Concept ;
     skos:inScheme hector:scheme ;
     skos:narrower ha:concept_lvr_b48a6ad8 ;
     skos:prefLabel "Gefäß und Behältnis"@de .
+
+ha:concept_lvr_91acb825 a skos:Concept ;
+    skos:broader ha:concept_20fb0cda,
+        ha:concept_d33a8f22 ;
+    skos:editorialNote "Benutzt in Kombination mit den jeweiligen Grabtyp"@de ;
+    skos:exactMatch <http://lvr.vocnet.org/wnk/wk013757>,
+        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/concept_3a4b4aa2> ;
+    skos:inScheme hector:scheme ;
+    skos:prefLabel "Beigabennische"@de .
 
 ha:concept_lvr_9e45ec1b a skos:Concept ;
     skos:broader ha:concept_lvr_759a4771 ;
@@ -75147,18 +75150,6 @@ ha:concept_ed89d92e a skos:Concept ;
     skos:prefLabel "Önone"@de,
         "Onone"@en .
 
-ha:concept_ede4a1b9 a skos:Concept ;
-    skos:broader ha:concept_587ea243 ;
-    skos:definition "Ort, Gebäude, Gegenstand o. ä. von zentraler religiöser Bedeutung"@de,
-        "Sacred or safe place, often revered, protected and/or preserved. Includes buildings, places of refuge, reservations, and other areas often associated with worship, protection, and/or safety."@en,
-        "luogo considerato sacro"@it ;
-    skos:inScheme hector:scheme ;
-    skos:narrower ha:concept_45366647,
-        ha:concept_cb4bb4ef ;
-    skos:prefLabel "Heiligtum"@de,
-        "Sanctuary"@en,
-        "santuario"@it .
-
 ha:concept_eee2c591 a skos:Concept ;
     skos:broader ha:concept_32ca5e5b,
         ha:concept_a1d36f40,
@@ -78281,6 +78272,19 @@ ha:concept_e6f80a5c a skos:Concept ;
         ha:concept_c12bd3ac ;
     skos:prefLabel "Miniaturgefäße"@de,
         "Miniature vessels"@en .
+
+ha:concept_ede4a1b9 a skos:Concept ;
+    skos:broader ha:concept_587ea243 ;
+    skos:definition "Ort, Gebäude, Gegenstand o. ä. von zentraler religiöser Bedeutung"@de,
+        "Sacred or safe place, often revered, protected and/or preserved. Includes buildings, places of refuge, reservations, and other areas often associated with worship, protection, and/or safety."@en,
+        "luogo considerato sacro"@it ;
+    skos:inScheme hector:scheme ;
+    skos:narrower ha:concept_45366647,
+        ha:concept_cb4bb4ef,
+        ha:concept_lvr_4059be6e ;
+    skos:prefLabel "Heiligtum"@de,
+        "Sanctuary"@en,
+        "santuario"@it .
 
 ha:concept_f0e7278c a skos:Concept ;
     skos:broader ha:concept_077cd1b6,
@@ -82392,6 +82396,22 @@ ha:concept_f5aa98c5 a skos:Concept ;
     skos:prefLabel "Freier"@de,
         "Suitor"@en .
 
+ha:concept_lvr_e2b68b4f a skos:Concept ;
+    skos:broader ha:facet_archaeological_features ;
+    skos:definition "Natürliche Befunde, Sedimente, Bodenhorizonte und Geomorphologie."@de ;
+    skos:exactMatch <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/concept_9527f17d> ;
+    skos:inScheme hector:scheme ;
+    skos:narrower ha:concept_lvr_14ec21e7,
+        ha:concept_lvr_1b2f7d93,
+        ha:concept_lvr_45f57d52,
+        ha:concept_lvr_70e96f3d,
+        ha:concept_lvr_b4149316,
+        ha:concept_lvr_c5d9faf6,
+        ha:concept_lvr_c79c7b49,
+        ha:concept_lvr_da1c112b,
+        ha:concept_lvr_dcb554f3 ;
+    skos:prefLabel "Geologie, Stratigraphie und Naturform"@de .
+
 ha:concept_lvr_f6ff9ef2 a skos:Concept ;
     skos:broader ha:concept_98867cf5 ;
     skos:definition "Objekte des Kultes, der Religion, Votive und Bestattungsausstattung."@de ;
@@ -84057,26 +84077,6 @@ ha:concept_lvr_8a790e76 a skos:Concept ;
         ha:concept_lvr_fd965c45,
         ha:concept_lvr_fea856a2 ;
     skos:prefLabel "Römische Keramik"@de .
-
-ha:concept_lvr_e2b68b4f a skos:Concept ;
-    skos:broader ha:facet_archaeological_features ;
-    skos:definition "Natürliche Befunde, Sedimente, Bodenhorizonte und Geomorphologie."@de ;
-    skos:exactMatch <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/concept_9527f17d> ;
-    skos:inScheme hector:scheme ;
-    skos:narrower ha:concept_lvr_14ec21e7,
-        ha:concept_lvr_1b2f7d93,
-        ha:concept_lvr_4059be6e,
-        ha:concept_lvr_45f57d52,
-        ha:concept_lvr_70e96f3d,
-        ha:concept_lvr_8dc5ced5,
-        ha:concept_lvr_91acb825,
-        ha:concept_lvr_b4149316,
-        ha:concept_lvr_c5d9faf6,
-        ha:concept_lvr_c79c7b49,
-        ha:concept_lvr_ce31e19d,
-        ha:concept_lvr_da1c112b,
-        ha:concept_lvr_dcb554f3 ;
-    skos:prefLabel "Geologie, Stratigraphie und Naturform"@de .
 
 ha:facet_archaeological_features a skos:Concept ;
     skos:broader ha:concept_aeb4b812 ;
@@ -86168,50 +86168,6 @@ ha:concept_cf3b7189 a skos:Concept ;
     skos:prefLabel "Riesen und Ungeheuer"@de,
         "Giants and monsters"@en .
 
-ha:concept_d33a8f22 a skos:Concept ;
-    skos:altLabel "Bestattung"@de ;
-    skos:broader ha:concept_710a9c67 ;
-    skos:definition "Ein Grab ist ein Bauwerk, das der Aufnahme verstorbener Lebewesen dient."@de,
-        "Für eine Beerdigung genutzter Aushub der Erde. Für Konstruktionen die über oder um die Grabstätte errichtet sind, ist \"Gruft\" zu verwenden."@de,
-        "Excavations in the earth used for burial of a deceased human, sometimes of animals; for constructions raised over or around burial sites, use \"tombs.\""@en ;
-    skos:exactMatch <http://lvr.vocnet.org/wnk/wk002725>,
-        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/concept_a23e2bba> ;
-    skos:inScheme hector:scheme ;
-    skos:narrower ha:concept_4b107d78,
-        ha:concept_4b3b7736,
-        ha:concept_c97ec1e6,
-        ha:concept_fa1b7415,
-        ha:concept_lvr_112c8eea,
-        ha:concept_lvr_14d6961b,
-        ha:concept_lvr_211cbc30,
-        ha:concept_lvr_23b048b3,
-        ha:concept_lvr_23b8e396,
-        ha:concept_lvr_33ee6f61,
-        ha:concept_lvr_35269166,
-        ha:concept_lvr_3693f22b,
-        ha:concept_lvr_3bf97771,
-        ha:concept_lvr_3f28b4c5,
-        ha:concept_lvr_426593dd,
-        ha:concept_lvr_53b4ae98,
-        ha:concept_lvr_583d556e,
-        ha:concept_lvr_6c7756f9,
-        ha:concept_lvr_7115785f,
-        ha:concept_lvr_8ba9d89c,
-        ha:concept_lvr_9bb3b1b2,
-        ha:concept_lvr_a1c6377e,
-        ha:concept_lvr_aa5a1808,
-        ha:concept_lvr_b435d83d,
-        ha:concept_lvr_b57ac3dc,
-        ha:concept_lvr_bd9ab1e0,
-        ha:concept_lvr_eec8717a,
-        ha:concept_lvr_f0ffdb5c,
-        ha:concept_lvr_f5c6679c,
-        ha:concept_lvr_ff5a4711 ;
-    skos:prefLabel "Grab"@de,
-        "Grave"@en,
-        "tombe terragne"@it ;
-    skos:scopeNote "Das Grab kann sowohl unter der Erde als auch über der Erde errichtet werden. In verschiedenen Kulturen werden den Toten auch Gegenstände beigegeben."@de .
-
 ha:concept_1e5184ac a skos:Concept ;
     skos:altLabel "Illyrien"@de,
         "illyrisch"@de ;
@@ -86384,6 +86340,51 @@ ha:concept_b7afb252 a skos:Concept ;
     skos:prefLabel "Ödipus-Sage"@de,
         "Oedipus legend"@en .
 
+ha:concept_d33a8f22 a skos:Concept ;
+    skos:altLabel "Bestattung"@de ;
+    skos:broader ha:concept_710a9c67 ;
+    skos:definition "Ein Grab ist ein Bauwerk, das der Aufnahme verstorbener Lebewesen dient."@de,
+        "Für eine Beerdigung genutzter Aushub der Erde. Für Konstruktionen die über oder um die Grabstätte errichtet sind, ist \"Gruft\" zu verwenden."@de,
+        "Excavations in the earth used for burial of a deceased human, sometimes of animals; for constructions raised over or around burial sites, use \"tombs.\""@en ;
+    skos:exactMatch <http://lvr.vocnet.org/wnk/wk002725>,
+        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/concept_a23e2bba> ;
+    skos:inScheme hector:scheme ;
+    skos:narrower ha:concept_4b107d78,
+        ha:concept_4b3b7736,
+        ha:concept_c97ec1e6,
+        ha:concept_fa1b7415,
+        ha:concept_lvr_112c8eea,
+        ha:concept_lvr_14d6961b,
+        ha:concept_lvr_211cbc30,
+        ha:concept_lvr_23b048b3,
+        ha:concept_lvr_23b8e396,
+        ha:concept_lvr_33ee6f61,
+        ha:concept_lvr_35269166,
+        ha:concept_lvr_3693f22b,
+        ha:concept_lvr_3bf97771,
+        ha:concept_lvr_3f28b4c5,
+        ha:concept_lvr_426593dd,
+        ha:concept_lvr_53b4ae98,
+        ha:concept_lvr_583d556e,
+        ha:concept_lvr_6c7756f9,
+        ha:concept_lvr_7115785f,
+        ha:concept_lvr_8ba9d89c,
+        ha:concept_lvr_91acb825,
+        ha:concept_lvr_9bb3b1b2,
+        ha:concept_lvr_a1c6377e,
+        ha:concept_lvr_aa5a1808,
+        ha:concept_lvr_b435d83d,
+        ha:concept_lvr_b57ac3dc,
+        ha:concept_lvr_bd9ab1e0,
+        ha:concept_lvr_eec8717a,
+        ha:concept_lvr_f0ffdb5c,
+        ha:concept_lvr_f5c6679c,
+        ha:concept_lvr_ff5a4711 ;
+    skos:prefLabel "Grab"@de,
+        "Grave"@en,
+        "tombe terragne"@it ;
+    skos:scopeNote "Das Grab kann sowohl unter der Erde als auch über der Erde errichtet werden. In verschiedenen Kulturen werden den Toten auch Gegenstände beigegeben."@de .
+
 ha:concept_02c98a2e a skos:Concept ;
     skos:broader ha:concept_6012dfee ;
     skos:inScheme hector:scheme ;
@@ -86419,7 +86420,8 @@ ha:concept_02c98a2e a skos:Concept ;
         ha:concept_ec5847fa,
         ha:concept_f368b8d6,
         ha:concept_f5957897,
-        ha:concept_lvr_c34a4649 ;
+        ha:concept_lvr_c34a4649,
+        ha:concept_lvr_ce31e19d ;
     skos:prefLabel "Architekturteil"@de,
         "Architectural part"@en .
 
