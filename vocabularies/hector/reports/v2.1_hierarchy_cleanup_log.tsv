@@ -1,0 +1,352 @@
+concept	old_parents	new_parents
+Aschenkiste	DUPLIKAT concept_lvr_6b7765dd	-> ersetzt durch concept_lvr_b38c869e
+Balken (Bauteil)	DUPLIKAT concept_lvr_a1285457	-> ersetzt durch concept_lvr_726e0b7b
+Flugzeug	DUPLIKAT concept_lvr_5eb83e0a	-> ersetzt durch concept_lvr_a3dbc20d
+Fund (Objekt)	DUPLIKAT concept_lvr_5c046016	-> ersetzt durch concept_lvr_62a6aaa8
+Fußboden	DUPLIKAT concept_lvr_929e4797	-> ersetzt durch concept_lvr_ce31e19d
+Fußbodenmosaik	DUPLIKAT concept_lvr_7ca91462	-> ersetzt durch concept_lvr_b9b8016a
+Gewölbe (Bauteil)	DUPLIKAT concept_lvr_3b44756d	-> ersetzt durch concept_lvr_4126fa58
+Glasofen	DUPLIKAT concept_lvr_3e58cfca	-> ersetzt durch concept_lvr_5917763e
+Grenzstein	DUPLIKAT concept_lvr_a12439e0	-> ersetzt durch concept_lvr_6359c916
+Hypokaustum	DUPLIKAT concept_lvr_f652e09e	-> ersetzt durch concept_lvr_bb1d9135
+Meilenstein (Entfernungsanzeiger)	DUPLIKAT concept_lvr_285c22ee	-> ersetzt durch concept_lvr_68ac4503
+Natur	DUPLIKAT concept_lvr_cfb45469	-> ersetzt durch concept_lvr_979920be
+Pfosten	DUPLIKAT concept_lvr_f3519c16	-> ersetzt durch concept_lvr_74ef5ca8
+Praetorium	DUPLIKAT concept_lvr_81893c32	-> ersetzt durch concept_lvr_45b8cd70
+Schiff (Wasserfahrzeug)	DUPLIKAT concept_lvr_757f18ed	-> ersetzt durch concept_lvr_8fdb870f
+Schmelzofen	DUPLIKAT concept_lvr_bb456a57	-> ersetzt durch concept_lvr_06ce4bfb
+Skelett (Körperbestandteil)	DUPLIKAT concept_lvr_d807286c	-> ersetzt durch concept_lvr_a5d18359
+Töpferofen	DUPLIKAT concept_lvr_68a3a70e	-> ersetzt durch concept_lvr_6a280048
+Türschwelle	DUPLIKAT concept_lvr_0e6e888f	-> ersetzt durch concept_lvr_d60226da
+Wand (Architektur)	DUPLIKAT concept_lvr_5e370ecc	-> ersetzt durch concept_lvr_b6bc715a
+Backofen	Produktion und Handwerk	Ofen
+Einkammerofen	Produktion und Handwerk	Ofen
+Feldbrandofen	Produktion und Handwerk	Ofen
+Fritteofen	Produktion und Handwerk	Ofen
+Glasofen	Produktion und Handwerk	Ofen
+Hafenofen	Produktion und Handwerk	Ofen
+Hochofen	Produktion und Handwerk	Ofen
+Irdenwareofen	Produktion und Handwerk	Ofen
+Kalkofen	Produktion und Handwerk	Ofen
+Kühlofen	Produktion und Handwerk	Ofen
+Liegender Ofen	Produktion und Handwerk	Ofen
+Muffelofen	Produktion und Handwerk	Ofen
+Pechofen	Produktion und Handwerk	Ofen
+Rennofen	Produktion und Handwerk	Ofen
+Ringofen	Produktion und Handwerk	Ofen
+Räucherofen	Produktion und Handwerk	Ofen
+Schmelzofen	Produktion und Handwerk	Ofen
+Stehender Ofen	Produktion und Handwerk	Ofen
+Steinzeugofen	Produktion und Handwerk	Ofen
+Stückofen	Produktion und Handwerk	Ofen
+Töpferofen	Produktion und Handwerk	Ofen
+Ziegelofen	Produktion und Handwerk	Ofen
+Brennraum	Produktion und Handwerk	Ofenteil
+Brennraumboden	Ofen	Ofenteil
+Ofenfeuerung	Produktion und Handwerk	Ofenteil
+Ofenkuppel	Produktion und Handwerk	Ofenteil
+Ofenrost	Produktion und Handwerk	Ofenteil
+Ofenwandung	Produktion und Handwerk	Ofenteil
+Ofenzunge	Produktion und Handwerk	Ofenteil
+Mittelzunge	Produktion und Handwerk	Ofenteil
+Mittelständer	Produktion und Handwerk	Ofenteil
+Ständerwand	Produktion und Handwerk	Ofenteil
+Abzugsloch	Produktion und Handwerk	Ofenteil
+Zug	Produktion und Handwerk	Ofenteil
+Ärmchen	Produktion und Handwerk	Ofenteil
+Feuerungsraum	Siedlung und Architektur	Ofenteil
+Feuerungstür	Siedlung und Architektur	Ofenteil
+Feuerungskanal	Wasserbau und Hydrostruktur	Ofenteil
+Schürmündung	Siedlung und Architektur	Ofenteil
+Lochtenne	Siedlung und Architektur	Ofenteil
+Schlitztenne	Siedlung und Architektur	Ofenteil
+Ofenkachel	Werkzeug und Gerät	Ofenteil
+Ofensau	Werkzeug und Gerät	Produktionsabfall
+Brennhilfe	Werkzeug und Gerät	Töpfereigerät
+Heizanlage	Werkzeug und Gerät	Bau- und Architekturelement
+Balken (Bauteil)	Siedlung und Architektur	Bau- und Architekturelement
+Balkenkopf	Werkzeug und Gerät	Bau- und Architekturelement
+Baukeramik	Werkzeug und Gerät	Bau- und Architekturelement
+Bauornament	Werkzeug und Gerät	Bau- und Architekturelement
+Baustein	Werkzeug und Gerät	Bau- und Architekturelement
+Bauteil	Werkzeug und Gerät	Bau- und Architekturelement
+Bleiverglasung	Werkzeug und Gerät	Bau- und Architekturelement
+Bodenplatte	Werkzeug und Gerät	Bau- und Architekturelement
+Pfahl	Werkzeug und Gerät	Bau- und Architekturelement
+Pfahlschuh	Werkzeug und Gerät	Bau- und Architekturelement
+Pfosten	Siedlung und Architektur	Bau- und Architekturelement
+Putz	Werkzeug und Gerät	Bau- und Architekturelement
+Wandputz	Werkzeug und Gerät	Bau- und Architekturelement
+Schlussstein	Werkzeug und Gerät	Bau- und Architekturelement
+Ausfachung	Siedlung und Architektur	Bau- und Architekturelement
+Schwelle	Siedlung und Architektur	Bau- und Architekturelement
+Hypokaustum	Produktion und Handwerk	Heizanlage
+Fußbodenheizung	Siedlung und Architektur	Heizanlage
+Praefurnium	Siedlung und Architektur	Heizanlage
+Suspensura	Siedlung und Architektur	Heizanlage
+Tubulus	Werkzeug und Gerät	Heizanlage
+Hypokaustziegel	Bau- und Architekturelement	Heizanlage
+Hypokaustziegelplatte	Bau- und Architekturelement	Heizanlage
+Gewölbe (Bauteil)	Siedlung und Architektur	Architekturteil
+Basis	Werkzeug und Gerät	Stütze
+Treppenstufe	Werkzeug und Gerät	Treppe
+Treppengeländer	Werkzeug und Gerät	Treppe
+Meilenstein (Entfernungsanzeiger)	Siedlung und Architektur	Infrastruktur und Verkehr
+Grenzstein	Siedlung und Architektur	Infrastruktur und Verkehr
+Flughafen	Wasserbau und Hydrostruktur	Infrastruktur und Verkehr
+Leitungsrohr	Werkzeug und Gerät	Wasserbau und Hydrostruktur
+Wasserrohr	Werkzeug und Gerät	Wasserbau und Hydrostruktur
+Färberei	Wasserbau und Hydrostruktur	Produktion und Handwerk
+Schleiferei	Wasserbau und Hydrostruktur	Produktion und Handwerk
+Hof	Wasserbau und Hydrostruktur	Siedlung und Architektur
+Schlachtplatz	Wasserbau und Hydrostruktur	Siedlung und Architektur
+Feldbegrenzung	Wasserbau und Hydrostruktur	Landwirtschaft und Flurstruktur
+Plagge	Wasserbau und Hydrostruktur	Landwirtschaft und Flurstruktur
+Natur	Siedlung und Architektur	Geologie, Stratigraphie und Naturform
+Geofakt	Werkzeug und Gerät	Geologie, Stratigraphie und Naturform
+Geröll	Werkzeug und Gerät	Geologie, Stratigraphie und Naturform
+Maasei	Werkzeug und Gerät	Geologie, Stratigraphie und Naturform
+Flusskies	Wasserbau und Hydrostruktur	Geologie, Stratigraphie und Naturform
+Fossillagerstätte	Siedlung und Architektur	Geologie, Stratigraphie und Naturform
+Fließgewässer	Siedlung und Architektur	Geologie, Stratigraphie und Naturform
+Bioturbation	Siedlung und Architektur	Geologie, Stratigraphie und Naturform
+Tierbau	Siedlung und Architektur	Geologie, Stratigraphie und Naturform
+Baumstandspur	Siedlung und Architektur	Geologie, Stratigraphie und Naturform
+Schwarzerderelikt	Siedlung und Architektur	Geologie, Stratigraphie und Naturform
+Schicht	Siedlung und Architektur	Geologie, Stratigraphie und Naturform
+Layerinterface	Siedlung und Architektur	Geologie, Stratigraphie und Naturform
+Fund (Objekt)	Werkzeug und Gerät	Fundarten & Fundkontexte
+Einzelfund	Siedlung und Architektur	Fundarten & Fundkontexte
+Oberflächenfund	Siedlung und Architektur	Fundarten & Fundkontexte
+Münzschatzfund	Siedlung und Architektur	Fundarten & Fundkontexte
+Opferfund	Siedlung und Architektur	Fundarten & Fundkontexte
+Probe	Werkzeug und Gerät	Fundarten & Fundkontexte
+Scherbe	Werkzeug und Gerät	Fundarten & Fundkontexte
+Trümmer	Werkzeug und Gerät	Fundarten & Fundkontexte
+unbekannt	Werkzeug und Gerät	Fundarten & Fundkontexte
+Bodenprobe	Werkzeug und Gerät	Probe
+Dendroprobe	Werkzeug und Gerät	Probe
+Materialprobe	Werkzeug und Gerät	Probe
+Optisch stimulierte Lumineszenzprobe	Werkzeug und Gerät	Probe
+Pollenprobe	Werkzeug und Gerät	Probe
+Radiokarbonprobe	Werkzeug und Gerät	Probe
+Thermisch stimulierte Lumineszenzprobe	Werkzeug und Gerät	Probe
+Bodenscherbe	Werkzeug und Gerät	Scherbe
+Randscherbe	Werkzeug und Gerät	Scherbe
+Wandscherbe	Werkzeug und Gerät	Scherbe
+Devotionalie	Werkzeug und Gerät	Kult-, Sakral- und Bestattungsobjekt
+Liturgisches Gerät	Werkzeug und Gerät	Kult-, Sakral- und Bestattungsobjekt
+Monstranz	Werkzeug und Gerät	Kult-, Sakral- und Bestattungsobjekt
+Pilgerandenken	Werkzeug und Gerät	Kult-, Sakral- und Bestattungsobjekt
+Pilgerhorn	Werkzeug und Gerät	Kult-, Sakral- und Bestattungsobjekt
+Reliquiar	Werkzeug und Gerät	Kult-, Sakral- und Bestattungsobjekt
+Räuchergerät	Werkzeug und Gerät	Kult-, Sakral- und Bestattungsobjekt
+Tabernakel	Werkzeug und Gerät	Kult-, Sakral- und Bestattungsobjekt
+Taufbecken	Werkzeug und Gerät	Kult-, Sakral- und Bestattungsobjekt
+Totenleuchte	Werkzeug und Gerät	Kult-, Sakral- und Bestattungsobjekt
+Vortragekreuz	Werkzeug und Gerät	Kult-, Sakral- und Bestattungsobjekt
+Weihedenkmal	Werkzeug und Gerät	Kult-, Sakral- und Bestattungsobjekt
+Weihrauchfass	Werkzeug und Gerät	Kult-, Sakral- und Bestattungsobjekt
+Kreuz	Werkzeug und Gerät	Kult-, Sakral- und Bestattungsobjekt
+Grabstichel	Kult-, Sakral- und Bestattungsobjekt	Werkzeug und Gerät
+Brief	Werkzeug und Gerät	Bildkunst, Schrift und Spiel
+Briefmarke	Werkzeug und Gerät	Bildkunst, Schrift und Spiel
+Buch	Werkzeug und Gerät	Bildkunst, Schrift und Spiel
+Buchdeckel	Werkzeug und Gerät	Bildkunst, Schrift und Spiel
+Bucheinband	Werkzeug und Gerät	Bildkunst, Schrift und Spiel
+Buchmalerei	Werkzeug und Gerät	Bildkunst, Schrift und Spiel
+Buchschließe	Werkzeug und Gerät	Bildkunst, Schrift und Spiel
+Dia	Werkzeug und Gerät	Bildkunst, Schrift und Spiel
+Diafilm	Werkzeug und Gerät	Bildkunst, Schrift und Spiel
+Diptychon	Werkzeug und Gerät	Bildkunst, Schrift und Spiel
+Triptychon	Werkzeug und Gerät	Bildkunst, Schrift und Spiel
+Dokument	Werkzeug und Gerät	Bildkunst, Schrift und Spiel
+Druckgrafik	Werkzeug und Gerät	Bildkunst, Schrift und Spiel
+Foto	Werkzeug und Gerät	Bildkunst, Schrift und Spiel
+Graffiti	Werkzeug und Gerät	Bildkunst, Schrift und Spiel
+Grafik	Werkzeug und Gerät	Bildkunst, Schrift und Spiel
+Griffel	Werkzeug und Gerät	Bildkunst, Schrift und Spiel
+Griffelkasten	Werkzeug und Gerät	Bildkunst, Schrift und Spiel
+Kalender	Werkzeug und Gerät	Bildkunst, Schrift und Spiel
+Landkarte	Werkzeug und Gerät	Bildkunst, Schrift und Spiel
+Malerei	Werkzeug und Gerät	Bildkunst, Schrift und Spiel
+Mappe	Werkzeug und Gerät	Bildkunst, Schrift und Spiel
+Plakat	Werkzeug und Gerät	Bildkunst, Schrift und Spiel
+Positiv	Werkzeug und Gerät	Bildkunst, Schrift und Spiel
+Tafel	Werkzeug und Gerät	Bildkunst, Schrift und Spiel
+Tintenfass	Werkzeug und Gerät	Bildkunst, Schrift und Spiel
+Zeichnung	Werkzeug und Gerät	Bildkunst, Schrift und Spiel
+Zeitschrift	Werkzeug und Gerät	Bildkunst, Schrift und Spiel
+Zeitung	Werkzeug und Gerät	Bildkunst, Schrift und Spiel
+Murmel	Werkzeug und Gerät	Bildkunst, Schrift und Spiel
+Markenzeichen	Werkzeug und Gerät	Bildkunst, Schrift und Spiel
+Wandbehang	Werkzeug und Gerät	Bildkunst, Schrift und Spiel
+Wandteppich	Werkzeug und Gerät	Bildkunst, Schrift und Spiel
+Büste	Werkzeug und Gerät	Bildhauerei
+Plastik	Werkzeug und Gerät	Bildhauerei
+Glocke (Idiofon)	Werkzeug und Gerät	Musikinstrument
+Posthorn	Werkzeug und Gerät	Musikinstrument
+Schlagzeug	Werkzeug und Gerät	Musikinstrument
+Flöte	Bildkunst, Schrift und Spiel	Musikinstrument
+Horn (Musikinstrument)	Bildkunst, Schrift und Spiel	Musikinstrument
+Klapper	Bildkunst, Schrift und Spiel	Musikinstrument
+Rassel (Musikinstrument)	Bildkunst, Schrift und Spiel	Musikinstrument
+Trommel (Musik)	Bildkunst, Schrift und Spiel	Musikinstrument
+Handschuh	Werkzeug und Gerät	Kleidung
+Hemd	Werkzeug und Gerät	Kleidung
+Hose	Werkzeug und Gerät	Kleidung
+Kleid	Werkzeug und Gerät	Kleidung
+Kleidungsstück	Werkzeug und Gerät	Kleidung
+Schuh (Fußbekleidung)	Werkzeug und Gerät	Kleidung
+Liturgisches Gewand	Werkzeug und Gerät	Kleidung
+Bekleidungszubehör	Werkzeug und Gerät	Kleidung
+Brosche	Werkzeug und Gerät	Tracht und Schmuck
+Halskette	Werkzeug und Gerät	Tracht und Schmuck
+Haarnadel	Werkzeug und Gerät	Tracht und Schmuck
+Spange	Werkzeug und Gerät	Tracht und Schmuck
+Gürtelhaken	Werkzeug und Gerät	Tracht und Schmuck
+Axt (Waffe)	Werkzeug und Gerät	Waffe
+Bolzen (Geschoss)	Werkzeug und Gerät	Waffe
+Bombe	Werkzeug und Gerät	Waffe
+Dolchklinge	Werkzeug und Gerät	Waffe
+Geschoss	Werkzeug und Gerät	Waffe
+Geschütz	Werkzeug und Gerät	Waffe
+Gewehrkugel	Werkzeug und Gerät	Waffe
+Kanonenkugel	Werkzeug und Gerät	Waffe
+Pistolenkugel	Werkzeug und Gerät	Waffe
+Saufeder	Werkzeug und Gerät	Waffe
+Keulenkopf	Werkzeug und Gerät	Waffe
+Armschutzplatte	Werkzeug und Gerät	Waffe
+Medaille	Werkzeug und Gerät	Münze, Gewicht und Tauschmittel
+Plakette	Werkzeug und Gerät	Münze, Gewicht und Tauschmittel
+Dose	Werkzeug und Gerät	Behälter
+Fass	Werkzeug und Gerät	Behälter
+Kasten	Werkzeug und Gerät	Behälter
+Korb	Werkzeug und Gerät	Behälter
+Truhe	Werkzeug und Gerät	Behälter
+Tasche	Werkzeug und Gerät	Behälter
+Scheide (Behälter)	Werkzeug und Gerät	Behälter
+Wanne	Werkzeug und Gerät	Behälter
+Dolium	Werkzeug und Gerät	Gefäß
+Topf	Werkzeug und Gerät	Gefäß
+Teller	Werkzeug und Gerät	Gefäß
+Platte (Geschirr)	Werkzeug und Gerät	Gefäß
+Kasserolle	Werkzeug und Gerät	Gefäß
+Pfanne	Werkzeug und Gerät	Gefäß
+Grapen	Werkzeug und Gerät	Gefäß
+Salbentopf	Werkzeug und Gerät	Gefäß
+Ausgussbecken	Werkzeug und Gerät	Gefäß
+Kandelaber (mobiler Standleuchter)	Werkzeug und Gerät	Beleuchtungsgerät
+Kerzenhalter	Werkzeug und Gerät	Beleuchtungsgerät
+Kienspanhalter	Werkzeug und Gerät	Beleuchtungsgerät
+Laterne (Objekt)	Werkzeug und Gerät	Beleuchtungsgerät
+Leuchte	Werkzeug und Gerät	Beleuchtungsgerät
+Möbel	Werkzeug und Gerät	Realia
+Fahrzeug	Werkzeug und Gerät	Realia
+Bett	Werkzeug und Gerät	Möbel
+Garderobe	Werkzeug und Gerät	Möbel
+Kommode	Werkzeug und Gerät	Möbel
+Möbelbestandteil	Werkzeug und Gerät	Möbel
+Regal	Werkzeug und Gerät	Möbel
+Schemel	Werkzeug und Gerät	Möbel
+Schrank	Werkzeug und Gerät	Möbel
+Sekretär	Werkzeug und Gerät	Möbel
+Sessel	Werkzeug und Gerät	Möbel
+Sofa	Werkzeug und Gerät	Möbel
+Stuhl	Werkzeug und Gerät	Möbel
+Tisch	Werkzeug und Gerät	Möbel
+Servierwagen	Werkzeug und Gerät	Möbel
+Schirmständer	Werkzeug und Gerät	Möbel
+Zeitungsständer	Werkzeug und Gerät	Möbel
+Möbelbeschlag	Tracht und Schmuck	Möbel
+Boot	Werkzeug und Gerät	Fahrzeug
+Fahrwerk	Werkzeug und Gerät	Fahrzeug
+Flugmotor	Werkzeug und Gerät	Fahrzeug
+Flugzeug	Werkzeug und Gerät	Fahrzeug
+Schiff (Wasserfahrzeug)	Werkzeug und Gerät	Fahrzeug
+Schiffselement	Werkzeug und Gerät	Fahrzeug
+Schiffsmast	Werkzeug und Gerät	Fahrzeug
+Tragfläche	Werkzeug und Gerät	Fahrzeug
+Wagen	Werkzeug und Gerät	Fahrzeug
+Wagenrad	Werkzeug und Gerät	Fahrzeug
+Rad	Werkzeug und Gerät	Fahrzeug
+Radnabe	Werkzeug und Gerät	Fahrzeug
+Radspeiche	Werkzeug und Gerät	Fahrzeug
+Deichsel	Werkzeug und Gerät	Fahrzeug
+Paddel	Werkzeug und Gerät	Fahrzeug
+Anker	Werkzeug und Gerät	Fahrzeug
+Bootshaken	Werkzeug und Gerät	Fahrzeug
+Steinwerkzeug	Werkzeug und Gerät	Steinartefakt
+Abschlag	Werkzeug und Gerät	Steinartefakt
+Abschlagskern	Werkzeug und Gerät	Steinartefakt
+Abspliss	Werkzeug und Gerät	Steinartefakt
+Aurignacienklinge	Werkzeug und Gerät	Steinartefakt
+Ausgesplittertes Stück	Werkzeug und Gerät	Steinartefakt
+Bifazialer Schaber	Werkzeug und Gerät	Steinartefakt
+Bifazielle Spitze	Werkzeug und Gerät	Steinartefakt
+Blattförmiger Schaber	Werkzeug und Gerät	Steinartefakt
+Blattspitze	Werkzeug und Gerät	Steinartefakt
+Bohrer (Steinwerkzeug)	Werkzeug und Gerät	Steinartefakt
+Chopper	Werkzeug und Gerät	Steinartefakt
+Chopping Tool	Werkzeug und Gerät	Steinartefakt
+Cleaver	Werkzeug und Gerät	Steinartefakt
+Dihedralstichel	Werkzeug und Gerät	Steinartefakt
+Diskoider Kern	Werkzeug und Gerät	Steinartefakt
+Dreieck	Werkzeug und Gerät	Steinartefakt
+Dufourlamelle	Werkzeug und Gerät	Steinartefakt
+Endretusche	Werkzeug und Gerät	Steinartefakt
+Faustkeil	Werkzeug und Gerät	Steinartefakt
+Federmesser	Werkzeug und Gerät	Steinartefakt
+Feuerschlagstein	Werkzeug und Gerät	Steinartefakt
+Flintenstein	Werkzeug und Gerät	Steinartefakt
+Geröllgerät	Werkzeug und Gerät	Steinartefakt
+Geröllkeule	Werkzeug und Gerät	Steinartefakt
+Getestetes Rohstück	Werkzeug und Gerät	Steinartefakt
+Gravettespitze	Werkzeug und Gerät	Steinartefakt
+Grundform	Werkzeug und Gerät	Steinartefakt
+Halbkeil	Werkzeug und Gerät	Steinartefakt
+Keilmesser	Werkzeug und Gerät	Steinartefakt
+Kerbrest	Werkzeug und Gerät	Steinartefakt
+Kerbspitze	Werkzeug und Gerät	Steinartefakt
+Kern	Werkzeug und Gerät	Steinartefakt
+Kerngerät	Werkzeug und Gerät	Steinartefakt
+Kernscheibe	Werkzeug und Gerät	Steinartefakt
+Kielkratzer	Werkzeug und Gerät	Steinartefakt
+Kielstichel	Werkzeug und Gerät	Steinartefakt
+Klinge (Steinartefakt)	Werkzeug und Gerät	Steinartefakt
+Klingengerät	Werkzeug und Gerät	Steinartefakt
+Klingenkern	Werkzeug und Gerät	Steinartefakt
+Klingenkratzer	Werkzeug und Gerät	Steinartefakt
+Kombinationsgerät	Werkzeug und Gerät	Steinartefakt
+Kostenki-Ende	Werkzeug und Gerät	Steinartefakt
+Kratzer	Werkzeug und Gerät	Steinartefakt
+Kurzer Kratzer	Werkzeug und Gerät	Steinartefakt
+Lacan-Stichel	Werkzeug und Gerät	Steinartefakt
+Lamelle	Werkzeug und Gerät	Steinartefakt
+Lamellenkern	Werkzeug und Gerät	Steinartefakt
+Lateralretusche	Werkzeug und Gerät	Steinartefakt
+Levalloiskern	Werkzeug und Gerät	Steinartefakt
+Levalloisspitze	Werkzeug und Gerät	Steinartefakt
+Mehrschlagstichel	Werkzeug und Gerät	Steinartefakt
+Mikrolith	Werkzeug und Gerät	Steinartefakt
+Mikrospitze	Werkzeug und Gerät	Steinartefakt
+Napoleonshut	Werkzeug und Gerät	Steinartefakt
+Noailles-Stichel	Werkzeug und Gerät	Steinartefakt
+Quina-Schaber	Werkzeug und Gerät	Steinartefakt
+Retuscheur	Werkzeug und Gerät	Steinartefakt
+Rohknolle	Werkzeug und Gerät	Steinartefakt
+Rückenmesser	Werkzeug und Gerät	Steinartefakt
+Schaber	Werkzeug und Gerät	Steinartefakt
+Schlagstein	Werkzeug und Gerät	Steinartefakt
+Segment	Werkzeug und Gerät	Steinartefakt
+Spitzklinge	Werkzeug und Gerät	Steinartefakt
+Stichel	Werkzeug und Gerät	Steinartefakt
+Stichellamelle	Werkzeug und Gerät	Steinartefakt
+Stielspitze	Werkzeug und Gerät	Steinartefakt
+Trapez	Werkzeug und Gerät	Steinartefakt
+Unifaziales Messer	Werkzeug und Gerät	Steinartefakt
+Vollkern	Werkzeug und Gerät	Steinartefakt
+Quellheiligtum	Sepulkral- und Bestattungsbefund	(entfernt)
+Quellheiligtum	Wasserbau und Hydrostruktur	Heiligtum
+Bischheimer Kultur	Jungpaläolithikum	(entfernt)
+Schnurkeramische Kultur	Bronzezeit	(entfernt)

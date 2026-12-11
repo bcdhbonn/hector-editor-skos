@@ -128,3 +128,19 @@ Validated with `rdflib` on `vocabularies/hector/hector.ttl`:
 | Hierarchy cycles in `skos:broader` | **0** | PASS |
 | Total `skos:exactMatch` | 7,121 | PASS |
 | Total `skos:closeMatch` (iDAI.chronontology) | 160 | PASS |
+
+
+---
+
+## v2.1 (2026-12-11) - Hierarchy cleanup of LVR Rhineland catch-all branches
+
+A domain review after the LVR Rhineland merge showed that several LVR source categories had been imported as catch-all branches with logically wrong members. All changes are hierarchy-only (skos:broader/skos:narrower); no URI was deleted. The full per-concept log is in [
+eports/v2.1_hierarchy_cleanup_log.tsv](reports/v2.1_hierarchy_cleanup_log.tsv). Scripts: ix_geologie_misplacements.py, cleanup_lvr_catchalls.py.
+
+1. **Geology branch:** Brennraumboden (kiln floor), Beigabennische (grave-goods niche), Fussboden (floor) and Hoehlenheiligtum (cave sanctuary) were removed from *Geologie, Stratigraphie und Naturform* and placed under Ofen/Ofenteil, Nische + Grab, Architekturteil and Heiligtum. Conversely, natural features (Natur, Geofakt, Geroell, Maasei, Flusskies, Bioturbation, Tierbau, Schicht, Layerinterface etc.) were moved *into* the geology branch.
+2. **Kilns:** 22 kiln types (Toepferofen, Kalkofen, Rennofen, Ziegelofen etc.) are now narrower concepts of Ofen. A new grouping concept Ofenteil / *kiln component* (ha:facet_kiln_components) holds 20 kiln components (Brennraum, Brennraumboden, Ofenrost, Ofenkuppel, Schuermuendung, Lochtenne etc.).
+3. **Werkzeug und Geraet (441 -> 185 members):** non-tool concepts were re-classified into the appropriate object classes: architecture elements and a new Heizanlage sub-branch (hypocaust, praefurnium, tubulus, suspensura), sacral objects, writing/images/games, musical instruments, clothing, jewellery, weapons, coins/medals, containers and vessels, lighting, samples (Probe with 7 sample types), sherds (Scherbe), find categories. Moebel and Fahrzeug became classes of their own directly under Realia. 70 lithic artefact types were nested under Steinartefakt. Grabstichel (engraver's burin) was moved from sacral/grave objects to tools.
+4. **Duplicates merged (20):** concepts imported twice from different LVR categories (e.g. Toepferofen, Glasofen, Hypokaustum, Fussboden, Pfosten, Praetorium, Wand (Architektur)) were merged. The redundant URI is kept resolvable but marked owl:deprecated true with dct:isReplacedBy pointing to the retained concept; its mappings, alternative labels and missing-language labels were transferred to the retained concept.
+5. **Other parent fixes:** Quellheiligtum -> Heiligtum + Wasserbau und Hydrostruktur (no longer a burial feature); Flughafen, Faerberei, Schleiferei, Hof, Schlachtplatz, Feldbegrenzung, Plagge removed from the hydraulic branch; Bischheimer Kultur no longer under Jungpalaeolithikum; Schnurkeramische Kultur no longer under Bronzezeit.
+
+Validation after cleanup: 0 broader/narrower asymmetries, 0 hierarchy cycles, 0 orphan (non-deprecated) concepts, 0 SKOS-S14 violations.
