@@ -1,0 +1,12 @@
+﻿match_type,rhineland_uri,rhineland_label_de,wnk_uri,wnk_prefLabel_de,recommended_relation,review_status
+shared_exactMatch_uri,http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/arch_vocab_rhineland/concept_842b03fc,Kastell,http://lvr.vocnet.org/wnk/wk004307,Römisches Militärlager,skos:closeMatch_or_exactMatch,needs_review
+wnk_altLabel,http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/arch_vocab_rhineland/concept_c48e4058,Auxiliarkastell,http://lvr.vocnet.org/wnk/wk004216,Auxiliarlager,skos:exactMatch,needs_review
+wnk_altLabel,http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/arch_vocab_rhineland/concept_f0adac86,Lichthäuschen,http://lvr.vocnet.org/wnk/wk000698,Totenleuchte,skos:exactMatch,needs_review
+wnk_altLabel,http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/beneficiarierstation,Beneficiarierstation,http://lvr.vocnet.org/wnk/wk004246,Benefiziarierstation,skos:exactMatch,needs_review
+wnk_altLabel,http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/concept_3cca1ddd,Mittlere Kaiserzeit,http://lvr.vocnet.org/wnk/wk002090,Mittlere Römische Kaiserzeit,skos:exactMatch,needs_review
+wnk_altLabel,http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/concept_56b1ca6e,Tonstich,http://lvr.vocnet.org/wnk/wk000884,Tongrube,skos:exactMatch,needs_review
+wnk_altLabel,http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/concept_8be8abe5,Frühe Kaiserzeit,http://lvr.vocnet.org/wnk/wk002091,Frühe Römische Kaiserzeit,skos:exactMatch,needs_review
+wnk_altLabel,http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/concept_ed677ff7,Späte Kaiserzeit,http://lvr.vocnet.org/wnk/wk000504,Späte Römische Kaiserzeit,skos:exactMatch,needs_review
+wnk_altLabel,http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/pfostenloch,Pfostenloch,http://lvr.vocnet.org/wnk/wk000483,Pfostengrube,skos:exactMatch,needs_review
+wnk_altLabel,http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/planierschicht,Planierschicht,http://lvr.vocnet.org/wnk/wk000655,Planierung,skos:exactMatch,needs_review
+wnk_altLabel,http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/silex,Silex,http://lvr.vocnet.org/wnk/wk002512,Feuerstein,skos:exactMatch,needs_review

@@ -1,3 +1,7 @@
+> [!CAUTION]
+> **HISTORICAL / ARCHIVED SNAPSHOT (v1) — DO NOT USE FOR PRODUCTION OR NEW ANNOTATIONS.**
+> This vocabulary has been sanitized, restructured, and consolidated into the unified 9-facet **HECTOR v2.0** vocabulary at [ocabularies/hector/hector.ttl](../../hector/hector.ttl) (<https://vocabs.bcdh.uni-bonn.de/hector/de/>). See [MIGRATION_AND_CHANGELOG.md](../../hector/MIGRATION_AND_CHANGELOG.md) for full details. All existing concept URIs remain live and stable in hector.ttl.
+
 # BCDH Heritage Assets SKOS Vocabulary
 
 This directory contains the compiled and integrated SKOS vocabulary: **`heritage_assets.ttl`**.

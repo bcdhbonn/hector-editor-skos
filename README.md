@@ -43,9 +43,9 @@ HECTOR-Editor is a lightweight, responsive desktop application built with Python
 
 ## 📂 Vocabulary Folder (`vocabularies/`)
 
-This directory contains the semantic SKOS vocabularies, starting with the integrated epoch vocabulary **`vocabularies/hector_epochs/HECTOR_Epoch.ttl`**.
+This directory hosts the canonical unified **HECTOR v2.0** SKOS vocabulary at **`vocabularies/hector/hector.ttl`** (9,183 concepts across 9 orthogonal facets, published live at <https://vocabs.bcdh.uni-bonn.de/hector/de/>), along with the historical v1 base vocabularies archived under `vocabularies/legacy/`.
 
-For details on the collection, directory structure, and sub-vocabularies, please refer to the main **[vocabularies/README.md](vocabularies/README.md)**.
+For full documentation of the 9-facet architecture, migration report, and archived legacy files, please refer to **[vocabularies/README.md](vocabularies/README.md)** and **[vocabularies/hector/MIGRATION_AND_CHANGELOG.md](vocabularies/hector/MIGRATION_AND_CHANGELOG.md)**.
 
 ---
 

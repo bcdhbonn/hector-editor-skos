@@ -1,0 +1,305 @@
+﻿branch,category,match_method,hector_uri,hector_label_de,kerameikos_uri,kerameikos_label_en,kerameikos_label_de
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_019ec543,Syriskos-Gruppe,https://kerameikos.org/id/syriskos_group,Syriskos Group,
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_01fd2b3d,Maler von Boston CA,https://kerameikos.org/id/boston_ca_painter,Painter of Boston CA,Maler von Boston CA
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_0279cdc5,Achilles-Maler,https://kerameikos.org/id/achilles_painter,Achilles Painter,Achilleus-Maler
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_031245ac,Brygos-Maler,https://kerameikos.org/id/brygos_painter,Brygos Painter,Brygos-Maler
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_035aed42,Kamel-Maler,https://kerameikos.org/id/camel_painter,Camel Painter,
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_0397658f,Guglielmi-Maler,https://kerameikos.org/id/guglielmi_painter_black-figure,Guglielmi Painter,Guglielmi-Maler
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_03f0c027,Gießer-Maler,https://kerameikos.org/id/foundry_painter,Foundry Painter,Erzgießerei-Maler
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_04888372,Haimon-Maler,https://kerameikos.org/id/haimon_painter,Haimon Painter,Haimon-Maler
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_04bd7bd1,Stiefel-Maler,https://kerameikos.org/id/boot_painter,Boot Painter,
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_069df616,Hypsis,https://kerameikos.org/id/hypsis,Hypsis,Hypsis
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_086ca323,Epiktetos,https://kerameikos.org/id/epiktetos,Epiktetos,Epiktetos
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_0ad6de4d,Hermaios-Maler,https://kerameikos.org/id/hermaios_painter,Hermaios Painter,
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_0e50f370,Sophilos,https://kerameikos.org/id/sophilos,Sophilos,Sophilos
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_0f6d971d,Troilos-Maler,https://kerameikos.org/id/troilos_painter,Troilos Painter,
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_11364e91,Dutuit-Maler,https://kerameikos.org/id/dutuit_painter,Dutuit Painter,
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_12429509,Geister-Maler,https://kerameikos.org/id/wraith_painter,Wraith Painter,Geister-Maler
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_134d42ed,Sandalen-Maler,https://kerameikos.org/id/sandal_painter,Sandal Painter,
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_15a6ff44,Polos-Maler,https://kerameikos.org/id/polos_painter,Polos Painter,Polos-Maler
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_168f6fc1,Maler von Akropolis 606,https://kerameikos.org/id/acropolis_606_painter,Painter of Acropolis 606,Maler von Akropolis 606
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_1746df56,Bulas-Gruppe,https://kerameikos.org/id/bulas_group,Bulas Group,
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_185645d2,Nikon-Maler,https://kerameikos.org/id/nikon_painter,Nikon Painter,
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_1869e679,Schweine-Maler,https://kerameikos.org/id/pig_painter,Pig Painter,
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_1883b5af,Euphiletos-Maler,https://kerameikos.org/id/euphiletos_painter,Euphiletos Painter,Euphiletos-Maler
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_1ab1ba62,Antiphon-Maler,https://kerameikos.org/id/antiphon_painter,Antiphon Painter,Antiphon-Maler
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_1b7d072d,Gruppe der Neger-Alabastren,https://kerameikos.org/id/group_of_the_negro_alabastra,Group of The Negro Alabastra,
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_1b81a742,Pheidippos,https://kerameikos.org/id/pheidippos,Pheidippos,Pheidippos
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_1c856830,Shuvalov-Maler,https://kerameikos.org/id/shuvalov_painter,Shuvalov Painter,Schuwalow-Maler
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_1e837d86,Keyside-Klasse,https://kerameikos.org/id/keyside_class,Keyside Class,
+Vasenmaler,agent,de_en_painter_norm,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_1ee92423,Euaion-Maler,https://kerameikos.org/id/euaion_painter,Euaion Painter,Euaion Painter
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_1f40a0b1,Punkt-Band-Klasse,https://kerameikos.org/id/dot-band_class,Dot-band Class,
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_1f860ceb,Theseus-Maler,https://kerameikos.org/id/theseus_painter,Theseus Painter,Theseus-Maler
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_206ab82d,Krokotos-Gruppe,https://kerameikos.org/id/krokotos_group,Krokotos Group,
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_20d7e66b,Kopenhagen-Maler,https://kerameikos.org/id/copenhagen_painter,Copenhagen Painter,
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_2186b404,Leagros-Gruppe,https://kerameikos.org/id/leagros_group,Leagros Group,Leagros-Gruppe
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_233185a2,Löwen-Maler,https://kerameikos.org/id/lion_painter,Lion Painter,Löwen-Maler
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_2362ba95,Tischler-Maler,https://kerameikos.org/id/carpenter_painter,Carpenter Painter,Schreiner-Maler
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_252af74f,Elbows Out,https://kerameikos.org/id/elbows_out,Elbows Out,Elbows Out
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_258a912f,Sosias-Maler,https://kerameikos.org/id/sosias_painter,Sosias Painter,Sosias-Maler
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_283083ac,Oionokles-Maler,https://kerameikos.org/id/oionokles_painter,Oionokles Painter,Oionokles-Maler
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_295b2148,Geras-Maler,https://kerameikos.org/id/geras_painter,Geras Painter,
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_29d95c12,Beldam-Maler,https://kerameikos.org/id/beldam_painter,Beldam Painter,Beldam-Maler
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_2a863b5a,Tyszkiewicz-Maler,https://kerameikos.org/id/tyszkiewicz_painter,Tyszkiewicz Painter,Tyszkiewicz Painter
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_2b617359,Perizoma-Gruppe,https://kerameikos.org/id/perizoma_group,Perizoma Group,
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_2ce52d1d,Red-Line-Maler,https://kerameikos.org/id/red-line_painter,Red-line Painter,Rote-Linie-Maler
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_2dcf76e0,Salting-Maler,https://kerameikos.org/id/salting_painter,Salting Painter,
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_2dfecfb9,Sirenen-Maler,https://kerameikos.org/id/siren_painter,Siren Painter,Siren Painter
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_2fd8d6c0,Maler der Trauernden im Vatikan,https://kerameikos.org/id/the_vatican_mourner_painter,Painter of The Vatican Mourner,Maler der Trauernden im Vatikan
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_31a842dc,Hischylos-Maler,https://kerameikos.org/id/hischylos_painter,Hischylos Painter,
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_31b29606,Thalia-Maler,https://kerameikos.org/id/thalia_painter,Thalia Painter,
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_31f1d3cf,Goltyr-Maler,https://kerameikos.org/id/goltyr_painter,Goltyr Painter,Goltyr-Maler
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_32f7ed92,Maler von Louvre F 6,https://kerameikos.org/id/louvre_f6_painter,Painter of Louvre F6,Maler von Louvre F 6
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_331b1590,Maler von Vatikan 309,https://kerameikos.org/id/vatican_309_painter,Painter of Vatican 309,Maler von Vatikan 309
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_340efdc4,Berliner-Maler,https://kerameikos.org/id/berlin_painter,Berlin Painter,
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_35761d35,Gruppe Toronto 305,https://kerameikos.org/id/group_of_toronto_305,Group of Toronto 305,
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_37899ad6,Phrynos-Maler,https://kerameikos.org/id/phrynos_painter,Phrynos Painter,Phrynos-Maler
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_3893fa08,Piräus-Maler,https://kerameikos.org/id/piraeus_painter,Piraeus Painter,Piräus-Maler
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_3a24afd6,Euthymides,https://kerameikos.org/id/euthymides,Euthymides,Euthymides
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_3dd1d104,Falmouth-Maler,https://kerameikos.org/id/falmouth_painter,Falmouth Painter,
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_3ee197eb,Goluchow-Maler,https://kerameikos.org/id/goluchow_painter,Goluchow Painter,
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_3f8d6896,Kuss-Maler,https://kerameikos.org/id/kiss_painter,Kiss Painter,Kuss-Maler
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_3fb41331,BMN-Maler,https://kerameikos.org/id/bmn_painter,Bmn Painter,BMN-Maler
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_408a7152,Myson,https://kerameikos.org/id/myson,Myson,Myson
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_417cfe6a,Dish-Maler,https://kerameikos.org/id/dish_painter,Dish Painter,
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_42dc5e80,Thaliarchos-Maler,https://kerameikos.org/id/thaliarchos_painter,Thaliarchos Painter,
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_4377c296,Hermonax,https://kerameikos.org/id/hermonax,Hermonax,Hermonax
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_43b778d6,Haimon-Gruppe,https://kerameikos.org/id/haimon_group,Haimon Group,
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_43ffd232,Dokimasia-Maler,https://kerameikos.org/id/dokimasia_painter,Dokimasia Painter,Dokimasia-Maler
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_442e78a1,Cotugno-Maler,https://kerameikos.org/id/cotugno_painter,Cotugno Painter,
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_44f38f17,Segment-Klasse,https://kerameikos.org/id/segment_class,Segment Class,
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_4580fd54,Medea-Gruppe,https://kerameikos.org/id/medea_group,Medea Group,
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_458c39d6,Kaktus-Maler,https://kerameikos.org/id/cactus_painter,Cactus Painter,Kaktus-Maler
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_45b24182,Maler der Pariser Gigantomachie,https://kerameikos.org/id/the_paris_gigantomachy_painter,Painter of The Paris Gigantomachy,Maler der Pariser Gigantomachie
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_4687379f,Phiale-Maler,https://kerameikos.org/id/phiale_painter,Phiale Painter,Phiale-Maler
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_46f78337,Hypobibazon-Klasse,https://kerameikos.org/id/hypobibazon_class,Hypobibazon Class,
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_4756019b,Charmides-Maler,https://kerameikos.org/id/charmides_painter,Charmides Painter,
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_4972bcf4,Bucci-Maler,https://kerameikos.org/id/bucci_painter,Bucci Painter,Bucci-Maler
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_4ae52321,Phintias,https://kerameikos.org/id/phintias,Phintias,Phintias
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_4b32c5e0,Elpinikos-Maler,https://kerameikos.org/id/elpinikos_painter,Elpinikos Painter,
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_4bc2d7a1,Ptoon-Maler,https://kerameikos.org/id/ptoon_painter,Ptoon Painter,Ptoon-Maler
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_4dec1d2e,Maler von München 1410,https://kerameikos.org/id/munich_1410_painter,Painter of Munich 1410,Maler von München 1410
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_4dfae405,Gruppe der Dresdener Lekanis,https://kerameikos.org/id/group_of_the_dresden_lekanis,Group of The Dresden Lekanis,
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_4ec6ee9d,Klasse Athen 581,https://kerameikos.org/id/class_of_athens_581,Class of Athens 581,
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_4f74ea35,Diosphos-Maler,https://kerameikos.org/id/diosphos_painter,Diosphos Painter,Diosphos-Maler
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_51bd22d1,Dikaios-Maler,https://kerameikos.org/id/dikaios_painter,Dikaios Painter,
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_52e5b9de,Pan-Maler,https://kerameikos.org/id/pan_painter,Pan Painter,Pan-Maler
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_5427f693,Maler der Nikosia Olpe,https://kerameikos.org/id/the_nicosia_olpe_painter,Painter of The Nicosia Olpe,Maler der Nikosia-Olpe
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_55c89481,Princeton-Maler,https://kerameikos.org/id/princeton_painter,Princeton Painter,Princeton-Maler
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_562f987f,Chiusi-Maler,https://kerameikos.org/id/chiusi_painter,Chiusi Painter,Chiusi-Maler
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_56957701,Anagyrus-Maler,https://kerameikos.org/id/anagyrus_painter,Anagyrus Painter,Anagyrus-Maler
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_592b6e36,Nettos-Maler,https://kerameikos.org/id/nettos_painter,Nettos Painter,Nessos-Maler
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_596bb66e,Maler von Vatikan 365,https://kerameikos.org/id/vatican_365_painter,Painter of Vatican 365,
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_5b355338,Maler der Athena Geburt,https://kerameikos.org/id/the_birth_of_athena_painter,Painter of The Birth of Athena,Maler der Geburt der Athena
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_5c0347ce,Pistias-Klasse,https://kerameikos.org/id/pistias_class,Pistias Class,
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_5c9f146a,Tleson-Maler,https://kerameikos.org/id/tleson_painter,Tleson Painter,Tleson-Maler
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_5e32ba7b,Klinik-Maler,https://kerameikos.org/id/clinic_painter,Clinic Painter,
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_6002af88,Taleides-Maler,https://kerameikos.org/id/taleides_painter,Taleides Painter,Taleides-Maler
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_609f43c5,Affecter,https://kerameikos.org/id/affecter,Affecter,Affecter
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_612c724f,Käfig-Maler,https://kerameikos.org/id/cage_painter,Cage Painter,Käfig-Maler
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_63cc944f,Oltos,https://kerameikos.org/id/oltos,Oltos,Oltos
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_6572b962,Maler von Berlin 1686,https://kerameikos.org/id/berlin_1686_painter,Painter of Berlin 1686,Maler von Berlin 1686
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_65c307ec,Castellani-Maler,https://kerameikos.org/id/castellani_painter,Castellani Painter,Castellani-Maler
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_67110410,Sakonides,https://kerameikos.org/id/sakonides,Sakonides,Sakonides
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_69c3d3be,Palazzolo-Maler,https://kerameikos.org/id/palazzolo_painter,Palazzolo Painter,
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_6a6539fd,Civico-Maler,https://kerameikos.org/id/civico_painter,Civico Painter,Civico-Maler
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_6cfbf008,Maler von London B 76,https://kerameikos.org/id/london_b_76_painter,Painter of London B 76,Maler von London B 76
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_703a53b7,Schwan-Gruppe,https://kerameikos.org/id/swan_group,Swan Group,
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_7050c39c,Delos-Maler,https://kerameikos.org/id/delos_painter,Delos Painter,
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_71a02bc1,Sappho-Maler,https://kerameikos.org/id/sappho_painter,Sappho Painter,Sappho-Maler
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_77d3f01c,Maler von Athen 1826,https://kerameikos.org/id/athens_1826_painter,Painter of Athens 1826,Painter of Athens 1826
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_79df6573,Panther-Maler,https://kerameikos.org/id/panther_painter,Panther Painter,Panther-Maler
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_7c85d30c,Maler N,https://kerameikos.org/id/painter_n,Painter N,Maler N
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_7cc05781,Argos-Maler,https://kerameikos.org/id/argos_painter,Argos Painter,
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_844dd658,Pharos-Maler,https://kerameikos.org/id/pharos_painter,Pharos Painter,Pharos-Maler
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_85106692,Komasten-Gruppe,https://kerameikos.org/id/komast_group,Komast Group,
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_852ad248,Exekias,https://kerameikos.org/id/exekias,Exekias,Exekias
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_85982f5d,Heidelberg-Maler,https://kerameikos.org/id/heidelberg_painter,Heidelberg Painter,Heidelberg-Maler
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_866e5f25,Smikros,https://kerameikos.org/id/smikros,Smikros,Smikros
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_871be30e,Hegesiboulos-Maler,https://kerameikos.org/id/hegesiboulos_painter,Hegesiboulos Painter,
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_873a24bb,Greifenvogel-Maler,https://kerameikos.org/id/griffin-bird_painter,Griffin-bird Painter,Greifenvogel-Maler
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_88fa3054,Maler von Louvre G 265,https://kerameikos.org/id/louvre_g265_painter,Painter of Louvre G 265,
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_892d30ab,Drei-Linien-Gruppe,https://kerameikos.org/id/three-line_group,Three-line Group,
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_895774ed,Tithonos-Maler,https://kerameikos.org/id/tithonos_painter,Tithonos Painter,Tithonos-Maler
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_8b76464c,Delphin-Gruppe,https://kerameikos.org/id/dolphin_group,Dolphin Group,
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_8c2e4f46,Phanyllis-Gruppe,https://kerameikos.org/id/phanyllis_group,Phanyllis Group,
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_8dcb9ee3,Athena-Maler,https://kerameikos.org/id/athena_painter,Athena Painter,Athena-Maler
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_8f6f73d7,Rycroft-Maler,https://kerameikos.org/id/rycroft_painter,Rycroft Painter,Rycroft-Maler
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_93afed75,Briseis-Maler,https://kerameikos.org/id/briseis_painter,Briseis Painter,Briseis-Maler
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_93e864be,Bonner-Maler,https://kerameikos.org/id/bonn_painter,Bonn Painter,
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_957f0db6,Meidias-Maler,https://kerameikos.org/id/meidias_painter,Meidias Painter,Meidias-Maler
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_95e401ee,Kentauren-Maler,https://kerameikos.org/id/centaur_painter,Centaur Painter,
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_97cea82d,Leafless-Gruppe,https://kerameikos.org/id/leafless_group,Leafless Group,
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_9baf42c6,Duris,https://kerameikos.org/id/douris,Douris,Duris
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_9d4f4cb4,Lydos,https://kerameikos.org/id/lydos,Lydos,Lydos (Vasenmaler)
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_9e4f1bec,Cock-Gruppe,https://kerameikos.org/id/cock_group,Cock Group,
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_9f2e1a30,Colmar-Maler,https://kerameikos.org/id/colmar_painter,Colmar Painter,Colmar Painter
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_a0596e79,Chaire-Maler,https://kerameikos.org/id/chaire_painter,Chaire Painter,
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_a0b436ca,Euergides-Maler,https://kerameikos.org/id/euergides_painter,Euergides Painter,
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_a13f46f3,Maler von München 2413,https://kerameikos.org/id/munich_2413_painter,Painter of Munich 2413,
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_a2859af3,Ambrosios-Maler,https://kerameikos.org/id/ambrosios_painter,Ambrosios Painter,Ambrosios-Maler
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_a29e1c4d,Priam-Maler,https://kerameikos.org/id/priam_painter,Priam Painter,Priamos-Maler
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_a353839e,Klitias,https://kerameikos.org/id/kleitias,Kleitias,Klitias
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_a6740e36,Acheloos-Maler,https://kerameikos.org/id/acheloos_painter,Acheloos Painter,Acheloos-Maler
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_a77bc605,Fliegende-Engel-Maler,https://kerameikos.org/id/flying-angel_painter,Flying-angel Painter,
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_a7b40394,Lysippides-Maler,https://kerameikos.org/id/lysippides_painter,Lysippides Painter,Lysippides-Maler
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_a947697c,Winchester-Maler,https://kerameikos.org/id/winchester_painter,Winchester Painter,
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_aa32ddca,Gorgo-Maler,https://kerameikos.org/id/gorgon_painter,Gorgon Painter,Gorgo-Maler
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_acb3cb14,Maler von Eleusis 767,https://kerameikos.org/id/eleusis_767_painter,Painter of Eleusis 767,
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_adf1085f,Gruppe Walters 48.42,https://kerameikos.org/id/group_of_walters_48.42,Group of Walters 48.42,
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_b0f1f4ed,Matsch-Maler,https://kerameikos.org/id/matsch_painter,Matsch Painter,
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_b1a6dbaf,Timokrates-Maler,https://kerameikos.org/id/timokrates_painter,Timokrates Painter,
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_b62dca9d,KY-Maler,https://kerameikos.org/id/ky_painter,KY Painter,KY-Maler
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_b781a750,Edinburgh-Maler,https://kerameikos.org/id/edinburgh_painter,Edinburgh Painter,Edinburgh-Maler
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_b801697d,Vouni-Maler,https://kerameikos.org/id/vouni_painter,Vouni Painter,
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_ba971a72,Bowdoin-Augen-Maler,https://kerameikos.org/id/bowdoin-eye_painter,Bowdoin-eye Painter,
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_bac6afa7,Leningrad-Maler,https://kerameikos.org/id/leningrad_painter,Leningrad Painter,
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_bbda05a4,Kerameikos-Maler,https://kerameikos.org/id/cerameicus_painter,Cerameicus Painter,Kerameikos-Maler
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_bc5313bb,Antimenes-Maler,https://kerameikos.org/id/antimenes_painter,Antimenes Painter,Antimenes-Maler
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_bcb039d3,Gruppe E,https://kerameikos.org/id/group_e,Group E,
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_c0ac77e0,Gruppe der Paidikos-Alabastren,https://kerameikos.org/id/group_of_the_paidikos_alabastra,Group of The Paidikos Alabastra,
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_c27c4463,Xenokles-Maler,https://kerameikos.org/id/xenokles_painter,Xenokles Painter,Xenokles-Maler
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_c2ba59bb,Telephos-Maler,https://kerameikos.org/id/telephos_painter,Telephos Painter,
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_c4cf47c3,Swing-Maler,https://kerameikos.org/id/swing_painter,Swing Painter,Schaukel-Maler
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_c659f371,Chelis-Maler,https://kerameikos.org/id/chelis_painter,Chelis Painter,
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_ca6e755e,Polion,https://kerameikos.org/id/polion,Polion,
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_ccad6297,Pioniergruppe,https://kerameikos.org/id/pioneer_group,Pioneer Group,
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_ccd4e58d,KX-Maler,https://kerameikos.org/id/kx_painter,KX Painter,KX-Maler
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_cd9365aa,Perseus-Maler,https://kerameikos.org/id/perseus_painter,Perseus Painter,
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_ce64115a,Marathon-Maler,https://kerameikos.org/id/marathon_painter,Marathon Painter,Marathon-Maler
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_cef56b53,Epidromos-Maler,https://kerameikos.org/id/epidromos_painter,Epidromos Painter,Epidromos-Maler
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_d21bbd78,Bellerophon-Maler,https://kerameikos.org/id/bellerophon_painter,Bellerophon Painter,Bellerophon-Maler
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_d2922286,Harrow-Maler,https://kerameikos.org/id/harrow_painter,Harrow Painter,Harrow Painter
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_d49a6736,Pedieus-Maler,https://kerameikos.org/id/pedieus_painter,Pedieus Painter,Pedieus-Maler
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_db0eabd7,Gales-Maler,https://kerameikos.org/id/gales_painter,Gales Painter,
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_db3b36d4,Amasis-Maler,https://kerameikos.org/id/amasis_painter,Amasis Painter,Amasis-Maler
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_dc02e2cf,Camtar-Maler,https://kerameikos.org/id/camtar_painter,Camtar Painter,Camtar-Maler
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_dcaf3a4b,Skythes,https://kerameikos.org/id/skythes,Skythes,Skythes
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_dcbcd134,CHC-Gruppe,https://kerameikos.org/id/chc_group,Chc Group,
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_de68892b,Agrigent-Maler,https://kerameikos.org/id/agrigento_painter,Agrigento Painter,Agrigento-Maler
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_dfb8b765,Apollodoros,https://kerameikos.org/id/apollodoros,Apollodoros,Apollodoros
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_e1d0923d,Akestorides-Maler,https://kerameikos.org/id/akestorides_painter,Akestorides Painter,
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_e2b19483,Pasiades,https://kerameikos.org/id/pasiades,Pasiades,Pasiades
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_e36cc695,Euaichme-Maler,https://kerameikos.org/id/euaichme_painter,Euaichme Painter,
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_e63745e4,Euphronios,https://kerameikos.org/id/euphronios,Euphronios,Euphronios
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_e65e9ced,Maler von Athen 533,https://kerameikos.org/id/athens_533_painter,Painter of Athens 533,Maler von Athen 533
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_e7ef1810,C-Maler,https://kerameikos.org/id/c_painter,C Painter,C-Maler
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_e846365f,Oinanthe-Maler,https://kerameikos.org/id/oinanthe_painter,Oinanthe Painter,
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_ea555756,Augen-Sirenen-Gruppe,https://kerameikos.org/id/eye-siren_group,Eye-siren Group,
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_ea9586b2,Nearchos,https://kerameikos.org/id/nearchos,Nearchos,Nearchos
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_ebe348a1,Altenburg Klasse,https://kerameikos.org/id/altenburg_class,Altenburg Class,
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_edbf0444,Epeleios-Maler,https://kerameikos.org/id/epeleios_painter,Epeleios Painter,Epeleios-Maler
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_f2ffc5cd,Maler von Berlin A 34,https://kerameikos.org/id/berlin_a_34_painter,Painter of Berlin A 34,Maler von Berlin A 34
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_f3199daa,Onesimos,https://kerameikos.org/id/onesimos,Onesimos,Onesimos
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_f4a10849,Triptolemos-Maler,https://kerameikos.org/id/triptolemos_painter,Triptolemos Painter,Triptolemos-Maler
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_f741b291,Kleophrades-Maler,https://kerameikos.org/id/kleophrades_painter,Kleophrades Painter,Kleophrades-Maler
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_f9bd0b4c,Gela-Maler,https://kerameikos.org/id/gela_painter,Gela Painter,Gela-Maler
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_fa48bc67,Gruppe Rhodos 12264,https://kerameikos.org/id/group_of_rhodes_12264,Group of Rhodes 12264,
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_fa7934f7,Makron,https://kerameikos.org/id/makron,Makron,Makron
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_fa90381b,Gruppe Würzburg 221,https://kerameikos.org/id/wuerzburg_221_group,Group of Würzburg 221,
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_fb145acf,Pithos-Maler,https://kerameikos.org/id/pithos_painter,Pithos Painter,Pithos-Maler
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_fd2c6a3c,Burgon-Gruppe,https://kerameikos.org/id/burgon_group,Burgon Group,
+Vasenmaler,agent,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_ffbd3044,Villa Giulia-Maler,https://kerameikos.org/id/villa_giulia_painter,Villa Giulia Painter,
+Gefäß/Behälter,shape,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_019a6954,Pithos,https://kerameikos.org/id/pithos,Pithos,Pithos
+Gefäß/Behälter,shape,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_088f05e0,Kolonettenkrater,https://kerameikos.org/id/column_krater,Column Krater,Kolonettenkrater
+Gefäß/Behälter,shape,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_106a0529,Askos,https://kerameikos.org/id/askos,Askos,Askos
+Gefäß/Behälter,shape,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_18b8651e,Lebes,https://kerameikos.org/id/lebes,Lebes,Lebes
+Gefäß/Behälter,shape,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_1a999911,Chous,https://kerameikos.org/id/chous,Chous,Chous
+Gefäß/Behälter,shape,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_1d7db261,Volutenkrater,https://kerameikos.org/id/volute_krater,Volute Krater,Volutenkrater
+Gefäß/Behälter,shape,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_1f671830,Droop-Schale,https://kerameikos.org/id/droop_cup,Droop Cup,Droop-Schale
+Gefäß/Behälter,shape,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_208fe487,Lagynos,https://kerameikos.org/id/lagynos,Lagynos,Lagynos
+Gefäß/Behälter,shape,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_20e80681,Situla,https://kerameikos.org/id/situla,Situla,Situla
+Gefäß/Behälter,shape,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_2b10bc00,Dinos,https://kerameikos.org/id/dinos,Dinos,Dinos
+Gefäß/Behälter,shape,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_33af97ce,Kelchkrater,https://kerameikos.org/id/calyx_krater,Calyx Krater,Kelchkrater
+Gefäß/Behälter,shape,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_33f34983,Lakaina,https://kerameikos.org/id/lakaina,Lakaina,Lakaina
+Gefäß/Behälter,shape,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_3769c4fc,Phiale,https://kerameikos.org/id/phiale,Phiale,Phiale
+Gefäß/Behälter,shape,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_455e00b8,Luterion,https://kerameikos.org/id/louterion,Louterion,Luterion
+Gefäß/Behälter,shape,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_4882af6f,Deckel,https://kerameikos.org/id/lid,Lid,Deckel
+Gefäß/Behälter,shape,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_4ec3b0ea,Krater,https://kerameikos.org/id/krater,Krater,Krater
+Gefäß/Behälter,shape,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_5351f69b,Rhyton,https://kerameikos.org/id/rhyton,Rhyton,Rhyton
+Gefäß/Behälter,shape,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_561f2a31,Napf,https://kerameikos.org/id/bowl,Bowl,Schüssel
+Gefäß/Behälter,shape,cross_lang_or_altLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_592eff57,Onos,https://kerameikos.org/id/epinetron,Epinetron,Epinetron
+Gefäß/Behälter,shape,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_5b542775,Epichysis,https://kerameikos.org/id/epichysis,Epichysis,Epichysis
+Gefäß/Behälter,shape,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_5b62f4af,Lekythos,https://kerameikos.org/id/lekythos,Lekythos,Lekythos
+Gefäß/Behälter,shape,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_61617f37,Mastos,https://kerameikos.org/id/mastos,Mastos,Mastos
+Gefäß/Behälter,shape,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_628bbf1e,Kernos,https://kerameikos.org/id/kernos,Kernos,Kernos
+Gefäß/Behälter,shape,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_6ba4d4b6,Lydion,https://kerameikos.org/id/lydion,Lydion,Lydion
+Gefäß/Behälter,shape,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_6e0a4357,Olpe,https://kerameikos.org/id/olpe,Olpe,Olpe
+Gefäß/Behälter,shape,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_6fb44509,Becher,https://kerameikos.org/id/mug,Mug,Tasse
+Gefäß/Behälter,shape,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_738e4abb,Oon,https://kerameikos.org/id/oon,Oon,Oon
+Gefäß/Behälter,shape,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_7643ba12,Alabastron,https://kerameikos.org/id/alabastron,Alabastron,Alabastron
+Gefäß/Behälter,shape,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_782f6310,Kalpis,https://kerameikos.org/id/kalpis,Kalpis,
+Gefäß/Behälter,shape,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_78690756,Nolanische Amphora,https://kerameikos.org/id/nolan_amphora,Nolan Amphora,
+Gefäß/Behälter,shape,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_79b6c974,Sieb,https://kerameikos.org/id/strainer,Strainer,Sieb
+Gefäß/Behälter,shape,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_7a3be9d5,Bauchlekythos,https://kerameikos.org/id/squat_lekythos,Squat Lekythos,Bauchlekythos
+Gefäß/Behälter,shape,cross_lang_or_altLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_8041bbd3,Arybalos,https://kerameikos.org/id/aryballos,Aryballos,Aryballos
+Gefäß/Behälter,shape,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_84f21904,Amphora,https://kerameikos.org/id/amphora,Amphora,Amphore
+Gefäß/Behälter,shape,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_8a2008db,Bauchamphore,https://kerameikos.org/id/belly_amphora,Belly Amphora,Bauchamphora
+Gefäß/Behälter,shape,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_8a723f1c,Kotyle,https://kerameikos.org/id/kotyle,Kotyle,Kotyle
+Gefäß/Behälter,shape,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_8dc0a72a,Pelike,https://kerameikos.org/id/pelike,Pelike,Pelike
+Gefäß/Behälter,shape,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_8e513709,Kalyx,https://kerameikos.org/id/chalice,Chalice,Kalyx
+Gefäß/Behälter,shape,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_9262fb90,Fischteller,https://kerameikos.org/id/fish_plate,Fish Plate,Fischteller
+Gefäß/Behälter,shape,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_9961a74e,Skyphos,https://kerameikos.org/id/skyphos,Skyphos,Skyphos
+Gefäß/Behälter,shape,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_a9e660b4,Krug,https://kerameikos.org/id/pitcher,Pitcher,Krug
+Gefäß/Behälter,shape,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_aea69b2a,Platte,https://kerameikos.org/id/plate,Plate,Teller
+Gefäß/Behälter,shape,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_b20b6954,Kantharos,https://kerameikos.org/id/kantharos,Kantharos,Kantharos
+Gefäß/Behälter,shape,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_b7477658,Glockenkrater,https://kerameikos.org/id/bell_krater,Bell Krater,Glockenkrater
+Gefäß/Behälter,shape,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_b8a7cad5,Kothon,https://kerameikos.org/id/kothon,Kothon,Kothon
+Gefäß/Behälter,shape,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_bb03e4bd,Halsamphora,https://kerameikos.org/id/neck_amphora,Neck Amphora,Halsamphora
+Gefäß/Behälter,shape,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_bc06941e,Phormiskos,https://kerameikos.org/id/phormiskos,Phormiskos,Phormiskos
+Gefäß/Behälter,shape,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_bc0d8eaf,Plemochoe,https://kerameikos.org/id/plemochoe,Plemochoe,Plemochoe
+Gefäß/Behälter,shape,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_bf070035,Hydria,https://kerameikos.org/id/hydria,Hydria,Hydria
+Gefäß/Behälter,shape,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_bfd050af,Skyphoskrater,https://kerameikos.org/id/skyphos_krater,Skyphos Krater,Skyphoskrater
+Gefäß/Behälter,shape,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_bfdf1364,Mastoid,https://kerameikos.org/id/mastoid,Mastoid,Mastoid
+Gefäß/Behälter,shape,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_c12bd3ac,Amphoriskos,https://kerameikos.org/id/amphoriskos,Amphoriskos,Amphoriskos
+Gefäß/Behälter,shape,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_c3a8dde8,Spitzamphora,https://kerameikos.org/id/pointed_amphora,Pointed Amphora,Spitzamphore
+Gefäß/Behälter,shape,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_c5b55481,Lekanis,https://kerameikos.org/id/lekanis,Lekanis,Lekanis
+Gefäß/Behälter,shape,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_c73fec47,Psykter,https://kerameikos.org/id/psykter,Psykter,Psykter
+Gefäß/Behälter,shape,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_c995afd9,Randschale,https://kerameikos.org/id/little_master_lip_cup,Little Master Lip Cup,Randschale
+Gefäß/Behälter,shape,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_d3649deb,Fußlose Schale,https://kerameikos.org/id/stemless_cup,Stemless Cup,Fußlose Schale
+Gefäß/Behälter,shape,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_d48d3a31,Nestoris,https://kerameikos.org/id/nestoris,Nestoris,Nestoris
+Gefäß/Behälter,shape,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_da82e9dc,Epinetron,https://kerameikos.org/id/epinetron,Epinetron,Epinetron
+Gefäß/Behälter,shape,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_df68fc12,Kassel-Schale,https://kerameikos.org/id/kassel_cup,Kassel Cup,Kassel-Schale
+Gefäß/Behälter,shape,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_e036c80b,Kalathos,https://kerameikos.org/id/kalathos,Kalathos,Kalathos
+Gefäß/Behälter,shape,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_e187a2e2,Schulterhydria,https://kerameikos.org/id/shoulder_hydria,Shoulder Hydria,
+Gefäß/Behälter,shape,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_e7c9a05e,Tyrrhenische Amphora,https://kerameikos.org/id/tyrrhenian_amphora,Tyrrhenian Amphora,
+Gefäß/Behälter,shape,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_f17f817a,Stamnos,https://kerameikos.org/id/stamnos,Stamnos,Stamnos
+Gefäß/Behälter,shape,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_f3beffc7,Flasche,https://kerameikos.org/id/bottle,Bottle,Flasche
+Gefäß/Behälter,shape,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_f41eb9e9,Pyxis,https://kerameikos.org/id/pyxis,Pyxis,Pyxis
+Gefäß/Behälter,shape,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_f941337b,Kyathos,https://kerameikos.org/id/kyathos,Kyathos,Kyathos
+Gefäß/Behälter,shape,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_faf27da0,Exaleiptron,https://kerameikos.org/id/exaleiptron,Exaleiptron,Exaleiptron
+Gefäß/Behälter,shape,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_lvr_0986a4d2,Amphore,https://kerameikos.org/id/amphora,Amphora,Amphore
+Gefäß/Behälter,shape,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_lvr_82fea78d,Figürliches Gefäß,https://kerameikos.org/id/plastic_vase,Plastic Vase,
+Gefäß/Behälter,shape,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_lvr_96c2b47e,Schale,https://kerameikos.org/id/cup,Cup,Schale
+Gefäß/Behälter,shape,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_lvr_ad2a5eae,Schüssel,https://kerameikos.org/id/bowl,Bowl,Schüssel
+Gefäß/Behälter,shape,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_lvr_e28c6551,Kelch,https://kerameikos.org/id/chalice,Chalice,Kalyx
+Techniken/Stile/Keramik,tech_style,curated_technique_map,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_09c4844c,Reliefkeramik,https://kerameikos.org/id/relief,Relief,
+Techniken/Stile/Keramik,tech_style,curated_technique_map,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_307f1d16,Rotfiguriger Stil,https://kerameikos.org/id/red_figure,Red-figure,Rotfigurige Vasenmalerei
+Techniken/Stile/Keramik,tech_style,curated_technique_map,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_6b02e968,Weißgrundige Vase,https://kerameikos.org/id/white_ground,White Ground,Weißgrundige Vasenmalerei
+Techniken/Stile/Keramik,tech_style,curated_technique_map,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_8c223ea8,Schwarzfiguriger Stil,https://kerameikos.org/id/black_figure,Black-figure,Schwarzfigurige Vasenmalerei
+Techniken/Stile/Keramik,tech_style,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_ad2322ff,Wild goat style,https://kerameikos.org/id/wild_goat_style,Wild Goat Style,
+Techniken/Stile/Keramik,tech_style,curated_technique_map,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_b1dda859,Six Vase,https://kerameikos.org/id/six,Six's Technique,
+Techniken/Stile/Keramik,tech_style,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_kera_added_color,Deckfarbe,https://kerameikos.org/id/added_color,Added Color,
+Techniken/Stile/Keramik,tech_style,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_kera_added_red,Deckrot,https://kerameikos.org/id/added_red,Added Red,
+Techniken/Stile/Keramik,tech_style,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_kera_added_white,Deckweiß,https://kerameikos.org/id/added_white,Added White,
+Techniken/Stile/Keramik,tech_style,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_kera_black_glaze,Schwarzfirnis,https://kerameikos.org/id/black_glaze,Black Glaze,
+Techniken/Stile/Keramik,tech_style,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_kera_coral_red,Korallenrot,https://kerameikos.org/id/coral_red,Coral Red,
+Techniken/Stile/Keramik,tech_style,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_kera_impressed,Eindruckverzierung,https://kerameikos.org/id/impressed,Impressed,
+Techniken/Stile/Keramik,tech_style,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_kera_incised,Ritzverzierung,https://kerameikos.org/id/incised,Incised,Einschnitt
+Techniken/Stile/Keramik,tech_style,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_kera_kamares,Kamares-Stil,https://kerameikos.org/id/kamares_ware,Kamares Ware,Kamares-Stil
+Techniken/Stile/Keramik,tech_style,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_kera_marine_style,Meeresstil,https://kerameikos.org/id/marine_style,Marine Style,
+Techniken/Stile/Keramik,tech_style,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_kera_outline,Umrisszeichnung,https://kerameikos.org/id/outline,Outline,
+Techniken/Stile/Keramik,tech_style,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_kera_polychrome,Polychrome Keramik,https://kerameikos.org/id/polychrome,Polychrome,
+Techniken/Stile/Keramik,tech_style,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_kera_silhouette,Silhouettentechnik,https://kerameikos.org/id/silhouette,Silhouette,
+Techniken/Stile/Keramik,tech_style,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_kera_stamped,Stempelverzierung,https://kerameikos.org/id/stamped,Stamped,
+Techniken/Stile/Keramik,tech_style,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_kera_vasiliki,Vasiliki-Ware,https://kerameikos.org/id/vasiliki_ware,Vasiliki Ware,
+Material,material,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_34a5ac42,Gold,https://kerameikos.org/id/gold,Gold,Gold
+Material,material,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_55f972de,Glas,https://kerameikos.org/id/glass,Glass,Glas
+Material,material,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_57b4fb04,Silber,https://kerameikos.org/id/silver,Silver,Silber
+Material,material,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_6900286a,Blei,https://kerameikos.org/id/lead,Lead,Blei
+Material,material,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_7edf4b2d,Alabaster,https://kerameikos.org/id/alabaster,Alabaster,Alabaster
+Material,material,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_8c577840,Marmor,https://kerameikos.org/id/marble,Marble,Marmor
+Material,material,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_8cb9f2e4,Metall,https://kerameikos.org/id/metal,Metal,Metall
+Material,material,cross_lang_or_altLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_da07d603,Stein,https://kerameikos.org/id/rock,Rock,Gestein
+Material,material,cross_lang_or_altLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_de03068e,Bein,https://kerameikos.org/id/bone,Bone,Knochen
+Material,material,exact_prefLabel,http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_ed90a8b2,Bronze,https://kerameikos.org/id/bronze,Bronze,Bronze
