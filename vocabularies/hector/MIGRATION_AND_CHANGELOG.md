@@ -144,3 +144,13 @@ eports/v2.1_hierarchy_cleanup_log.tsv](reports/v2.1_hierarchy_cleanup_log.tsv). 
 5. **Other parent fixes:** Quellheiligtum -> Heiligtum + Wasserbau und Hydrostruktur (no longer a burial feature); Flughafen, Faerberei, Schleiferei, Hof, Schlachtplatz, Feldbegrenzung, Plagge removed from the hydraulic branch; Bischheimer Kultur no longer under Jungpalaeolithikum; Schnurkeramische Kultur no longer under Bronzezeit.
 
 Validation after cleanup: 0 broader/narrower asymmetries, 0 hierarchy cycles, 0 orphan (non-deprecated) concepts, 0 SKOS-S14 violations.
+
+
+---
+
+## v2.2 (2026-12-14) - Chronological grid separation, iDAI.chronontology timespans & 'Siedlung und Architektur' cleanup
+
+1. **Chronological grid separated (Chronologisches Raster):** c_ad7adc66 (367 millennium/century/half-century/quarter-century timestamp concepts from LVR) was detached from Epoche (c_4a572b1e) and promoted to its own skos:TopConcept in hector:scheme (now 10 TopConcepts total). The 6 polyhierarchy links from Neuzeit (c_b6182e52) to the 16th-21st centuries were removed so epoch searches in HERMES only return historical/archaeological epochs while keeping LVR grid URIs intact.
+2. **iDAI.chronontology timespans imported:** 144 epoch concepts matched to chronontology.dainst.org were enriched with human-readable skos:scopeNote (de/en) and machine-readable schema:startDate / schema:endDate literals derived from hasTimespan.
+3. **Siedlung und Architektur cleanup (262 -> 3 direct children):** Misplaced LVR concepts were moved to their logical branches (Befestigung, Militärlager, Festung, Burg, Siedlung, Sakralbau, Kloster, Heiligtum, Sepulkral- und Bestattungsbefund, Wohnarchitektur, Gebäude, Raum, Mühle, Produktion und Handwerk, Wasserbau und Hydrostruktur, Geologie, Stratigraphie und Naturform, Kulturschicht, Archäologische Beobachtung). 9 clear LVR duplicates (Forum (Offener Raum), Oppidum (Siedlung), Stadt (Siedlung), Platz (Städtebau), Basilika (Halle), Turm (Bauwerk), Mühle (Baukomplex), Werft, Pflaster (Oberflächenelement)) were merged (owl:deprecated true + dct:isReplacedBy). Full log: [
+eports/v2.2_siedlung_cleanup_log.tsv](reports/v2.2_siedlung_cleanup_log.tsv).

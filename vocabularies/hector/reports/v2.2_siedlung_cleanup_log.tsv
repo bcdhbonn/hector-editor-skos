@@ -1,0 +1,263 @@
+concept	old_parents	new_parents
+Forum (Offener Raum)	DUPLIKAT concept_lvr_023d3c3a	-> ersetzt durch concept_4cb6151c
+Oppidum (Siedlung)	DUPLIKAT concept_lvr_e343b45d	-> ersetzt durch concept_c2cfe7dd
+Stadt (Siedlung)	DUPLIKAT concept_lvr_f806dcc5	-> ersetzt durch concept_02fc610a
+Platz (Städtebau)	DUPLIKAT concept_lvr_5df78c81	-> ersetzt durch concept_2d69afae
+Basilika (Halle)	DUPLIKAT concept_lvr_78d0a126	-> ersetzt durch concept_37a37188
+Turm (Bauwerk)	DUPLIKAT concept_lvr_955d7c4c	-> ersetzt durch concept_843ccf4a
+Mühle (Baukomplex)	DUPLIKAT concept_lvr_014b89f9	-> ersetzt durch concept_31990662
+Werft	DUPLIKAT concept_lvr_59efd2d4	-> ersetzt durch concept_lvr_762f2a55
+Pflaster (Oberflächenelement)	DUPLIKAT concept_lvr_0ddf4031	-> ersetzt durch concept_lvr_db668453
+Gebäude	Siedlung und Architektur	Architekturtyp
+Raum	Siedlung und Architektur	Architekturteil
+Befestigungsanlage	Siedlung und Architektur	Befestigung
+Festung	Siedlung und Architektur	Befestigung
+Kastell	Siedlung und Architektur	Befestigung
+Militärlager	Siedlung und Architektur	Befestigung
+Burgus	Siedlung und Architektur	Befestigung
+Erdwerk	Siedlung und Architektur	Befestigung
+Sternschanze	Siedlung und Architektur	Befestigung
+Wall	Siedlung und Architektur	Befestigung
+Wallanlage	Siedlung und Architektur	Befestigung
+Verschanzung	Siedlung und Architektur	Befestigung
+Panzersperre	Siedlung und Architektur	Befestigung
+Höckerlinie	Siedlung und Architektur	Befestigung
+Bunker	Siedlung und Architektur	Befestigung
+Unterstand	Siedlung und Architektur	Befestigung
+Feldstellung	Siedlung und Architektur	Befestigung
+Flakstellung	Siedlung und Architektur	Befestigung
+Geschützstand	Siedlung und Architektur	Befestigung
+Auxiliarlager	Siedlung und Architektur	Militärlager
+Benefiziarierstation	Siedlung und Architektur	Militärlager
+Flottenlager	Siedlung und Architektur	Militärlager
+Legionslager	Siedlung und Architektur	Militärlager
+Römisches Militärlager	Siedlung und Architektur	Militärlager
+Übungslager	Siedlung und Architektur	Militärlager
+Militärdepot	Siedlung und Architektur	Militärlager
+Militärposten	Siedlung und Architektur	Militärlager
+Porta decumana	Siedlung und Architektur	Militärlager
+Porta praetoria	Siedlung und Architektur	Militärlager
+Porta principalis dextra	Siedlung und Architektur	Militärlager
+Porta principalis sinistra	Siedlung und Architektur	Militärlager
+Principia	Siedlung und Architektur	Militärlager
+Valetudinarium	Siedlung und Architektur	Militärlager
+Via decumana	Siedlung und Architektur	Militärlager
+Via praetoria	Siedlung und Architektur	Militärlager
+Via principalis	Siedlung und Architektur	Militärlager
+Via quintana	Siedlung und Architektur	Militärlager
+Via sagularis	Siedlung und Architektur	Militärlager
+Batterie	Siedlung und Architektur	Festung
+Berme	Siedlung und Architektur	Festung
+Contrescarpe	Siedlung und Architektur	Festung
+Eskarpe	Siedlung und Architektur	Festung
+Glacis	Siedlung und Architektur	Festung
+Kasematte	Siedlung und Architektur	Festung
+Kavalier	Siedlung und Architektur	Festung
+Kurtine	Siedlung und Architektur	Festung
+Künette	Siedlung und Architektur	Festung
+Lünette	Siedlung und Architektur	Festung
+Ravelin	Siedlung und Architektur	Festung
+Toranlage	Siedlung und Architektur	Festung
+Zangentor	Siedlung und Architektur	Festung
+Zitadelle	Siedlung und Architektur	Festung
+Zwinger	Siedlung und Architektur	Festung
+Bergfried	Siedlung und Architektur	Burg
+Donjon	Siedlung und Architektur	Burg
+Gräfte	Siedlung und Architektur	Burg
+Hauptburg	Siedlung und Architektur	Burg
+Höhenburg	Siedlung und Architektur	Burg
+Motte (Architektur)	Siedlung und Architektur	Burg
+Niederungsburg	Siedlung und Architektur	Burg
+Palas	Siedlung und Architektur	Burg
+Vorburg	Siedlung und Architektur	Burg
+Arbeitslager	Siedlung und Architektur	Gefangenenlager
+Konzentrationslager	Siedlung und Architektur	Gefangenenlager
+Kriegsgefangenenlager	Siedlung und Architektur	Gefangenenlager
+Canabae legionis	Siedlung und Architektur	Siedlung
+Colonia	Siedlung und Architektur	Siedlung
+Dorfkern	Siedlung und Architektur	Siedlung
+Einsiedelei	Siedlung und Architektur	Siedlung
+Einzelhof	Siedlung und Architektur	Siedlung
+Freilandstation	Siedlung und Architektur	Siedlung
+Stadtkern	Siedlung und Architektur	Siedlung
+Trümmerstelle	Siedlung und Architektur	Siedlung
+Vicus	Siedlung und Architektur	Siedlung
+Vorstadt	Siedlung und Architektur	Siedlung
+Wurt	Siedlung und Architektur	Siedlung
+Wüstung	Siedlung und Architektur	Siedlung
+Insula	Siedlung und Architektur	Siedlung
+Park	Siedlung und Architektur	Urbanistik
+Sportplatz	Siedlung und Architektur	Platz
+Eisenbahnstrecke	Siedlung und Architektur	Infrastruktur und Verkehr
+Steg (Bauwerk)	Siedlung und Architektur	Infrastruktur und Verkehr
+Knüppeldamm	Siedlung und Architektur	Infrastruktur und Verkehr
+Grenzpunkt	Siedlung und Architektur	Infrastruktur und Verkehr
+Lochstein	Siedlung und Architektur	Infrastruktur und Verkehr
+Markierung	Siedlung und Architektur	Infrastruktur und Verkehr
+Viehtrift	Siedlung und Architektur	Infrastruktur und Verkehr
+Schießstand	Siedlung und Architektur	Infrastruktur und Verkehr
+Bildstock	Siedlung und Architektur	Sakralbau
+Kirchengebäude	Siedlung und Architektur	Sakralbau
+Kapelle (Bauwerk)	Siedlung und Architektur	Sakralbau
+Kloster	Siedlung und Architektur	Sakralbau
+Kalvarienberg	Siedlung und Architektur	Sakralbau
+Steinkreuz	Siedlung und Architektur	Sakralbau
+Dormitorium	Siedlung und Architektur	Kloster
+Kapitelsaal	Siedlung und Architektur	Kloster
+Klausur	Siedlung und Architektur	Kloster
+Kreuzgang	Siedlung und Architektur	Kloster
+Refektorium	Siedlung und Architektur	Kloster
+Stiftsgebäude	Siedlung und Architektur	Kloster
+Felsheiligtum	Siedlung und Architektur	Heiligtum
+Heiligtum (Raum)	Siedlung und Architektur	Heiligtum
+Immunitätsbezirk	Siedlung und Architektur	Heiligtum
+Kultopfer	Siedlung und Architektur	Kult-, Sakral- und Bestattungsobjekt
+Friedhof	Siedlung und Architektur	Sepulkral- und Bestattungsbefund
+Gräberfeld	Siedlung und Architektur	Sepulkral- und Bestattungsbefund
+Jüdischer Friedhof	Siedlung und Architektur	Sepulkral- und Bestattungsbefund
+Kirchhof	Siedlung und Architektur	Sepulkral- und Bestattungsbefund
+Reihengräberfeld	Siedlung und Architektur	Sepulkral- und Bestattungsbefund
+Soldatenfriedhof	Siedlung und Architektur	Sepulkral- und Bestattungsbefund
+Karner	Siedlung und Architektur	Sepulkral- und Bestattungsbefund
+Kenotaph	Siedlung und Architektur	Sepulkral- und Bestattungsbefund
+Ustrine	Siedlung und Architektur	Sepulkral- und Bestattungsbefund
+Cella memoria	Siedlung und Architektur	Grabbau
+Bad	Siedlung und Architektur	Baeder und Thermen öffentliche
+Thermen	Siedlung und Architektur	Baeder und Thermen öffentliche
+Kaldarium	Siedlung und Architektur	Baeder und Thermen öffentliche
+Schwimmbad	Siedlung und Architektur	Baeder und Thermen öffentliche
+Wohnhaus	Siedlung und Architektur	Wohnarchitektur
+Wohnstallhaus	Siedlung und Architektur	Wohnarchitektur
+Hallenhaus	Siedlung und Architektur	Wohnarchitektur
+Fachwerkständerbau	Siedlung und Architektur	Wohnarchitektur
+Festes Haus	Siedlung und Architektur	Wohnarchitektur
+Langhaus	Siedlung und Architektur	Wohnarchitektur
+Pfostenbau	Siedlung und Architektur	Wohnarchitektur
+Schwellenbau	Siedlung und Architektur	Wohnarchitektur
+Streifenhaus	Siedlung und Architektur	Wohnarchitektur
+Villa	Siedlung und Architektur	Wohnarchitektur
+Schloss (Bauwerk)	Siedlung und Architektur	Gebäude
+Pfalz	Siedlung und Architektur	Gebäude
+Baracke	Siedlung und Architektur	Gebäude
+Pavillon	Siedlung und Architektur	Gebäude
+Nebengebäude	Siedlung und Architektur	Gebäude
+Hauptgebäude	Siedlung und Architektur	Gebäude
+Backhaus	Siedlung und Architektur	Gebäude
+Badehaus	Siedlung und Architektur	Gebäude
+Brauerei	Siedlung und Architektur	Gebäude
+Gasthof	Siedlung und Architektur	Gebäude
+Gaststätte	Siedlung und Architektur	Gebäude
+Gästehaus	Siedlung und Architektur	Gebäude
+Herberge	Siedlung und Architektur	Gebäude
+Mansio	Siedlung und Architektur	Gebäude
+Gefängnisgebäude	Siedlung und Architektur	Gebäude
+Horreum	Siedlung und Architektur	Gebäude
+Speicher	Siedlung und Architektur	Gebäude
+Krankenhaus	Siedlung und Architektur	Gebäude
+Leprosorium	Siedlung und Architektur	Gebäude
+Siechenhaus	Siedlung und Architektur	Gebäude
+Postamt	Siedlung und Architektur	Gebäude
+Reithalle	Siedlung und Architektur	Gebäude
+Remise	Siedlung und Architektur	Gebäude
+Scheune	Siedlung und Architektur	Gebäude
+Stall	Siedlung und Architektur	Gebäude
+Trockenhaus	Siedlung und Architektur	Gebäude
+Turnhalle	Siedlung und Architektur	Gebäude
+Zollhaus	Siedlung und Architektur	Gebäude
+Knochenmühle	Siedlung und Architektur	Mühle
+Papiermühle	Siedlung und Architektur	Mühle
+Pulvermühle	Siedlung und Architektur	Mühle
+Sägemühle	Siedlung und Architektur	Mühle
+Walkmühle	Siedlung und Architektur	Mühle
+Windmühle	Siedlung und Architektur	Mühle
+Ölmühle	Siedlung und Architektur	Mühle
+Pochwerk	Siedlung und Architektur	Mühle
+Eiskeller	Siedlung und Architektur	Raum
+Erdkeller	Siedlung und Architektur	Raum
+Steinkeller	Siedlung und Architektur	Raum
+Luftschutzkeller	Siedlung und Architektur	Raum
+Fluchtgang	Siedlung und Architektur	Raum
+Gang	Siedlung und Architektur	Raum
+Garage	Siedlung und Architektur	Raum
+Innenhof	Siedlung und Architektur	Raum
+Hof	Siedlung und Architektur	Raum
+Küche (Raum)	Siedlung und Architektur	Raum
+Portikus	Siedlung und Architektur	Raum
+Abbaukammer	Siedlung und Architektur	Raum
+Mundloch (Bergbau)	Siedlung und Architektur	Raum
+Radkasten	Siedlung und Architektur	Raum
+Aufschüttung	Siedlung und Architektur	Bau- und Architekturelement
+Ausfachung	Bau- und Architekturelement	Bau- und Architekturelement
+Bohrloch	Siedlung und Architektur	Bau- und Architekturelement
+Grundriss	Siedlung und Architektur	Bau- und Architekturelement
+Pfahlgründung	Siedlung und Architektur	Bau- und Architekturelement
+Pfahlrost	Siedlung und Architektur	Bau- und Architekturelement
+Punktfundament	Siedlung und Architektur	Bau- und Architekturelement
+Stickung	Siedlung und Architektur	Bau- und Architekturelement
+Pfostenreihe	Siedlung und Architektur	Bau- und Architekturelement
+Schwellbalkenkonstruktion	Siedlung und Architektur	Bau- und Architekturelement
+Schützenloch	Siedlung und Architektur	Bau- und Architekturelement
+Herdstelle	Siedlung und Architektur	Heizanlage
+Darre	Siedlung und Architektur	Heizanlage
+Getreidedarre	Siedlung und Architektur	Heizanlage
+Bergbaugebiet	Siedlung und Architektur	Produktion und Handwerk
+Erzröstplatz	Siedlung und Architektur	Produktion und Handwerk
+Erzwäsche	Siedlung und Architektur	Produktion und Handwerk
+Hammerwerk	Siedlung und Architektur	Produktion und Handwerk
+Industrieanlage	Siedlung und Architektur	Produktion und Handwerk
+Kalkbrennerei	Siedlung und Architektur	Produktion und Handwerk
+Knochensiederei	Siedlung und Architektur	Produktion und Handwerk
+Pfeifenbäckerei	Siedlung und Architektur	Produktion und Handwerk
+Schiffswerft	Siedlung und Architektur	Produktion und Handwerk
+Schlagplatz	Siedlung und Architektur	Produktion und Handwerk
+Schmelzplatz	Siedlung und Architektur	Produktion und Handwerk
+Schmiede	Siedlung und Architektur	Produktion und Handwerk
+Schurf	Siedlung und Architektur	Produktion und Handwerk
+Spinnerei	Siedlung und Architektur	Produktion und Handwerk
+Verhüttungsplatz	Siedlung und Architektur	Produktion und Handwerk
+Weberei	Siedlung und Architektur	Produktion und Handwerk
+Werkplatz	Siedlung und Architektur	Produktion und Handwerk
+Arbeitsfläche	Siedlung und Architektur	Produktion und Handwerk
+Scherbenhügel	Siedlung und Architektur	Produktion und Handwerk
+Schlachtplatz	Siedlung und Architektur	Produktion und Handwerk
+Galgenhügel	Siedlung und Architektur	Richtstätte
+Fäkalienrinne	Siedlung und Architektur	Wasserbau und Hydrostruktur
+Faschine	Siedlung und Architektur	Wasserbau und Hydrostruktur
+Kloake	Siedlung und Architektur	Wasserbau und Hydrostruktur
+Kloakenrinne	Siedlung und Architektur	Wasserbau und Hydrostruktur
+Latrine	Siedlung und Architektur	Wasserbau und Hydrostruktur
+Rösche	Siedlung und Architektur	Wasserbau und Hydrostruktur
+Stauanlage	Siedlung und Architektur	Wasserbau und Hydrostruktur
+Staudamm	Siedlung und Architektur	Wasserbau und Hydrostruktur
+Trockenrinne	Siedlung und Architektur	Wasserbau und Hydrostruktur
+Weiher	Siedlung und Architektur	Wasserbau und Hydrostruktur
+Bombentrichter	Siedlung und Architektur	Geologie, Stratigraphie und Naturform
+Explosionskrater	Siedlung und Architektur	Geologie, Stratigraphie und Naturform
+Absturzstelle	Siedlung und Architektur	Geologie, Stratigraphie und Naturform
+Stufenrain	Siedlung und Architektur	Geologie, Stratigraphie und Naturform
+Störung	Siedlung und Architektur	Geologie, Stratigraphie und Naturform
+Dungschleier	Siedlung und Architektur	Kulturschicht
+Planierung	Siedlung und Architektur	Kulturschicht
+Verfüllung	Siedlung und Architektur	Kulturschicht
+Pflugspur	Siedlung und Architektur	Kulturschicht
+Pfostenspur	Siedlung und Architektur	Kulturschicht
+Pfostenstickung	Siedlung und Architektur	Kulturschicht
+Ausbruchsbefund	Siedlung und Architektur	Archäologische Beobachtung
+Befund	Siedlung und Architektur	Archäologische Beobachtung
+Befund nicht interpretierbar	Siedlung und Architektur	Archäologische Beobachtung
+Noch nicht ermittelt	Siedlung und Architektur	Archäologische Beobachtung
+Kein Befund	Siedlung und Architektur	Archäologische Beobachtung
+Fundkonzentration	Siedlung und Architektur	Archäologische Beobachtung
+Fundplatzindikator	Siedlung und Architektur	Archäologische Beobachtung
+Grabungsfläche	Grab	Archäologische Beobachtung
+Leichenschatten	Siedlung und Architektur	Archäologische Beobachtung
+Materialraub	Siedlung und Architektur	Archäologische Beobachtung
+Profil	Siedlung und Architektur	Archäologische Beobachtung
+Raubgräberloch	Siedlung und Architektur	Archäologische Beobachtung
+Scherbennest	Siedlung und Architektur	Archäologische Beobachtung
+Steinkonzentration	Siedlung und Architektur	Archäologische Beobachtung
+Steinsetzung	Siedlung und Architektur	Archäologische Beobachtung
+Ziegelkonzentration	Siedlung und Architektur	Archäologische Beobachtung
+Depot	Siedlung und Architektur	Fundarten & Fundkontexte
+Felsbild	Siedlung und Architektur	Bildkunst, Schrift und Spiel
+Pferch	Siedlung und Architektur	Landwirtschaft und Flurstruktur
