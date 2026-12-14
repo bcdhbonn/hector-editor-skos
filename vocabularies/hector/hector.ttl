@@ -3,388 +3,8 @@
 @prefix ha: <http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/> .
 @prefix hector: <http://vocabs.bcdh.uni-bonn.de/hector/> .
 @prefix hep: <http://vocabs.bcdh.uni-bonn.de/hector_epochs/> .
-@prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix schema: <https://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
-@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
-
-ha:concept_lvr_014b89f9 a skos:Concept ;
-    dct:isReplacedBy ha:concept_31990662 ;
-    owl:deprecated true ;
-    skos:definition "Eine Mühle ist ein Baukomplex, der aus dem Mühlengebäude mit den darin befindlichen Vorrichtungen zum Zerkleinern oder Zermahlen von stückigem Material besteht, sowie dem umgebenden Gelände einschließlich der für den Betrieb der Mühle erforderlichen Bauwerke."@de ;
-    skos:editorialNote "Benutzt für Mühlen als Gesamtkomplex; für die Zerkleinerungsmaschine siehe Mühle (Maschine)."@de ;
-    skos:exactMatch <http://lvr.vocnet.org/wnk/wk000691>,
-        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/concept_442f5ff5> ;
-    skos:historyNote "Deprecated duplicate from LVR Rhineland merge; merged into http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_31990662."@en ;
-    skos:inScheme hector:scheme ;
-    skos:prefLabel "Mühle (Baukomplex)"@de,
-        "mill (building)"@en .
-
-ha:concept_lvr_023d3c3a a skos:Concept ;
-    dct:isReplacedBy ha:concept_4cb6151c ;
-    owl:deprecated true ;
-    skos:definition "Ein Forum ist ein Platz, der in römischer Zeit als zentraler Gerichtsort, Marktort und Versammlungsort fungierte."@de ;
-    skos:exactMatch <http://d-nb.info/gnd/4155090-0>,
-        <http://lvr.vocnet.org/wnk/wk007146>,
-        <http://vocab.getty.edu/aat/300008085>,
-        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/concept_bbc55d56> ;
-    skos:historyNote "Deprecated duplicate from LVR Rhineland merge; merged into http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_4cb6151c."@en ;
-    skos:inScheme hector:scheme ;
-    skos:prefLabel "Forum (Offener Raum)"@de,
-        "forum (open space)"@en .
-
-ha:concept_lvr_0ddf4031 a skos:Concept ;
-    dct:isReplacedBy ha:concept_lvr_db668453 ;
-    owl:deprecated true ;
-    skos:exactMatch <http://lvr.vocnet.org/wnk/wk001321>,
-        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/concept_5a1fc532> ;
-    skos:historyNote "Deprecated duplicate from LVR Rhineland merge; merged into http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_lvr_db668453."@en ;
-    skos:inScheme hector:scheme ;
-    skos:prefLabel "Pflaster (Oberflächenelement)"@de,
-        "pavement"@en .
-
-ha:concept_lvr_0e6e888f a skos:Concept ;
-    dct:isReplacedBy ha:concept_lvr_d60226da ;
-    owl:deprecated true ;
-    skos:definition "Eine Türschwelle ist ein Bauteil, das als Bestandteil einiger Türen deren Öffnung nach unten abschließt."@de ;
-    skos:exactMatch <http://lvr.vocnet.org/wnk/wk004109>,
-        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/concept_6e38931f> ;
-    skos:historyNote "Deprecated duplicate created during the LVR Rhineland merge; merged into http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_lvr_d60226da."@en ;
-    skos:inScheme hector:scheme ;
-    skos:prefLabel "Türschwelle"@de,
-        "doorsill"@en .
-
-ha:concept_lvr_285c22ee a skos:Concept ;
-    dct:isReplacedBy ha:concept_lvr_68ac4503 ;
-    owl:deprecated true ;
-    skos:exactMatch <http://d-nb.info/gnd/4038439-1>,
-        <http://lvr.vocnet.org/wnk/wk001151>,
-        <http://vocab.getty.edu/aat/300006973>,
-        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/meilenstein_entfernungsanzeiger> ;
-    skos:historyNote "Deprecated duplicate created during the LVR Rhineland merge; merged into http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_lvr_68ac4503."@en ;
-    skos:inScheme hector:scheme ;
-    skos:prefLabel "Meilenstein (Entfernungsanzeiger)"@de,
-        "milestone"@en .
-
-ha:concept_lvr_3b44756d a skos:Concept ;
-    dct:isReplacedBy ha:concept_lvr_4126fa58 ;
-    owl:deprecated true ;
-    skos:definition "Ein Gewölbe ist ein Bauteil, der als gebogene Fläche einen Raum nach oben abschließt."@de ;
-    skos:exactMatch <http://d-nb.info/gnd/4197155-3>,
-        <http://lvr.vocnet.org/wnk/wk001370>,
-        <http://vocab.getty.edu/aat/300001324>,
-        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/gewoelbe_bauteil> ;
-    skos:historyNote "Deprecated duplicate created during the LVR Rhineland merge; merged into http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_lvr_4126fa58."@en ;
-    skos:inScheme hector:scheme ;
-    skos:prefLabel "Gewölbe (Bauteil)"@de,
-        "vault (structural element)"@en .
-
-ha:concept_lvr_3e58cfca a skos:Concept ;
-    dct:isReplacedBy ha:concept_lvr_5917763e ;
-    owl:deprecated true ;
-    skos:definition "Ein Glasofen ist ein Ofen, in dem Glas hergestellt oder bearbeitet wird."@de ;
-    skos:exactMatch <http://lvr.vocnet.org/wnk/wk012181>,
-        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/glasofen> ;
-    skos:historyNote "Deprecated duplicate created during the LVR Rhineland merge; merged into http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_lvr_5917763e."@en ;
-    skos:inScheme hector:scheme ;
-    skos:prefLabel "Glasofen"@de .
-
-ha:concept_lvr_59efd2d4 a skos:Concept ;
-    dct:isReplacedBy ha:concept_lvr_762f2a55 ;
-    owl:deprecated true ;
-    skos:exactMatch <http://lvr.vocnet.org/wnk/wk014615>,
-        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/concept_7d165fc9> ;
-    skos:historyNote "Deprecated duplicate from LVR Rhineland merge; merged into http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_lvr_762f2a55."@en ;
-    skos:inScheme hector:scheme ;
-    skos:prefLabel "Werft"@de,
-        "warth"@en .
-
-ha:concept_lvr_5c046016 a skos:Concept ;
-    dct:isReplacedBy ha:concept_lvr_62a6aaa8 ;
-    owl:deprecated true ;
-    skos:editorialNote "Benutzt für Funde, die als Quelle im Rahmen einer wissenschaftlichen Untersuchung genutzt werden können."@de ;
-    skos:exactMatch <http://d-nb.info/gnd/4071507-3>,
-        <http://lvr.vocnet.org/wnk/wk009593>,
-        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/concept_c97f7c4d>,
-        <http://www.wikidata.org/entity/Q10855061> ;
-    skos:historyNote "Deprecated duplicate created during the LVR Rhineland merge; merged into http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_lvr_62a6aaa8."@en ;
-    skos:inScheme hector:scheme ;
-    skos:prefLabel "إكتشاف أثري"@ar,
-        "troballa arqueològica"@ca,
-        "arkæologisk fund"@da,
-        "Fund (Objekt)"@de,
-        "αρχαιολογικό εύρημα"@el,
-        "find"@en,
-        "hallazgo arqueológico"@es,
-        "découverte archéologique"@fr,
-        "reperto archeologico"@it,
-        "遺物"@ja,
-        "archeologische vondst"@nl,
-        "znalezisko archeologiczne"@pl,
-        "achado arqueológico"@pt,
-        "arkeologiskt fynd"@sv,
-        "arkeolojik buluntu"@tr,
-        "考古發現"@zh .
-
-ha:concept_lvr_5df78c81 a skos:Concept ;
-    dct:isReplacedBy ha:concept_2d69afae ;
-    owl:deprecated true ;
-    skos:definition "Ein Platz ist ein offener Raum, der in der Regel durch Bauwerke begrenzt ist und im städtebaulichen Kontext steht."@de ;
-    skos:editorialNote "Benutzt für freien Raum, der im städtebaulichen Kontext entstanden ist und in der Regel von Bauwerken begrenzt wird; für Plätze außerhalb des städtebaulichen Kontext siehe Offene Räume."@de ;
-    skos:exactMatch <http://d-nb.info/gnd/4046326-6>,
-        <http://lvr.vocnet.org/wnk/wk003434>,
-        <http://vocab.getty.edu/aat/300008304>,
-        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/concept_3ce2e8f6> ;
-    skos:historyNote "Deprecated duplicate from LVR Rhineland merge; merged into http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_2d69afae."@en ;
-    skos:inScheme hector:scheme ;
-    skos:prefLabel "Platz (Städtebau)"@de,
-        "square (open space)"@en .
-
-ha:concept_lvr_5e370ecc a skos:Concept ;
-    dct:isReplacedBy ha:concept_lvr_b6bc715a ;
-    owl:deprecated true ;
-    skos:definition "Eine Wand ist ein Architekturelement, das einen Raum in der Senkrechten in voller Höhe und Breite begrenzt. Besteht die Raumbegrenzung aus Mauern, so meint Wand lediglich die sichtbare Oberfläche."@de ;
-    skos:exactMatch <http://d-nb.info/gnd/4064516-2>,
-        <http://lvr.vocnet.org/wnk/wk000153>,
-        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/concept_0efe7e03>,
-        <https://data.cultureelerfgoed.nl/term/id/abr/2/ab585838-944c-4453-ae84-4d98e5322a74> ;
-    skos:historyNote "Deprecated duplicate created during the LVR Rhineland merge; merged into http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_lvr_b6bc715a."@en ;
-    skos:inScheme hector:scheme ;
-    skos:prefLabel "Wand (Architektur)"@de,
-        "wall"@en .
-
-ha:concept_lvr_5eb83e0a a skos:Concept ;
-    dct:isReplacedBy ha:concept_lvr_a3dbc20d ;
-    owl:deprecated true ;
-    skos:definition "Ein Flugzeug ist ein Luftfahrzeug mit festen Tragflächen, das schwerer ist als die verdrängte Luftmasse und durch dynamischen Auftrieb fliegt."@de ;
-    skos:exactMatch <http://d-nb.info/gnd/4017672-1>,
-        <http://lvr.vocnet.org/wnk/wk004184>,
-        <http://vocab.getty.edu/aat/300212616>,
-        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/concept_63240831>,
-        <https://www.wikidata.org/wiki/Q197> ;
-    skos:historyNote "Deprecated duplicate created during the LVR Rhineland merge; merged into http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_lvr_a3dbc20d."@en ;
-    skos:inScheme hector:scheme ;
-    skos:prefLabel "Flugzeug"@de,
-        "plane (aircraft)"@en .
-
-ha:concept_lvr_68a3a70e a skos:Concept ;
-    dct:isReplacedBy ha:concept_lvr_6a280048 ;
-    owl:deprecated true ;
-    skos:definition "Ein Töpferofen ist ein Brennofen, in dem aus Ton gefertigte Waren zur Gebrauchsfähigkeit fest gebrannt werden. Dessen Bau, Form und Einrichtungen richten sich nach der Beschaffenheit der zu brennenden Ware und des Brennmaterials."@de ;
-    skos:exactMatch <http://d-nb.info/gnd/4137493-9>,
-        <http://lvr.vocnet.org/wnk/wk004027>,
-        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/toepferofen>,
-        <http://www.wikidata.org/entity/Q1621967> ;
-    skos:historyNote "Deprecated duplicate created during the LVR Rhineland merge; merged into http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_lvr_6a280048."@en ;
-    skos:inScheme hector:scheme ;
-    skos:prefLabel "forn de ceràmica"@ca,
-        "Töpferofen"@de,
-        "pottery kiln"@en,
-        "horno de cerámica"@es,
-        "four à poterie"@fr,
-        "pottenbakkersoven"@nl,
-        "forno de olaria"@pt,
-        "Keramikugn"@sv .
-
-ha:concept_lvr_6b7765dd a skos:Concept ;
-    dct:isReplacedBy ha:concept_lvr_b38c869e ;
-    owl:deprecated true ;
-    skos:definition "Eine Aschenkiste ist ein Behältnis, in dem die Reste einer Brandbestattung aufbewahrt werden."@de ;
-    skos:editorialNote "Benutzt für das Behältnis zur Aufbewahrung von Resten einer Brandbestattung; für den Bestandteil eines Ofens siehe Aschkasten."@de ;
-    skos:exactMatch <http://lvr.vocnet.org/wnk/wk004112>,
-        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/aschenkiste> ;
-    skos:historyNote "Deprecated duplicate created during the LVR Rhineland merge; merged into http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_lvr_b38c869e."@en ;
-    skos:inScheme hector:scheme ;
-    skos:prefLabel "Aschenkiste"@de,
-        "ash box"@en ;
-    skos:scopeNote "Eine Aschenkiste ist ähnlich einem Sarkophag, kann aber deutlich kleiner sein. Sie nimmt die vom Verbrennungsplatz ausgelesenen Reste der Brandbestattung auf. Eine Aschenkiste muss nicht in der Erde bestattet sein."@de .
-
-ha:concept_lvr_757f18ed a skos:Concept ;
-    dct:isReplacedBy ha:concept_lvr_8fdb870f ;
-    owl:deprecated true ;
-    skos:definition "Ein Schiff ist ein größeres Wasserfahrzeug, das auf dem Wasser schwimmt und über einen eigenen Antrieb in Form von Segeln, Motoren oder Riemen verfügt. Es besitzt einen länglichen Rumpf, selten mehrere, der an einem oder beiden Enden schmal oder spitz zuläuft. Im Unterschied zum Boot ist es größer und aufgrund seiner Bauweise in der Regel seetüchtiger."@de ;
-    skos:exactMatch <http://lvr.vocnet.org/wnk/wk004181>,
-        <http://vocab.getty.edu/aat/300082981>,
-        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/concept_43a7edc0>,
-        <https://www.wikidata.org/wiki/Q11446> ;
-    skos:historyNote "Deprecated duplicate created during the LVR Rhineland merge; merged into http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_lvr_8fdb870f."@en ;
-    skos:inScheme hector:scheme ;
-    skos:prefLabel "Schiff (Wasserfahrzeug)"@de,
-        "ship (watercraft)"@en .
-
-ha:concept_lvr_78d0a126 a skos:Concept ;
-    dct:isReplacedBy ha:concept_37a37188 ;
-    owl:deprecated true ;
-    skos:definition "Eine Basilika ist eine größere Halle, in der in römischer Zeit in größeren Orten Handelsgeschäfte, Versammlungen oder Gerichtsverhandlungen abgehalten wurden."@de ;
-    skos:editorialNote "Benutzt für das hallenartige Gebäude ohne kirchliche Nutzung; für das Kirchengebäude siehe Basilika (Kirche)."@de ;
-    skos:exactMatch <http://lvr.vocnet.org/wnk/wk004105>,
-        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/concept_c7efef30> ;
-    skos:historyNote "Deprecated duplicate from LVR Rhineland merge; merged into http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_37a37188."@en ;
-    skos:inScheme hector:scheme ;
-    skos:prefLabel "Basilika (Halle)"@de,
-        "basilica"@en ;
-    skos:scopeNote "Eine Basilika ist ein lang gestreckter hoher Raum, der meist mehrere Seitenschiffe und an der hinteren Seite einen Abschluss in Form einer Apsis oder einer erhöhten Exedra besitzt."@de .
-
-ha:concept_lvr_7ca91462 a skos:Concept ;
-    dct:isReplacedBy ha:concept_lvr_b9b8016a ;
-    owl:deprecated true ;
-    skos:exactMatch <http://d-nb.info/gnd/4155746-3>,
-        <http://lvr.vocnet.org/wnk/wk004686>,
-        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/concept_ee7dfd2e>,
-        <http://www.wikidata.org/entity/Q120714483>,
-        <https://d-nb.info/gnd/4155746-3> ;
-    skos:historyNote "Deprecated duplicate created during the LVR Rhineland merge; merged into http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_lvr_b9b8016a."@en ;
-    skos:inScheme hector:scheme ;
-    skos:prefLabel "Fußbodenmosaik"@de,
-        "mosaic pavement"@en,
-        "mosaico pavimentale (esterni)"@it .
-
-ha:concept_lvr_81893c32 a skos:Concept ;
-    dct:isReplacedBy ha:concept_lvr_45b8cd70 ;
-    owl:deprecated true ;
-    skos:definition "Das Praetorium ist ein Gebäude, das in einem römischen Militärlager liegt und in dem der Kommandeur residiert."@de ;
-    skos:exactMatch <http://lvr.vocnet.org/wnk/wk004224>,
-        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/concept_81661f83> ;
-    skos:historyNote "Deprecated duplicate created during the LVR Rhineland merge; merged into http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_lvr_45b8cd70."@en ;
-    skos:inScheme hector:scheme ;
-    skos:prefLabel "Praetorium"@de,
-        "praetorium"@en .
-
-ha:concept_lvr_929e4797 a skos:Concept ;
-    dct:isReplacedBy ha:concept_lvr_ce31e19d ;
-    owl:deprecated true ;
-    skos:definition "Ein Fußboden ist ein Bauteil, der einen Raum als begehbare Fläche nach unten hin begrenzt."@de ;
-    skos:exactMatch <http://d-nb.info/gnd/4018987-9>,
-        <http://lvr.vocnet.org/wnk/wk004135>,
-        <http://vocab.getty.edu/aat/300002060>,
-        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/fussboden> ;
-    skos:historyNote "Deprecated duplicate created during the LVR Rhineland merge; merged into http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_lvr_ce31e19d."@en ;
-    skos:inScheme hector:scheme ;
-    skos:prefLabel "Fußboden"@de,
-        "floor (surface element)"@en .
-
-ha:concept_lvr_955d7c4c a skos:Concept ;
-    dct:isReplacedBy ha:concept_843ccf4a ;
-    owl:deprecated true ;
-    skos:definition "Ein Turm ist ein hoch aufragendes Bauwerk mit relativ geringem Umfang. Er kann freistehend oder Teil eines größeren Bauwerks sein."@de ;
-    skos:exactMatch <http://d-nb.info/gnd/4203577-6>,
-        <http://lvr.vocnet.org/wnk/wk000068>,
-        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/concept_ed027b4f> ;
-    skos:historyNote "Deprecated duplicate from LVR Rhineland merge; merged into http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_843ccf4a."@en ;
-    skos:inScheme hector:scheme ;
-    skos:prefLabel "Turm (Bauwerk)"@de,
-        "tower (single built work)"@en .
-
-ha:concept_lvr_a12439e0 a skos:Concept ;
-    dct:isReplacedBy ha:concept_lvr_6359c916 ;
-    owl:deprecated true ;
-    skos:definition "Ein Grenzstein ist ein Bauwerk, das im Gelände der Kennzeichnung eines eingemessenen Grenzpunktes dient."@de ;
-    skos:exactMatch <http://d-nb.info/gnd/4138134-8>,
-        <http://lvr.vocnet.org/wnk/wk001245>,
-        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/grenzstein> ;
-    skos:historyNote "Deprecated duplicate created during the LVR Rhineland merge; merged into http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_lvr_6359c916."@en ;
-    skos:inScheme hector:scheme ;
-    skos:prefLabel "Grenzstein"@de,
-        "boundary marker"@en .
-
-ha:concept_lvr_a1285457 a skos:Concept ;
-    dct:isReplacedBy ha:concept_lvr_726e0b7b ;
-    owl:deprecated true ;
-    skos:definition "Ein Balken ist ein Bauteil, das als Träger horizontal gelagert ist und vertikal wirkende Kräfte aufnimmt und weitergibt."@de ;
-    skos:exactMatch <http://d-nb.info/gnd/4004336-8>,
-        <http://lvr.vocnet.org/wnk/wk003440>,
-        <http://vocab.getty.edu/aat/300001497>,
-        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/balken_bauteil> ;
-    skos:historyNote "Deprecated duplicate created during the LVR Rhineland merge; merged into http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_lvr_726e0b7b."@en ;
-    skos:inScheme hector:scheme ;
-    skos:prefLabel "Balken (Bauteil)"@de,
-        "beam (structural elements)"@en .
-
-ha:concept_lvr_bb456a57 a skos:Concept ;
-    dct:isReplacedBy ha:concept_lvr_06ce4bfb ;
-    owl:deprecated true ;
-    skos:exactMatch <http://d-nb.info/gnd/4179786-3>,
-        <http://lvr.vocnet.org/wnk/wk003595>,
-        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/schmelzofen> ;
-    skos:historyNote "Deprecated duplicate created during the LVR Rhineland merge; merged into http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_lvr_06ce4bfb."@en ;
-    skos:inScheme hector:scheme ;
-    skos:prefLabel "Schmelzofen"@de,
-        "melting furnace"@en .
-
-ha:concept_lvr_cfb45469 a skos:Concept ;
-    dct:isReplacedBy ha:concept_lvr_979920be ;
-    owl:deprecated true ;
-    skos:exactMatch <http://d-nb.info/gnd/4041358-5>,
-        <http://lvr.vocnet.org/wnk/wk008920>,
-        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/natur> ;
-    skos:historyNote "Deprecated duplicate created during the LVR Rhineland merge; merged into http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_lvr_979920be."@en ;
-    skos:inScheme hector:scheme ;
-    skos:prefLabel "Natur"@de,
-        "nature"@en .
-
-ha:concept_lvr_d807286c a skos:Concept ;
-    dct:isReplacedBy ha:concept_lvr_a5d18359 ;
-    owl:deprecated true ;
-    skos:definition "Ein Skelett ist der Bestandteil eines Tiers oder Menschen, der das tragende Gerüst aus festem Gewebe bildet. So handelt es sich dabei etwa bei Wirbeltieren um die Gesamtheit der Knochen oder bei bestimmten Fischen um die der Knorpel."@de ;
-    skos:exactMatch <http://d-nb.info/gnd/4133111-4>,
-        <http://lvr.vocnet.org/wnk/wk008736>,
-        <http://vocab.getty.edu/aat/300191778>,
-        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/concept_1b073f52>,
-        <https://www.wikidata.org/wiki/Q7881> ;
-    skos:historyNote "Deprecated duplicate created during the LVR Rhineland merge; merged into http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_lvr_a5d18359."@en ;
-    skos:inScheme hector:scheme ;
-    skos:prefLabel "Skelett (Körperbestandteil)"@de,
-        "skeleton (animal component)"@en .
-
-ha:concept_lvr_e343b45d a skos:Concept ;
-    dct:isReplacedBy ha:concept_c2cfe7dd ;
-    owl:deprecated true ;
-    skos:definition "Ein Oppidum ist eine befestigte Siedlung aus keltischer Zeit und wurde zumeist in erhöhter oder schwer zugänglicher Lage angelegt."@de ;
-    skos:exactMatch <http://d-nb.info/gnd/4172643-1>,
-        <http://lvr.vocnet.org/wnk/wk004250>,
-        <http://vocab.getty.edu/aat/300008396>,
-        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/concept_b479e091> ;
-    skos:historyNote "Deprecated duplicate from LVR Rhineland merge; merged into http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_c2cfe7dd."@en ;
-    skos:inScheme hector:scheme ;
-    skos:prefLabel "Oppidum (Siedlung)"@de,
-        "oppidum"@en ;
-    skos:scopeNote "Es kann sich um eine Zufluchtsstätte, einen ständig bewohnten Ort oder einen Werkplatz handeln. Im Mittelalter wurde unter einem Oppidum eine kleine stadtähnliche Siedlung mit Marktfunktion verstanden, der das Marktrecht bzw. Stadtrecht fehlte."@de .
-
-ha:concept_lvr_f3519c16 a skos:Concept ;
-    dct:isReplacedBy ha:concept_lvr_74ef5ca8 ;
-    owl:deprecated true ;
-    skos:exactMatch <http://lvr.vocnet.org/wnk/wk002614>,
-        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/pfosten> ;
-    skos:historyNote "Deprecated duplicate created during the LVR Rhineland merge; merged into http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_lvr_74ef5ca8."@en ;
-    skos:inScheme hector:scheme ;
-    skos:prefLabel "Pfosten"@de,
-        "earthfast post"@en .
-
-ha:concept_lvr_f652e09e a skos:Concept ;
-    dct:isReplacedBy ha:concept_lvr_bb1d9135 ;
-    owl:deprecated true ;
-    skos:definition "Ein Hypokaustum ist eine Fußbodenheizung, die für einzelne Räume in römischen Thermen, vornehmen Wohnhäusern, Villen und Palästen verwendet wurde."@de ;
-    skos:exactMatch <http://d-nb.info/gnd/4139572-4>,
-        <http://lvr.vocnet.org/wnk/wk004130>,
-        <http://vocab.getty.edu/aat/300004277>,
-        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/hypokaustum> ;
-    skos:historyNote "Deprecated duplicate created during the LVR Rhineland merge; merged into http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_lvr_bb1d9135."@en ;
-    skos:inScheme hector:scheme ;
-    skos:prefLabel "Hypokaustum"@de,
-        "hypocaust"@en .
-
-ha:concept_lvr_f806dcc5 a skos:Concept ;
-    dct:isReplacedBy ha:concept_02fc610a ;
-    owl:deprecated true ;
-    skos:definition "Eine Stadt ist eine dauerhafte Siedlung, die mit bestimmten Rechten ausgestattet ist."@de ;
-    skos:exactMatch <http://lvr.vocnet.org/wnk/wk000436>,
-        <http://vocab.getty.edu/aat/300008389>,
-        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/concept_298def13> ;
-    skos:historyNote "Deprecated duplicate from LVR Rhineland merge; merged into http://vocabs.bcdh.uni-bonn.de/hector_heritage_assets/concept_02fc610a."@en ;
-    skos:inScheme hector:scheme ;
-    skos:prefLabel "Stadt (Siedlung)"@de,
-        "city"@en ;
-    skos:scopeNote "Kennzeichnend sind ferner eine höhere bauliche Verdichtung und die Ausübung zentralörtlicher Funktionen für ein Umland, etwa in den Bereichen Verwaltung, Wirtschaft, Bildung und Kultur.  Charakteristisch ist die Ansiedlung einer stark arbeitsteiligen Wirtschaft."@de .
 
 h3d:concept_0472e85d a skos:Concept ;
     skos:broader h3d:concept_aufnahme_zubehoer ;
@@ -17577,6 +17197,19 @@ ha:concept_02ea3dd0 a skos:Concept ;
     skos:prefLabel "Isings 095"@de,
         "Isings 095"@en .
 
+ha:concept_02fc610a a skos:Concept ;
+    skos:broader ha:concept_b68c078c ;
+    skos:definition "größere, zentralisierte und abgegrenzte Siedlung (nach Anzahl der Einwohner)"@de,
+        "large human settlement"@en,
+        "insediamento umano esteso e stabile"@it ;
+    skos:exactMatch <http://lvr.vocnet.org/wnk/wk000436>,
+        <http://vocab.getty.edu/aat/300008389>,
+        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/concept_298def13> ;
+    skos:inScheme hector:scheme ;
+    skos:prefLabel "Stadt"@de,
+        "City"@en,
+        "città"@it .
+
 ha:concept_030f061c a skos:Concept ;
     skos:broader ha:concept_8bf08032 ;
     skos:inScheme hector:scheme ;
@@ -24289,6 +23922,15 @@ ha:concept_37899ad6 a skos:Concept ;
         "Phrynos Painter"@pt,
         "Phrynos Painter"@sv .
 
+ha:concept_37a37188 a skos:Concept ;
+    skos:broader ha:concept_ba86f5eb ;
+    skos:definition "Eine Basilika ist eine größere Halle, in der in römischer Zeit in größeren Orten Handelsgeschäfte, Versammlungen oder Gerichtsverhandlungen abgehalten wurden."@de ;
+    skos:exactMatch <http://lvr.vocnet.org/wnk/wk004105>,
+        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/concept_c7efef30> ;
+    skos:inScheme hector:scheme ;
+    skos:prefLabel "Basilika"@de,
+        "Basilica"@en .
+
 ha:concept_37acd849 a skos:Concept ;
     skos:broader ha:concept_b699339d ;
     skos:inScheme hector:scheme ;
@@ -26907,6 +26549,18 @@ ha:concept_4caf4352 a skos:Concept ;
     skos:broader ha:concept_c8606e76 ;
     skos:inScheme hector:scheme ;
     skos:prefLabel "Nietkopf"@de .
+
+ha:concept_4cb6151c a skos:Concept ;
+    skos:broader ha:concept_587ea243 ;
+    skos:definition "In antiken römischen Siedlungen wird so eine unbebaute Fläche bezeichnet, die als Markt- oder Versammlungsplatz oder als Ort für öffentliche oder Rechtsgeschäfte dient. Für einen Stadtraum mit ähnlicher Funktion in der griechischen Antike ist \"Agora\" zu verwenden."@de,
+        "In ancient Roman settlements, open spaces used as marketplaces or general public meeting places and places for judicial and public business. For similar spaces in ancient Greek settlements, use \"agoras.\""@en ;
+    skos:exactMatch <http://d-nb.info/gnd/4155090-0>,
+        <http://lvr.vocnet.org/wnk/wk007146>,
+        <http://vocab.getty.edu/aat/300008085>,
+        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/concept_bbc55d56> ;
+    skos:inScheme hector:scheme ;
+    skos:prefLabel "Forum"@de,
+        "Forum"@en .
 
 ha:concept_4cbc6bd1 a skos:Concept ;
     skos:altLabel "Falco concolor"@de ;
@@ -42552,6 +42206,19 @@ ha:concept_c2ca1e92 a skos:Concept ;
     skos:inScheme hector:scheme ;
     skos:prefLabel "Gemeine Esche"@de .
 
+ha:concept_c2cfe7dd a skos:Concept ;
+    skos:broader ha:concept_b68c078c ;
+    skos:definition "befestigte, stadtartig angelegte Siedlung vorrömischer Zeit"@de,
+        "large hilltop and fortified Iron Age settlement in Western Europe"@en ;
+    skos:exactMatch <http://d-nb.info/gnd/4172643-1>,
+        <http://lvr.vocnet.org/wnk/wk004250>,
+        <http://vocab.getty.edu/aat/300008396>,
+        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/concept_b479e091> ;
+    skos:inScheme hector:scheme ;
+    skos:prefLabel "Oppidum"@de,
+        "Oppidum"@en,
+        "oppidum"@it .
+
 ha:concept_c2dff13a a skos:Concept ;
     skos:broader ha:concept_1e5184ac ;
     skos:inScheme hector:scheme ;
@@ -50625,6 +50292,16 @@ ha:concept_lvr_0663822e a skos:Concept ;
     skos:prefLabel "Grabstein"@de,
         "tombstone"@en .
 
+ha:concept_lvr_06ce4bfb a skos:Concept ;
+    skos:broader ha:concept_lvr_0b0ab948 ;
+    skos:exactMatch <http://d-nb.info/gnd/4179786-3>,
+        <http://lvr.vocnet.org/wnk/wk003595>,
+        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/concept_47bbc218>,
+        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/schmelzofen> ;
+    skos:inScheme hector:scheme ;
+    skos:prefLabel "Schmelzofen"@de,
+        "melting furnace"@en .
+
 ha:concept_lvr_06d5622a a skos:Concept ;
     skos:altLabel "NB 99"@de ;
     skos:broader ha:concept_lvr_472e0926 ;
@@ -53583,6 +53260,18 @@ ha:concept_lvr_4114c0f2 a skos:Concept ;
     skos:inScheme hector:scheme ;
     skos:prefLabel "Geröllgerät"@de .
 
+ha:concept_lvr_4126fa58 a skos:Concept ;
+    skos:broader ha:concept_02c98a2e ;
+    skos:definition "Ein Gewölbe ist ein Bauteil, der als gebogene Fläche einen Raum nach oben abschließt."@de ;
+    skos:exactMatch <http://d-nb.info/gnd/4197155-3>,
+        <http://lvr.vocnet.org/wnk/wk001370>,
+        <http://vocab.getty.edu/aat/300001324>,
+        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/concept_a0fd67d5>,
+        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/gewoelbe_bauteil> ;
+    skos:inScheme hector:scheme ;
+    skos:prefLabel "Gewölbe (Bauteil)"@de,
+        "vault (structural element)"@en .
+
 ha:concept_lvr_4157408c a skos:Concept ;
     skos:broader ha:concept_lvr_8a790e76 ;
     skos:definition "engobe"@de ;
@@ -53753,6 +53442,31 @@ ha:concept_lvr_45a1f8b7 a skos:Concept ;
     skos:inScheme hector:scheme ;
     skos:prefLabel "Töpferei"@de,
         "pottery"@en .
+
+ha:concept_lvr_45b8cd70 a skos:Concept ;
+    skos:broader ha:concept_lvr_4fabd679 ;
+    skos:definition "in der Römischen Republik ursprünglich das Zelt, später allgemein der Sitz des Befehlshabers in einem Legionslager"@de,
+        "primarily the commander’s residence in Roman imperial military bases but also by extension an emperor or governor's non-urban residence; compare with principia"@en ;
+    skos:exactMatch <http://lvr.vocnet.org/wnk/wk004224>,
+        <http://vocab.getty.edu/aat/300005636>,
+        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/arch_vocab_rhineland/concept_760c8cee>,
+        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/concept_81661f83>,
+        <http://www.wikidata.org/entity/Q1309666>,
+        <https://d-nb.info/gnd/4175557-1> ;
+    skos:inScheme hector:scheme ;
+    skos:prefLabel "pretori"@ca,
+        "Praetorium"@de,
+        "Πραιτώριο"@el,
+        "praetorium"@en,
+        "pretorio"@es,
+        "prétoire"@fr,
+        "praetorium"@it,
+        "プラエトリウム"@ja,
+        "praetorium"@nl,
+        "Pretorium"@pl,
+        "pretório"@pt,
+        "praetorium"@tr,
+        "总督宫（君士坦丁堡）"@zh .
 
 ha:concept_lvr_45f4e4d3 a skos:Concept ;
     skos:broader ha:concept_lvr_c2dd15ba ;
@@ -54863,6 +54577,15 @@ ha:concept_lvr_58efbbeb a skos:Concept ;
     skos:prefLabel "Kohortenkastell"@de,
         "cohort fort"@en .
 
+ha:concept_lvr_5917763e a skos:Concept ;
+    skos:broader ha:concept_lvr_0b0ab948 ;
+    skos:definition "Ein Glasofen ist ein Ofen, in dem Glas hergestellt oder bearbeitet wird."@de ;
+    skos:exactMatch <http://lvr.vocnet.org/wnk/wk012181>,
+        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/concept_f7e6b9b5>,
+        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/glasofen> ;
+    skos:inScheme hector:scheme ;
+    skos:prefLabel "Glasofen"@de .
+
 ha:concept_lvr_5952ac7d a skos:Concept ;
     skos:broader ha:concept_lvr_03dd1516 ;
     skos:exactMatch <http://lvr.vocnet.org/wnk/wk010713>,
@@ -55259,6 +54982,32 @@ ha:concept_lvr_627f5928 a skos:Concept ;
     skos:prefLabel "Buchdeckel"@de,
         "book case"@en .
 
+ha:concept_lvr_62a6aaa8 a skos:Concept ;
+    skos:broader ha:facet_find_context ;
+    skos:editorialNote "Benutzt für Funde, die als Quelle im Rahmen einer wissenschaftlichen Untersuchung genutzt werden können."@de ;
+    skos:exactMatch <http://d-nb.info/gnd/4071507-3>,
+        <http://lvr.vocnet.org/wnk/wk009593>,
+        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/concept_c97f7c4d>,
+        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/fund_objekt>,
+        <http://www.wikidata.org/entity/Q10855061> ;
+    skos:inScheme hector:scheme ;
+    skos:prefLabel "إكتشاف أثري"@ar,
+        "troballa arqueològica"@ca,
+        "arkæologisk fund"@da,
+        "Fund (Objekt)"@de,
+        "αρχαιολογικό εύρημα"@el,
+        "find"@en,
+        "hallazgo arqueológico"@es,
+        "découverte archéologique"@fr,
+        "reperto archeologico"@it,
+        "遺物"@ja,
+        "archeologische vondst"@nl,
+        "znalezisko archeologiczne"@pl,
+        "achado arqueológico"@pt,
+        "arkeologiskt fynd"@sv,
+        "arkeolojik buluntu"@tr,
+        "考古發現"@zh .
+
 ha:concept_lvr_62c2a213 a skos:Concept ;
     skos:broader ha:concept_lvr_8f91b0c3 ;
     skos:exactMatch <http://lvr.vocnet.org/wnk/wk004902>,
@@ -55277,6 +55026,17 @@ ha:concept_lvr_6301c71c a skos:Concept ;
     skos:inScheme hector:scheme ;
     skos:prefLabel "Devotionalie"@de,
         "devotional object"@en .
+
+ha:concept_lvr_6359c916 a skos:Concept ;
+    skos:broader ha:concept_lvr_df806884 ;
+    skos:definition "Ein Grenzstein ist ein Bauwerk, das im Gelände der Kennzeichnung eines eingemessenen Grenzpunktes dient."@de ;
+    skos:exactMatch <http://d-nb.info/gnd/4138134-8>,
+        <http://lvr.vocnet.org/wnk/wk001245>,
+        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/concept_5de34a8e>,
+        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/grenzstein> ;
+    skos:inScheme hector:scheme ;
+    skos:prefLabel "Grenzstein"@de,
+        "boundary marker"@en .
 
 ha:concept_lvr_635f3765 a skos:Concept ;
     skos:broader ha:concept_d1015177 ;
@@ -55477,6 +55237,17 @@ ha:concept_lvr_6895fa81 a skos:Concept ;
     skos:inScheme hector:scheme ;
     skos:prefLabel "Niederbieber 52"@de .
 
+ha:concept_lvr_68ac4503 a skos:Concept ;
+    skos:broader ha:concept_lvr_df806884 ;
+    skos:exactMatch <http://d-nb.info/gnd/4038439-1>,
+        <http://lvr.vocnet.org/wnk/wk001151>,
+        <http://vocab.getty.edu/aat/300006973>,
+        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/concept_eac35f56>,
+        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/meilenstein_entfernungsanzeiger> ;
+    skos:inScheme hector:scheme ;
+    skos:prefLabel "Meilenstein (Entfernungsanzeiger)"@de,
+        "milestone"@en .
+
 ha:concept_lvr_68acbb52 a skos:Concept ;
     skos:broader ha:concept_lvr_759a4771 ;
     skos:exactMatch <http://lvr.vocnet.org/wnk/wk019259>,
@@ -55555,6 +55326,24 @@ ha:concept_lvr_6a12b1cf a skos:Concept ;
     skos:prefLabel "Balkenkopf"@de,
         "beam end"@en ;
     skos:scopeNote "Der Balkenkopf kann in einer Mauer oder Wand liegen aber auch darüber hinaus ragen."@de .
+
+ha:concept_lvr_6a280048 a skos:Concept ;
+    skos:broader ha:concept_lvr_0b0ab948 ;
+    skos:definition "Ein Töpferofen ist ein Brennofen, in dem aus Ton gefertigte Waren zur Gebrauchsfähigkeit fest gebrannt werden. Dessen Bau, Form und Einrichtungen richten sich nach der Beschaffenheit der zu brennenden Ware und des Brennmaterials."@de ;
+    skos:exactMatch <http://d-nb.info/gnd/4137493-9>,
+        <http://lvr.vocnet.org/wnk/wk004027>,
+        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/concept_a3558076>,
+        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/toepferofen>,
+        <http://www.wikidata.org/entity/Q1621967> ;
+    skos:inScheme hector:scheme ;
+    skos:prefLabel "forn de ceràmica"@ca,
+        "Töpferofen"@de,
+        "pottery kiln"@en,
+        "horno de cerámica"@es,
+        "four à poterie"@fr,
+        "pottenbakkersoven"@nl,
+        "forno de olaria"@pt,
+        "Keramikugn"@sv .
 
 ha:concept_lvr_6a2f2cc2 a skos:Concept ;
     skos:broader ha:concept_lvr_df806884 ;
@@ -56050,6 +55839,18 @@ ha:concept_lvr_724bd8e9 a skos:Concept ;
     skos:prefLabel "Kohlenmeiler"@de,
         "charcoal pile"@en .
 
+ha:concept_lvr_726e0b7b a skos:Concept ;
+    skos:broader ha:concept_lvr_c34a4649 ;
+    skos:definition "Ein Balken ist ein Bauteil, das als Träger horizontal gelagert ist und vertikal wirkende Kräfte aufnimmt und weitergibt."@de ;
+    skos:exactMatch <http://d-nb.info/gnd/4004336-8>,
+        <http://lvr.vocnet.org/wnk/wk003440>,
+        <http://vocab.getty.edu/aat/300001497>,
+        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/balken_bauteil>,
+        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/concept_27a878ce> ;
+    skos:inScheme hector:scheme ;
+    skos:prefLabel "Balken (Bauteil)"@de,
+        "beam (structural elements)"@en .
+
 ha:concept_lvr_7274da39 a skos:Concept ;
     skos:broader ha:concept_lvr_e2b68b4f ;
     skos:definition "Störung ist ein allgemeiner Begriff der Archäologie, der einen Bodeneingriff bezeichnet, der einen anderen Befund stört, z.B. überschneidet, überdeckt oder durchschneidet und relativchronologisch jünger als der gestörte Befund datiert wird."@de ;
@@ -56110,6 +55911,15 @@ ha:concept_lvr_745af75d a skos:Concept ;
     skos:inScheme hector:scheme ;
     skos:prefLabel "Halbbastion"@de,
         "demi-bastion"@en .
+
+ha:concept_lvr_74ef5ca8 a skos:Concept ;
+    skos:broader ha:concept_lvr_c34a4649 ;
+    skos:exactMatch <http://lvr.vocnet.org/wnk/wk002614>,
+        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/concept_ce9682be>,
+        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/pfosten> ;
+    skos:inScheme hector:scheme ;
+    skos:prefLabel "Pfosten"@de,
+        "earthfast post"@en .
 
 ha:concept_lvr_75019dbc a skos:Concept ;
     skos:broader ha:concept_lvr_8f91b0c3 ;
@@ -56198,6 +56008,16 @@ ha:concept_lvr_7611c8a8 a skos:Concept ;
     skos:inScheme hector:scheme ;
     skos:prefLabel "Helmbusch"@de,
         "Helmbusch"@en .
+
+ha:concept_lvr_762f2a55 a skos:Concept ;
+    skos:broader ha:concept_lvr_23a4c8bb ;
+    skos:exactMatch <http://lvr.vocnet.org/wnk/wk001855>,
+        <http://lvr.vocnet.org/wnk/wk014615>,
+        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/concept_11bf9505>,
+        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/concept_7d165fc9> ;
+    skos:inScheme hector:scheme ;
+    skos:prefLabel "Schiffswerft"@de,
+        "dockyard"@en .
 
 ha:concept_lvr_7643f26e a skos:Concept ;
     skos:broader ha:concept_lvr_2a3ae382 ;
@@ -57528,6 +57348,18 @@ ha:concept_lvr_8fc7af44 a skos:Concept ;
         "niche"@en ;
     skos:scopeNote "Wichtig an der Nische ist, dass sie zur Außenseite nicht vortritt. Andernfalls handelt es sich um einen Erker oder eine Auslucht. Im modernen Innenausbau kann eine Nische auch aus Leichtbauteilen hergestellt werden."@de .
 
+ha:concept_lvr_8fdb870f a skos:Concept ;
+    skos:broader ha:concept_lvr_d20451ad ;
+    skos:definition "Ein Schiff ist ein größeres Wasserfahrzeug, das auf dem Wasser schwimmt und über einen eigenen Antrieb in Form von Segeln, Motoren oder Riemen verfügt. Es besitzt einen länglichen Rumpf, selten mehrere, der an einem oder beiden Enden schmal oder spitz zuläuft. Im Unterschied zum Boot ist es größer und aufgrund seiner Bauweise in der Regel seetüchtiger."@de ;
+    skos:exactMatch <http://lvr.vocnet.org/wnk/wk004181>,
+        <http://vocab.getty.edu/aat/300082981>,
+        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/concept_43a7edc0>,
+        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/schiff_wasserfahrzeug>,
+        <https://www.wikidata.org/wiki/Q11446> ;
+    skos:inScheme hector:scheme ;
+    skos:prefLabel "Schiff (Wasserfahrzeug)"@de,
+        "ship (watercraft)"@en .
+
 ha:concept_lvr_9014e9ce a skos:Concept ;
     skos:broader ha:concept_1039d1bf ;
     skos:definition "Beleuchtungskörper, der mit Ölen als Brennstoff betrieben wird"@de,
@@ -57817,6 +57649,16 @@ ha:concept_lvr_97908e2c a skos:Concept ;
     skos:inScheme hector:scheme ;
     skos:prefLabel "Unterstand"@de,
         "dugout"@en .
+
+ha:concept_lvr_979920be a skos:Concept ;
+    skos:broader ha:concept_lvr_e2b68b4f ;
+    skos:exactMatch <http://d-nb.info/gnd/4041358-5>,
+        <http://lvr.vocnet.org/wnk/wk008920>,
+        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/concept_011de187>,
+        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/natur> ;
+    skos:inScheme hector:scheme ;
+    skos:prefLabel "Natur"@de,
+        "nature"@en .
 
 ha:concept_lvr_984e2675 a skos:Concept ;
     skos:broader ha:concept_lvr_759a4771 ;
@@ -58385,6 +58227,19 @@ ha:concept_lvr_a3b95d8e a skos:Concept ;
     skos:prefLabel "Scheibenfibel"@de,
         "disc brooch"@en .
 
+ha:concept_lvr_a3dbc20d a skos:Concept ;
+    skos:broader ha:concept_lvr_d20451ad ;
+    skos:definition "Ein Flugzeug ist ein Luftfahrzeug mit festen Tragflächen, das schwerer ist als die verdrängte Luftmasse und durch dynamischen Auftrieb fliegt."@de ;
+    skos:exactMatch <http://d-nb.info/gnd/4017672-1>,
+        <http://lvr.vocnet.org/wnk/wk004184>,
+        <http://vocab.getty.edu/aat/300212616>,
+        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/concept_63240831>,
+        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/flugzeug>,
+        <https://www.wikidata.org/wiki/Q197> ;
+    skos:inScheme hector:scheme ;
+    skos:prefLabel "Flugzeug"@de,
+        "plane (aircraft)"@en .
+
 ha:concept_lvr_a3ecf520 a skos:Concept ;
     skos:broader ha:concept_lvr_759a4771 ;
     skos:exactMatch <http://lvr.vocnet.org/wnk/wk019091>,
@@ -58478,6 +58333,19 @@ ha:concept_lvr_a5a6037d a skos:Concept ;
     skos:inScheme hector:scheme ;
     skos:prefLabel "Schicht"@de,
         "stratum"@en .
+
+ha:concept_lvr_a5d18359 a skos:Concept ;
+    skos:broader ha:concept_lvr_49f89310 ;
+    skos:definition "Ein Skelett ist der Bestandteil eines Tiers oder Menschen, der das tragende Gerüst aus festem Gewebe bildet. So handelt es sich dabei etwa bei Wirbeltieren um die Gesamtheit der Knochen oder bei bestimmten Fischen um die der Knorpel."@de ;
+    skos:exactMatch <http://d-nb.info/gnd/4133111-4>,
+        <http://lvr.vocnet.org/wnk/wk008736>,
+        <http://vocab.getty.edu/aat/300191778>,
+        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/concept_1b073f52>,
+        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/skelett_koerperbestandteil>,
+        <https://www.wikidata.org/wiki/Q7881> ;
+    skos:inScheme hector:scheme ;
+    skos:prefLabel "Skelett (Körperbestandteil)"@de,
+        "skeleton (animal component)"@en .
 
 ha:concept_lvr_a5fd4fd2 a skos:Concept ;
     skos:broader ha:facet_kiln_components ;
@@ -59123,6 +58991,18 @@ ha:concept_lvr_b35d3168 a skos:Concept ;
         "hatchet"@en ;
     skos:scopeNote "Ein Beil dient zum Fällen von Bäumen oder der Bearbeitung von Holz."@de .
 
+ha:concept_lvr_b38c869e a skos:Concept ;
+    skos:broader ha:concept_lvr_a19ca4e1 ;
+    skos:definition "Eine Aschenkiste ist ein Behältnis, in dem die Reste einer Brandbestattung aufbewahrt werden."@de ;
+    skos:editorialNote "Benutzt für das Behältnis zur Aufbewahrung von Resten einer Brandbestattung; für den Bestandteil eines Ofens siehe Aschkasten."@de ;
+    skos:exactMatch <http://lvr.vocnet.org/wnk/wk004112>,
+        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/aschenkiste>,
+        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/concept_7a577f67> ;
+    skos:inScheme hector:scheme ;
+    skos:prefLabel "Aschenkiste"@de,
+        "ash box"@en ;
+    skos:scopeNote "Eine Aschenkiste ist ähnlich einem Sarkophag, kann aber deutlich kleiner sein. Sie nimmt die vom Verbrennungsplatz ausgelesenen Reste der Brandbestattung auf. Eine Aschenkiste muss nicht in der Erde bestattet sein."@de .
+
 ha:concept_lvr_b3a13b2e a skos:Concept ;
     skos:broader ha:concept_lvr_c34a4649 ;
     skos:exactMatch <http://lvr.vocnet.org/wnk/wk007071>,
@@ -59331,6 +59211,18 @@ ha:concept_lvr_b6572d5d a skos:Concept ;
         "retting pond"@en ;
     skos:scopeNote "Dadurch löst sich die spinnbare Flachsfaser von den holzigen Pflanzenbestandteilen."@de .
 
+ha:concept_lvr_b6bc715a a skos:Concept ;
+    skos:broader ha:concept_lvr_c34a4649 ;
+    skos:definition "Eine Wand ist ein Architekturelement, das einen Raum in der Senkrechten in voller Höhe und Breite begrenzt. Besteht die Raumbegrenzung aus Mauern, so meint Wand lediglich die sichtbare Oberfläche."@de ;
+    skos:exactMatch <http://d-nb.info/gnd/4064516-2>,
+        <http://lvr.vocnet.org/wnk/wk000153>,
+        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/concept_0efe7e03>,
+        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/wand_architektur>,
+        <https://data.cultureelerfgoed.nl/term/id/abr/2/ab585838-944c-4453-ae84-4d98e5322a74> ;
+    skos:inScheme hector:scheme ;
+    skos:prefLabel "Wand (Architektur)"@de,
+        "wall"@en .
+
 ha:concept_lvr_b6e9f6ca a skos:Concept ;
     skos:broader ha:concept_lvr_c34a4649 ;
     skos:exactMatch <http://lvr.vocnet.org/wnk/wk008636>,
@@ -59448,6 +59340,19 @@ ha:concept_lvr_b99bc720 a skos:Concept ;
     skos:inScheme hector:scheme ;
     skos:prefLabel "Streifenhaus"@de .
 
+ha:concept_lvr_b9b8016a a skos:Concept ;
+    skos:broader ha:concept_lvr_c34a4649 ;
+    skos:exactMatch <http://d-nb.info/gnd/4155746-3>,
+        <http://lvr.vocnet.org/wnk/wk004686>,
+        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/concept_ee7dfd2e>,
+        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/fussbodenmosaik>,
+        <http://www.wikidata.org/entity/Q120714483>,
+        <https://d-nb.info/gnd/4155746-3> ;
+    skos:inScheme hector:scheme ;
+    skos:prefLabel "Fußbodenmosaik"@de,
+        "mosaic pavement"@en,
+        "mosaico pavimentale (esterni)"@it .
+
 ha:concept_lvr_b9fa1490 a skos:Concept ;
     skos:broader ha:concept_lvr_014bb9f5 ;
     skos:definition "Eine Waldweide ist eine Weide, die sich im Wald befindet."@de ;
@@ -59525,6 +59430,18 @@ ha:concept_lvr_bb071caa a skos:Concept ;
     skos:inScheme hector:scheme ;
     skos:prefLabel "Plakette"@de,
         "mark"@en .
+
+ha:concept_lvr_bb1d9135 a skos:Concept ;
+    skos:broader ha:concept_lvr_d77d1b65 ;
+    skos:definition "Ein Hypokaustum ist eine Fußbodenheizung, die für einzelne Räume in römischen Thermen, vornehmen Wohnhäusern, Villen und Palästen verwendet wurde."@de ;
+    skos:exactMatch <http://d-nb.info/gnd/4139572-4>,
+        <http://lvr.vocnet.org/wnk/wk004130>,
+        <http://vocab.getty.edu/aat/300004277>,
+        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/concept_4355beb6>,
+        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/hypokaustum> ;
+    skos:inScheme hector:scheme ;
+    skos:prefLabel "Hypokaustum"@de,
+        "hypocaust"@en .
 
 ha:concept_lvr_bb2312cc a skos:Concept ;
     skos:broader ha:concept_lvr_03dd1516 ;
@@ -59676,7 +59593,7 @@ ha:concept_lvr_be051da7 a skos:Concept ;
 ha:concept_lvr_be81cad0 a skos:Concept ;
     skos:broader ha:concept_lvr_759a4771 ;
     skos:definition "Ein Toilettegerät ist ein Gerät zur Körperpflege, Hygiene und Gesundheitsvorsorge, das in der Regel aus Metall oder Knochen gefertigt war."@de ;
-    skos:editorialNote """Nur im historischen und archäologischen Kontext zu verwenden.\r
+    skos:editorialNote """Nur im historischen und archäologischen Kontext zu verwenden.\r\r
 Überschneidung mit medizinischem Gerät."""@de ;
     skos:exactMatch <http://lvr.vocnet.org/wnk/wk019265>,
         <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/toilettegeraet>,
@@ -60339,6 +60256,18 @@ ha:concept_lvr_ce234dba a skos:Concept ;
     skos:prefLabel "Granate"@de,
         "grenade"@en .
 
+ha:concept_lvr_ce31e19d a skos:Concept ;
+    skos:broader ha:concept_02c98a2e ;
+    skos:definition "Ein Fußboden ist ein Bauteil, der einen Raum als begehbare Fläche nach unten hin begrenzt."@de ;
+    skos:exactMatch <http://d-nb.info/gnd/4018987-9>,
+        <http://lvr.vocnet.org/wnk/wk004135>,
+        <http://vocab.getty.edu/aat/300002060>,
+        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/concept_9f38e244>,
+        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/fussboden> ;
+    skos:inScheme hector:scheme ;
+    skos:prefLabel "Fußboden"@de,
+        "floor (surface element)"@en .
+
 ha:concept_lvr_ce45a9e7 a skos:Concept ;
     skos:altLabel "Kreisgrabensegment"@de ;
     skos:broader ha:concept_lvr_2a3ae382 ;
@@ -60528,7 +60457,7 @@ ha:concept_lvr_d17faabd a skos:Concept ;
 ha:concept_lvr_d18f5d09 a skos:Concept ;
     skos:broader ha:concept_lvr_c2dd15ba ;
     skos:definition "Eine Gaststätte ist ein Bewirtungsbetrieb, in dem man gegen Bezahlung Getränke und Speisen erhalten kann."@de ;
-    skos:editorialNote """Benutzt für den Bewirtungsbetrieb ohne Übernachtungsmöglichkeit. Für den Bewirtungsbetrieb, der auch Übernachtungsunterkünfte anbietet, siehe Gasthof. \r
+    skos:editorialNote """Benutzt für den Bewirtungsbetrieb ohne Übernachtungsmöglichkeit. Für den Bewirtungsbetrieb, der auch Übernachtungsunterkünfte anbietet, siehe Gasthof. \r\r
 Für den Bewirtungsbetrieb, der vorrangig Speisen anbietet, siehe Restaurant."""@de ;
     skos:exactMatch <http://d-nb.info/gnd/4071600-4>,
         <http://lvr.vocnet.org/wnk/wk000150>,
@@ -60751,6 +60680,16 @@ ha:concept_lvr_d5f51540 a skos:Concept ;
     skos:inScheme hector:scheme ;
     skos:prefLabel "Aufschüttung"@de,
         "embankment"@en .
+
+ha:concept_lvr_d60226da a skos:Concept ;
+    skos:broader ha:concept_lvr_c34a4649 ;
+    skos:definition "Eine Türschwelle ist ein Bauteil, das als Bestandteil einiger Türen deren Öffnung nach unten abschließt."@de ;
+    skos:exactMatch <http://lvr.vocnet.org/wnk/wk004109>,
+        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/concept_6e38931f>,
+        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/tuerschwelle> ;
+    skos:inScheme hector:scheme ;
+    skos:prefLabel "Türschwelle"@de,
+        "doorsill"@en .
 
 ha:concept_lvr_d605be0c a skos:Concept ;
     skos:broader ha:concept_f17f6e04 ;
@@ -63530,19 +63469,6 @@ ha:concept_0210fcfc a skos:Concept ;
     skos:prefLabel "Eurydike"@de,
         "Eurydice"@en .
 
-ha:concept_02fc610a a skos:Concept ;
-    skos:broader ha:concept_b68c078c ;
-    skos:definition "größere, zentralisierte und abgegrenzte Siedlung (nach Anzahl der Einwohner)"@de,
-        "large human settlement"@en,
-        "insediamento umano esteso e stabile"@it ;
-    skos:exactMatch <http://lvr.vocnet.org/wnk/wk000436>,
-        <http://vocab.getty.edu/aat/300008389>,
-        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/concept_298def13> ;
-    skos:inScheme hector:scheme ;
-    skos:prefLabel "Stadt"@de,
-        "City"@en,
-        "città"@it .
-
 ha:concept_035aed42 a skos:Concept ;
     skos:broader ha:concept_8bf08032,
         ha:concept_b699339d ;
@@ -64789,15 +64715,6 @@ ha:concept_37a0f090 a skos:Concept ;
     skos:prefLabel "Pelasger"@de,
         "Pelasgians"@en .
 
-ha:concept_37a37188 a skos:Concept ;
-    skos:broader ha:concept_ba86f5eb ;
-    skos:definition "Eine Basilika ist eine größere Halle, in der in römischer Zeit in größeren Orten Handelsgeschäfte, Versammlungen oder Gerichtsverhandlungen abgehalten wurden."@de ;
-    skos:exactMatch <http://lvr.vocnet.org/wnk/wk004105>,
-        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/concept_c7efef30> ;
-    skos:inScheme hector:scheme ;
-    skos:prefLabel "Basilika"@de,
-        "Basilica"@en .
-
 ha:concept_37ad5964 a skos:Concept ;
     skos:broader ha:concept_32ca5e5b,
         ha:concept_a1d36f40 ;
@@ -65300,18 +65217,6 @@ ha:concept_4c86b6ef a skos:Concept ;
     skos:inScheme hector:scheme ;
     skos:prefLabel "Naxisch Orientalisierend"@de,
         "Naxian Orientalizing"@en .
-
-ha:concept_4cb6151c a skos:Concept ;
-    skos:broader ha:concept_587ea243 ;
-    skos:definition "In antiken römischen Siedlungen wird so eine unbebaute Fläche bezeichnet, die als Markt- oder Versammlungsplatz oder als Ort für öffentliche oder Rechtsgeschäfte dient. Für einen Stadtraum mit ähnlicher Funktion in der griechischen Antike ist \"Agora\" zu verwenden."@de,
-        "In ancient Roman settlements, open spaces used as marketplaces or general public meeting places and places for judicial and public business. For similar spaces in ancient Greek settlements, use \"agoras.\""@en ;
-    skos:exactMatch <http://d-nb.info/gnd/4155090-0>,
-        <http://lvr.vocnet.org/wnk/wk007146>,
-        <http://vocab.getty.edu/aat/300008085>,
-        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/concept_bbc55d56> ;
-    skos:inScheme hector:scheme ;
-    skos:prefLabel "Forum"@de,
-        "Forum"@en .
 
 ha:concept_4ced0cf3 a skos:Concept ;
     skos:broader ha:concept_04320304,
@@ -68615,19 +68520,6 @@ ha:concept_c293e3c3 a skos:Concept ;
     skos:prefLabel "Sokos"@de,
         "Sokos"@en .
 
-ha:concept_c2cfe7dd a skos:Concept ;
-    skos:broader ha:concept_b68c078c ;
-    skos:definition "befestigte, stadtartig angelegte Siedlung vorrömischer Zeit"@de,
-        "large hilltop and fortified Iron Age settlement in Western Europe"@en ;
-    skos:exactMatch <http://d-nb.info/gnd/4172643-1>,
-        <http://lvr.vocnet.org/wnk/wk004250>,
-        <http://vocab.getty.edu/aat/300008396>,
-        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/concept_b479e091> ;
-    skos:inScheme hector:scheme ;
-    skos:prefLabel "Oppidum"@de,
-        "Oppidum"@en,
-        "oppidum"@it .
-
 ha:concept_c2d45cb4 a skos:Concept ;
     skos:broader ha:concept_32ca5e5b,
         ha:concept_6f5147be ;
@@ -70320,16 +70212,6 @@ ha:concept_fff475b9 a skos:Concept ;
     skos:inScheme hector:scheme ;
     skos:prefLabel "Thymötes"@de .
 
-ha:concept_lvr_06ce4bfb a skos:Concept ;
-    skos:broader ha:concept_lvr_0b0ab948 ;
-    skos:exactMatch <http://d-nb.info/gnd/4179786-3>,
-        <http://lvr.vocnet.org/wnk/wk003595>,
-        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/concept_47bbc218>,
-        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/schmelzofen> ;
-    skos:inScheme hector:scheme ;
-    skos:prefLabel "Schmelzofen"@de,
-        "melting furnace"@en .
-
 ha:concept_lvr_12621596 a skos:Concept ;
     skos:altLabel "Kochtöpfe"@de ;
     skos:broader ha:concept_lvr_9e45ec1b ;
@@ -70369,43 +70251,6 @@ ha:concept_lvr_389e0f33 a skos:Concept ;
     skos:prefLabel "Brandschicht"@de,
         "burnt layer"@en .
 
-ha:concept_lvr_4126fa58 a skos:Concept ;
-    skos:broader ha:concept_02c98a2e ;
-    skos:definition "Ein Gewölbe ist ein Bauteil, der als gebogene Fläche einen Raum nach oben abschließt."@de ;
-    skos:exactMatch <http://d-nb.info/gnd/4197155-3>,
-        <http://lvr.vocnet.org/wnk/wk001370>,
-        <http://vocab.getty.edu/aat/300001324>,
-        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/concept_a0fd67d5>,
-        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/gewoelbe_bauteil> ;
-    skos:inScheme hector:scheme ;
-    skos:prefLabel "Gewölbe (Bauteil)"@de,
-        "vault (structural element)"@en .
-
-ha:concept_lvr_45b8cd70 a skos:Concept ;
-    skos:broader ha:concept_lvr_4fabd679 ;
-    skos:definition "in der Römischen Republik ursprünglich das Zelt, später allgemein der Sitz des Befehlshabers in einem Legionslager"@de,
-        "primarily the commander’s residence in Roman imperial military bases but also by extension an emperor or governor's non-urban residence; compare with principia"@en ;
-    skos:exactMatch <http://lvr.vocnet.org/wnk/wk004224>,
-        <http://vocab.getty.edu/aat/300005636>,
-        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/arch_vocab_rhineland/concept_760c8cee>,
-        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/concept_81661f83>,
-        <http://www.wikidata.org/entity/Q1309666>,
-        <https://d-nb.info/gnd/4175557-1> ;
-    skos:inScheme hector:scheme ;
-    skos:prefLabel "pretori"@ca,
-        "Praetorium"@de,
-        "Πραιτώριο"@el,
-        "praetorium"@en,
-        "pretorio"@es,
-        "prétoire"@fr,
-        "praetorium"@it,
-        "プラエトリウム"@ja,
-        "praetorium"@nl,
-        "Pretorium"@pl,
-        "pretório"@pt,
-        "praetorium"@tr,
-        "总督宫（君士坦丁堡）"@zh .
-
 ha:concept_lvr_5171aa9e a skos:Concept ;
     skos:broader ha:concept_e113c481 ;
     skos:definition "Straße zur Zeit des Römischen Reiches"@de,
@@ -70433,15 +70278,6 @@ ha:concept_lvr_5171aa9e a skos:Concept ;
         "Antik Roma yolları"@tr,
         "羅馬道路"@zh .
 
-ha:concept_lvr_5917763e a skos:Concept ;
-    skos:broader ha:concept_lvr_0b0ab948 ;
-    skos:definition "Ein Glasofen ist ein Ofen, in dem Glas hergestellt oder bearbeitet wird."@de ;
-    skos:exactMatch <http://lvr.vocnet.org/wnk/wk012181>,
-        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/concept_f7e6b9b5>,
-        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/glasofen> ;
-    skos:inScheme hector:scheme ;
-    skos:prefLabel "Glasofen"@de .
-
 ha:concept_lvr_5e8da894 a skos:Concept ;
     skos:broader ha:concept_lvr_759a4771 ;
     skos:exactMatch <http://lvr.vocnet.org/wnk/wk019266>,
@@ -70451,109 +70287,12 @@ ha:concept_lvr_5e8da894 a skos:Concept ;
     skos:prefLabel "Töpfereigerät"@de,
         "pottery tool"@en .
 
-ha:concept_lvr_62a6aaa8 a skos:Concept ;
-    skos:broader ha:facet_find_context ;
-    skos:editorialNote "Benutzt für Funde, die als Quelle im Rahmen einer wissenschaftlichen Untersuchung genutzt werden können."@de ;
-    skos:exactMatch <http://d-nb.info/gnd/4071507-3>,
-        <http://lvr.vocnet.org/wnk/wk009593>,
-        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/concept_c97f7c4d>,
-        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/fund_objekt>,
-        <http://www.wikidata.org/entity/Q10855061> ;
-    skos:inScheme hector:scheme ;
-    skos:prefLabel "إكتشاف أثري"@ar,
-        "troballa arqueològica"@ca,
-        "arkæologisk fund"@da,
-        "Fund (Objekt)"@de,
-        "αρχαιολογικό εύρημα"@el,
-        "find"@en,
-        "hallazgo arqueológico"@es,
-        "découverte archéologique"@fr,
-        "reperto archeologico"@it,
-        "遺物"@ja,
-        "archeologische vondst"@nl,
-        "znalezisko archeologiczne"@pl,
-        "achado arqueológico"@pt,
-        "arkeologiskt fynd"@sv,
-        "arkeolojik buluntu"@tr,
-        "考古發現"@zh .
-
-ha:concept_lvr_6359c916 a skos:Concept ;
-    skos:broader ha:concept_lvr_df806884 ;
-    skos:definition "Ein Grenzstein ist ein Bauwerk, das im Gelände der Kennzeichnung eines eingemessenen Grenzpunktes dient."@de ;
-    skos:exactMatch <http://d-nb.info/gnd/4138134-8>,
-        <http://lvr.vocnet.org/wnk/wk001245>,
-        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/concept_5de34a8e>,
-        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/grenzstein> ;
-    skos:inScheme hector:scheme ;
-    skos:prefLabel "Grenzstein"@de,
-        "boundary marker"@en .
-
 ha:concept_lvr_67f431a4 a skos:Concept ;
     skos:broader ha:concept_3c6e3c0b ;
     skos:exactMatch <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/concept_2b8899a6> ;
     skos:inScheme hector:scheme ;
     skos:narrower ha:concept_lvr_8eef97c0 ;
     skos:prefLabel "Pfostenbau"@de .
-
-ha:concept_lvr_68ac4503 a skos:Concept ;
-    skos:broader ha:concept_lvr_df806884 ;
-    skos:exactMatch <http://d-nb.info/gnd/4038439-1>,
-        <http://lvr.vocnet.org/wnk/wk001151>,
-        <http://vocab.getty.edu/aat/300006973>,
-        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/concept_eac35f56>,
-        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/meilenstein_entfernungsanzeiger> ;
-    skos:inScheme hector:scheme ;
-    skos:prefLabel "Meilenstein (Entfernungsanzeiger)"@de,
-        "milestone"@en .
-
-ha:concept_lvr_6a280048 a skos:Concept ;
-    skos:broader ha:concept_lvr_0b0ab948 ;
-    skos:definition "Ein Töpferofen ist ein Brennofen, in dem aus Ton gefertigte Waren zur Gebrauchsfähigkeit fest gebrannt werden. Dessen Bau, Form und Einrichtungen richten sich nach der Beschaffenheit der zu brennenden Ware und des Brennmaterials."@de ;
-    skos:exactMatch <http://d-nb.info/gnd/4137493-9>,
-        <http://lvr.vocnet.org/wnk/wk004027>,
-        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/concept_a3558076>,
-        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/toepferofen>,
-        <http://www.wikidata.org/entity/Q1621967> ;
-    skos:inScheme hector:scheme ;
-    skos:prefLabel "forn de ceràmica"@ca,
-        "Töpferofen"@de,
-        "pottery kiln"@en,
-        "horno de cerámica"@es,
-        "four à poterie"@fr,
-        "pottenbakkersoven"@nl,
-        "forno de olaria"@pt,
-        "Keramikugn"@sv .
-
-ha:concept_lvr_726e0b7b a skos:Concept ;
-    skos:broader ha:concept_lvr_c34a4649 ;
-    skos:definition "Ein Balken ist ein Bauteil, das als Träger horizontal gelagert ist und vertikal wirkende Kräfte aufnimmt und weitergibt."@de ;
-    skos:exactMatch <http://d-nb.info/gnd/4004336-8>,
-        <http://lvr.vocnet.org/wnk/wk003440>,
-        <http://vocab.getty.edu/aat/300001497>,
-        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/balken_bauteil>,
-        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/concept_27a878ce> ;
-    skos:inScheme hector:scheme ;
-    skos:prefLabel "Balken (Bauteil)"@de,
-        "beam (structural elements)"@en .
-
-ha:concept_lvr_74ef5ca8 a skos:Concept ;
-    skos:broader ha:concept_lvr_c34a4649 ;
-    skos:exactMatch <http://lvr.vocnet.org/wnk/wk002614>,
-        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/concept_ce9682be>,
-        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/pfosten> ;
-    skos:inScheme hector:scheme ;
-    skos:prefLabel "Pfosten"@de,
-        "earthfast post"@en .
-
-ha:concept_lvr_762f2a55 a skos:Concept ;
-    skos:broader ha:concept_lvr_23a4c8bb ;
-    skos:exactMatch <http://lvr.vocnet.org/wnk/wk001855>,
-        <http://lvr.vocnet.org/wnk/wk014615>,
-        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/concept_11bf9505>,
-        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/concept_7d165fc9> ;
-    skos:inScheme hector:scheme ;
-    skos:prefLabel "Schiffswerft"@de,
-        "dockyard"@en .
 
 ha:concept_lvr_8184bc0e a skos:Concept ;
     skos:altLabel "südgallisch"@de,
@@ -70593,18 +70332,6 @@ ha:concept_lvr_849fc8a4 a skos:Concept ;
     skos:narrower ha:concept_lvr_b48a6ad8 ;
     skos:prefLabel "Gefäß und Behältnis"@de .
 
-ha:concept_lvr_8fdb870f a skos:Concept ;
-    skos:broader ha:concept_lvr_d20451ad ;
-    skos:definition "Ein Schiff ist ein größeres Wasserfahrzeug, das auf dem Wasser schwimmt und über einen eigenen Antrieb in Form von Segeln, Motoren oder Riemen verfügt. Es besitzt einen länglichen Rumpf, selten mehrere, der an einem oder beiden Enden schmal oder spitz zuläuft. Im Unterschied zum Boot ist es größer und aufgrund seiner Bauweise in der Regel seetüchtiger."@de ;
-    skos:exactMatch <http://lvr.vocnet.org/wnk/wk004181>,
-        <http://vocab.getty.edu/aat/300082981>,
-        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/concept_43a7edc0>,
-        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/schiff_wasserfahrzeug>,
-        <https://www.wikidata.org/wiki/Q11446> ;
-    skos:inScheme hector:scheme ;
-    skos:prefLabel "Schiff (Wasserfahrzeug)"@de,
-        "ship (watercraft)"@en .
-
 ha:concept_lvr_91acb825 a skos:Concept ;
     skos:broader ha:concept_20fb0cda,
         ha:concept_d33a8f22 ;
@@ -70613,16 +70340,6 @@ ha:concept_lvr_91acb825 a skos:Concept ;
         <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/concept_3a4b4aa2> ;
     skos:inScheme hector:scheme ;
     skos:prefLabel "Beigabennische"@de .
-
-ha:concept_lvr_979920be a skos:Concept ;
-    skos:broader ha:concept_lvr_e2b68b4f ;
-    skos:exactMatch <http://d-nb.info/gnd/4041358-5>,
-        <http://lvr.vocnet.org/wnk/wk008920>,
-        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/concept_011de187>,
-        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/natur> ;
-    skos:inScheme hector:scheme ;
-    skos:prefLabel "Natur"@de,
-        "nature"@en .
 
 ha:concept_lvr_9e45ec1b a skos:Concept ;
     skos:broader ha:concept_43d07f2a ;
@@ -70636,44 +70353,6 @@ ha:concept_lvr_9e45ec1b a skos:Concept ;
     skos:prefLabel "Topf"@de,
         "pot"@en .
 
-ha:concept_lvr_a3dbc20d a skos:Concept ;
-    skos:broader ha:concept_lvr_d20451ad ;
-    skos:definition "Ein Flugzeug ist ein Luftfahrzeug mit festen Tragflächen, das schwerer ist als die verdrängte Luftmasse und durch dynamischen Auftrieb fliegt."@de ;
-    skos:exactMatch <http://d-nb.info/gnd/4017672-1>,
-        <http://lvr.vocnet.org/wnk/wk004184>,
-        <http://vocab.getty.edu/aat/300212616>,
-        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/concept_63240831>,
-        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/flugzeug>,
-        <https://www.wikidata.org/wiki/Q197> ;
-    skos:inScheme hector:scheme ;
-    skos:prefLabel "Flugzeug"@de,
-        "plane (aircraft)"@en .
-
-ha:concept_lvr_a5d18359 a skos:Concept ;
-    skos:broader ha:concept_lvr_49f89310 ;
-    skos:definition "Ein Skelett ist der Bestandteil eines Tiers oder Menschen, der das tragende Gerüst aus festem Gewebe bildet. So handelt es sich dabei etwa bei Wirbeltieren um die Gesamtheit der Knochen oder bei bestimmten Fischen um die der Knorpel."@de ;
-    skos:exactMatch <http://d-nb.info/gnd/4133111-4>,
-        <http://lvr.vocnet.org/wnk/wk008736>,
-        <http://vocab.getty.edu/aat/300191778>,
-        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/concept_1b073f52>,
-        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/skelett_koerperbestandteil>,
-        <https://www.wikidata.org/wiki/Q7881> ;
-    skos:inScheme hector:scheme ;
-    skos:prefLabel "Skelett (Körperbestandteil)"@de,
-        "skeleton (animal component)"@en .
-
-ha:concept_lvr_b38c869e a skos:Concept ;
-    skos:broader ha:concept_lvr_a19ca4e1 ;
-    skos:definition "Eine Aschenkiste ist ein Behältnis, in dem die Reste einer Brandbestattung aufbewahrt werden."@de ;
-    skos:editorialNote "Benutzt für das Behältnis zur Aufbewahrung von Resten einer Brandbestattung; für den Bestandteil eines Ofens siehe Aschkasten."@de ;
-    skos:exactMatch <http://lvr.vocnet.org/wnk/wk004112>,
-        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/aschenkiste>,
-        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/concept_7a577f67> ;
-    skos:inScheme hector:scheme ;
-    skos:prefLabel "Aschenkiste"@de,
-        "ash box"@en ;
-    skos:scopeNote "Eine Aschenkiste ist ähnlich einem Sarkophag, kann aber deutlich kleiner sein. Sie nimmt die vom Verbrennungsplatz ausgelesenen Reste der Brandbestattung auf. Eine Aschenkiste muss nicht in der Erde bestattet sein."@de .
-
 ha:concept_lvr_b66df0f9 a skos:Concept ;
     skos:broader ha:concept_ede4a1b9,
         ha:concept_lvr_2e8b5c72 ;
@@ -70685,18 +70364,6 @@ ha:concept_lvr_b66df0f9 a skos:Concept ;
         "spring sanctuary"@en ;
     skos:scopeNote "Die lebensspendende, gesundheitsspendende und fruchtbarkeitsspendende Rolle des Wassers sowie der Glaube an den Sitz über- und unterirdischer Kräfte an Quellen bilden den kultisch-religiösen Hintergrund."@de .
 
-ha:concept_lvr_b6bc715a a skos:Concept ;
-    skos:broader ha:concept_lvr_c34a4649 ;
-    skos:definition "Eine Wand ist ein Architekturelement, das einen Raum in der Senkrechten in voller Höhe und Breite begrenzt. Besteht die Raumbegrenzung aus Mauern, so meint Wand lediglich die sichtbare Oberfläche."@de ;
-    skos:exactMatch <http://d-nb.info/gnd/4064516-2>,
-        <http://lvr.vocnet.org/wnk/wk000153>,
-        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/concept_0efe7e03>,
-        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/wand_architektur>,
-        <https://data.cultureelerfgoed.nl/term/id/abr/2/ab585838-944c-4453-ae84-4d98e5322a74> ;
-    skos:inScheme hector:scheme ;
-    skos:prefLabel "Wand (Architektur)"@de,
-        "wall"@en .
-
 ha:concept_lvr_b9167840 a skos:Concept ;
     skos:broader ha:concept_4b7568f8,
         ha:concept_lvr_53b0a989 ;
@@ -70706,31 +70373,6 @@ ha:concept_lvr_b9167840 a skos:Concept ;
     skos:prefLabel "Klostermauer"@de,
         "monastery wall"@en .
 
-ha:concept_lvr_b9b8016a a skos:Concept ;
-    skos:broader ha:concept_lvr_c34a4649 ;
-    skos:exactMatch <http://d-nb.info/gnd/4155746-3>,
-        <http://lvr.vocnet.org/wnk/wk004686>,
-        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/concept_ee7dfd2e>,
-        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/fussbodenmosaik>,
-        <http://www.wikidata.org/entity/Q120714483>,
-        <https://d-nb.info/gnd/4155746-3> ;
-    skos:inScheme hector:scheme ;
-    skos:prefLabel "Fußbodenmosaik"@de,
-        "mosaic pavement"@en,
-        "mosaico pavimentale (esterni)"@it .
-
-ha:concept_lvr_bb1d9135 a skos:Concept ;
-    skos:broader ha:concept_lvr_d77d1b65 ;
-    skos:definition "Ein Hypokaustum ist eine Fußbodenheizung, die für einzelne Räume in römischen Thermen, vornehmen Wohnhäusern, Villen und Palästen verwendet wurde."@de ;
-    skos:exactMatch <http://d-nb.info/gnd/4139572-4>,
-        <http://lvr.vocnet.org/wnk/wk004130>,
-        <http://vocab.getty.edu/aat/300004277>,
-        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/concept_4355beb6>,
-        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/hypokaustum> ;
-    skos:inScheme hector:scheme ;
-    skos:prefLabel "Hypokaustum"@de,
-        "hypocaust"@en .
-
 ha:concept_lvr_bd3df156 a skos:Concept ;
     skos:broader ha:concept_lvr_759a4771 ;
     skos:definition "Materialabfall ist ein Reststoff, der während des Produktionsprozesses anfällt."@de ;
@@ -70739,28 +70381,6 @@ ha:concept_lvr_bd3df156 a skos:Concept ;
     skos:inScheme hector:scheme ;
     skos:narrower ha:concept_lvr_04a45557 ;
     skos:prefLabel "Produktionsabfall"@de .
-
-ha:concept_lvr_ce31e19d a skos:Concept ;
-    skos:broader ha:concept_02c98a2e ;
-    skos:definition "Ein Fußboden ist ein Bauteil, der einen Raum als begehbare Fläche nach unten hin begrenzt."@de ;
-    skos:exactMatch <http://d-nb.info/gnd/4018987-9>,
-        <http://lvr.vocnet.org/wnk/wk004135>,
-        <http://vocab.getty.edu/aat/300002060>,
-        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/concept_9f38e244>,
-        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/fussboden> ;
-    skos:inScheme hector:scheme ;
-    skos:prefLabel "Fußboden"@de,
-        "floor (surface element)"@en .
-
-ha:concept_lvr_d60226da a skos:Concept ;
-    skos:broader ha:concept_lvr_c34a4649 ;
-    skos:definition "Eine Türschwelle ist ein Bauteil, das als Bestandteil einiger Türen deren Öffnung nach unten abschließt."@de ;
-    skos:exactMatch <http://lvr.vocnet.org/wnk/wk004109>,
-        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/concept_6e38931f>,
-        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/tuerschwelle> ;
-    skos:inScheme hector:scheme ;
-    skos:prefLabel "Türschwelle"@de,
-        "doorsill"@en .
 
 ha:concept_lvr_e37aa0f1 a skos:Concept ;
     skos:broader ha:concept_lvr_ab3e794b ;
@@ -74575,6 +74195,18 @@ ha:concept_83893551 a skos:Concept ;
     skos:prefLabel "Eridanos"@de,
         "Eridanos"@en .
 
+ha:concept_843ccf4a a skos:Concept ;
+    skos:broader ha:concept_02c98a2e ;
+    skos:definition "Ein Turm ist ein hoch aufragendes Bauwerk mit relativ geringem Umfang. Er kann freistehend oder Teil eines größeren Bauwerks sein."@de ;
+    skos:exactMatch <http://d-nb.info/gnd/4203577-6>,
+        <http://lvr.vocnet.org/wnk/wk000068>,
+        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/concept_ed027b4f> ;
+    skos:inScheme hector:scheme ;
+    skos:narrower ha:concept_lvr_290cb2c7,
+        ha:concept_lvr_9f16574a ;
+    skos:prefLabel "Turm"@de,
+        "Tower"@en .
+
 ha:concept_84db0062 a skos:Concept ;
     skos:broader ha:concept_32ca5e5b,
         ha:concept_a1d36f40,
@@ -76008,6 +75640,20 @@ ha:concept_lvr_a2c8c65f a skos:Concept ;
     skos:prefLabel "Münze"@de,
         "coins"@en .
 
+ha:concept_lvr_db668453 a skos:Concept ;
+    skos:altLabel "Belag"@de,
+        "Pflasterung"@de ;
+    skos:broader ha:facet_archaeological_features ;
+    skos:definition "Befestigte Boden- oder Straßenoberfläche aus dicht gesetzten Steinen oder Kies."@de ;
+    skos:exactMatch <http://lvr.vocnet.org/wnk/wk001321>,
+        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/concept_5a1fc532>,
+        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/pflaster> ;
+    skos:inScheme hector:scheme ;
+    skos:narrower ha:concept_lvr_2dbf3ab8,
+        ha:concept_lvr_d8c1e4a9 ;
+    skos:prefLabel "Pflaster"@de,
+        "pavement"@en .
+
 ha:concept_lvr_dea6224b a skos:Concept ;
     skos:altLabel "Auxiliarlager"@de ;
     skos:broader ha:concept_lvr_873b5f57 ;
@@ -77000,6 +76646,25 @@ ha:concept_2ce08118 a skos:Concept ;
     skos:prefLabel "Phrygien"@de,
         "Phrygia"@en .
 
+ha:concept_2d69afae a skos:Concept ;
+    skos:altLabel "Platzanlage"@de,
+        "public square"@en ;
+    skos:broader ha:concept_587ea243 ;
+    skos:definition "freie Fläche im urbanen Raum"@de,
+        "open public spaces in cities or towns, usually rectilinear, surrounded by buildings, and often located at the junction of two or more thoroughfares"@en,
+        "spazio pubblico di raccolta racchiuso all'interno di un centro abitato"@it ;
+    skos:exactMatch <http://d-nb.info/gnd/4046326-6>,
+        <http://lvr.vocnet.org/wnk/wk003434>,
+        <http://vocab.getty.edu/aat/300008304>,
+        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/concept_3ce2e8f6> ;
+    skos:inScheme hector:scheme ;
+    skos:narrower ha:concept_31c9bebc,
+        ha:concept_93ff001e,
+        ha:concept_lvr_52c7e2e6 ;
+    skos:prefLabel "Platz"@de,
+        "Place"@en,
+        "piazza"@it .
+
 ha:concept_2d93745d a skos:Concept ;
     skos:altLabel "Porifera"@de,
         "Spongiaria"@de ;
@@ -77885,18 +77550,6 @@ ha:concept_825e35d9 a skos:Concept ;
     skos:inScheme hector:scheme ;
     skos:prefLabel "Orestes"@de,
         "Orestes"@en .
-
-ha:concept_843ccf4a a skos:Concept ;
-    skos:broader ha:concept_02c98a2e ;
-    skos:definition "Ein Turm ist ein hoch aufragendes Bauwerk mit relativ geringem Umfang. Er kann freistehend oder Teil eines größeren Bauwerks sein."@de ;
-    skos:exactMatch <http://d-nb.info/gnd/4203577-6>,
-        <http://lvr.vocnet.org/wnk/wk000068>,
-        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/concept_ed027b4f> ;
-    skos:inScheme hector:scheme ;
-    skos:narrower ha:concept_lvr_290cb2c7,
-        ha:concept_lvr_9f16574a ;
-    skos:prefLabel "Turm"@de,
-        "Tower"@en .
 
 ha:concept_852ad248 a skos:Concept ;
     skos:broader ha:concept_307ac7f6,
@@ -79030,20 +78683,6 @@ ha:concept_lvr_ad2a5eae a skos:Concept ;
         "碗"@zh ;
     skos:scopeNote "Der Übergang zur Schale ist fließend, aber bei Schüsseln ist die Gefäßhöhe relativ zur Breite üblicherweise größer und die einzelnen Gefäßzonen sind meist deutlicher abgesetzt als bei der Schale. Zudem besitzt die Schüssel in der Regel ein insgesamt größeres Volumen."@de .
 
-ha:concept_lvr_db668453 a skos:Concept ;
-    skos:altLabel "Belag"@de,
-        "Pflasterung"@de ;
-    skos:broader ha:facet_archaeological_features ;
-    skos:definition "Befestigte Boden- oder Straßenoberfläche aus dicht gesetzten Steinen oder Kies."@de ;
-    skos:exactMatch <http://lvr.vocnet.org/wnk/wk001321>,
-        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/concept_5a1fc532>,
-        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/pflaster> ;
-    skos:inScheme hector:scheme ;
-    skos:narrower ha:concept_lvr_2dbf3ab8,
-        ha:concept_lvr_d8c1e4a9 ;
-    skos:prefLabel "Pflaster"@de,
-        "pavement"@en .
-
 ha:concept_lvr_de682690 a skos:Concept ;
     skos:broader ha:concept_lvr_ab3e794b ;
     skos:exactMatch <http://d-nb.info/gnd/4053972-6>,
@@ -79451,25 +79090,6 @@ ha:concept_2d385512 a skos:Concept ;
     skos:inScheme hector:scheme ;
     skos:prefLabel "Helena"@de,
         "Helena"@en .
-
-ha:concept_2d69afae a skos:Concept ;
-    skos:altLabel "Platzanlage"@de,
-        "public square"@en ;
-    skos:broader ha:concept_587ea243 ;
-    skos:definition "freie Fläche im urbanen Raum"@de,
-        "open public spaces in cities or towns, usually rectilinear, surrounded by buildings, and often located at the junction of two or more thoroughfares"@en,
-        "spazio pubblico di raccolta racchiuso all'interno di un centro abitato"@it ;
-    skos:exactMatch <http://d-nb.info/gnd/4046326-6>,
-        <http://lvr.vocnet.org/wnk/wk003434>,
-        <http://vocab.getty.edu/aat/300008304>,
-        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/concept_3ce2e8f6> ;
-    skos:inScheme hector:scheme ;
-    skos:narrower ha:concept_31c9bebc,
-        ha:concept_93ff001e,
-        ha:concept_lvr_52c7e2e6 ;
-    skos:prefLabel "Platz"@de,
-        "Place"@en,
-        "piazza"@it .
 
 ha:concept_30c2f6e3 a skos:Concept ;
     skos:altLabel "Columbidae"@de ;
@@ -84620,6 +84240,29 @@ ha:concept_17d80efe a skos:Concept ;
     skos:prefLabel "Musikinstrument"@de,
         "Musical instrument"@en .
 
+ha:concept_31990662 a skos:Concept ;
+    skos:broader ha:concept_6349f558 ;
+    skos:definition "Eine Mühle ist ein Baukomplex, der aus dem Mühlengebäude mit den darin befindlichen Vorrichtungen zum Zerkleinern oder Zermahlen von stückigem Material besteht, sowie dem umgebenden Gelände einschließlich der für den Betrieb der Mühle erforderlichen Bauwerke."@de ;
+    skos:exactMatch <http://lvr.vocnet.org/wnk/wk000691>,
+        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/concept_442f5ff5> ;
+    skos:inScheme hector:scheme ;
+    skos:narrower ha:concept_38a9bb2c,
+        ha:concept_5b7d90cc,
+        ha:concept_6bfe72fe,
+        ha:concept_8f0ef3cd,
+        ha:concept_adfb31ef,
+        ha:concept_f456dc17,
+        ha:concept_lvr_35309a32,
+        ha:concept_lvr_469f89ed,
+        ha:concept_lvr_63e21e2c,
+        ha:concept_lvr_68b18ced,
+        ha:concept_lvr_78ecd33e,
+        ha:concept_lvr_8c3bcfd8,
+        ha:concept_lvr_c3e88341,
+        ha:concept_lvr_e97bbff2 ;
+    skos:prefLabel "Mühle"@de,
+        "Mill"@en .
+
 ha:concept_3a444f6d a skos:Concept ;
     skos:altLabel "Insecta"@de ;
     skos:broader ha:concept_4f71191d ;
@@ -84918,29 +84561,6 @@ hep:c_2099acb3 a skos:Concept ;
         "Egyptens andra dynasti"@sv,
         "Mısır'ın ikinci hanedanı"@tr,
         "埃及第二王朝"@zh .
-
-ha:concept_31990662 a skos:Concept ;
-    skos:broader ha:concept_6349f558 ;
-    skos:definition "Eine Mühle ist ein Baukomplex, der aus dem Mühlengebäude mit den darin befindlichen Vorrichtungen zum Zerkleinern oder Zermahlen von stückigem Material besteht, sowie dem umgebenden Gelände einschließlich der für den Betrieb der Mühle erforderlichen Bauwerke."@de ;
-    skos:exactMatch <http://lvr.vocnet.org/wnk/wk000691>,
-        <http://vocabs.bcdh.uni-bonn.de/LVR_Fundansprachen/concept_442f5ff5> ;
-    skos:inScheme hector:scheme ;
-    skos:narrower ha:concept_38a9bb2c,
-        ha:concept_5b7d90cc,
-        ha:concept_6bfe72fe,
-        ha:concept_8f0ef3cd,
-        ha:concept_adfb31ef,
-        ha:concept_f456dc17,
-        ha:concept_lvr_35309a32,
-        ha:concept_lvr_469f89ed,
-        ha:concept_lvr_63e21e2c,
-        ha:concept_lvr_68b18ced,
-        ha:concept_lvr_78ecd33e,
-        ha:concept_lvr_8c3bcfd8,
-        ha:concept_lvr_c3e88341,
-        ha:concept_lvr_e97bbff2 ;
-    skos:prefLabel "Mühle"@de,
-        "Mill"@en .
 
 ha:concept_74bf3294 a skos:Concept ;
     skos:broader ha:concept_ad2a0bd5 ;
