@@ -92,3 +92,14 @@ class TestEditorSearch(unittest.TestCase):
         
         tree_items = self.editor.tree.get_children("")
         self.assertEqual(len(tree_items), 0)
+
+    def test_language_dropdown_popup_opens_and_closes(self):
+        self.editor.toggle_language_dropdown_popup()
+        self.assertIsNotNone(self.editor.lang_popup)
+        self.assertTrue(len(self.editor.checkbox_vars) >= 1)
+        self.editor.toggle_language_dropdown_popup()
+        self.assertIsNone(self.editor.lang_popup)
+
+    def test_resource_path_finds_logo(self):
+        from hector_editor import get_resource_path
+        self.assertTrue(os.path.exists(get_resource_path("hector_logo.png")))

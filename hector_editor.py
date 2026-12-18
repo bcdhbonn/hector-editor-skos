@@ -1,5 +1,6 @@
 import json
 import os
+import re
 import uuid
 import urllib.request
 import urllib.parse
@@ -27,6 +28,26 @@ from hector_core import VocabularyManager
 CONFIG_FILE = "hector_config.json"
 
 
+def get_resource_path(relative_path):
+    """Returns absolute path to a bundled resource, supporting both dev and PyInstaller runs."""
+    base_path = getattr(sys, "_MEIPASS", os.path.dirname(os.path.abspath(__file__)))
+    return os.path.join(base_path, relative_path)
+
+
+def get_config_path():
+    """Returns a writable config file path across Windows, macOS (.app bundles), and Linux."""
+    if getattr(sys, "frozen", False):
+        if sys.platform == "darwin":
+            config_dir = os.path.join(os.path.expanduser("~"), "Library", "Application Support", "HECTOR-Editor")
+        elif sys.platform == "win32":
+            appdata = os.environ.get("APPDATA") or os.path.expanduser("~")
+            config_dir = os.path.join(appdata, "HECTOR-Editor")
+        else:
+            config_dir = os.path.join(os.path.expanduser("~"), ".config", "hector-editor")
+        return os.path.join(config_dir, CONFIG_FILE)
+    return CONFIG_FILE
+
+
 class HECTOREditor:
     """
     Main controller class for the HECTOR-Editor.
@@ -41,12 +62,13 @@ class HECTOREditor:
 
         # Load logo image and set window icon
         self.logo_image = None
-        icon_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "hector_logo.png")
+        self._icon_photo = None
+        icon_path = get_resource_path("hector_logo.png")
         if os.path.exists(icon_path):
             try:
-                # Set window icon
-                img_photo = tk.PhotoImage(file=icon_path)
-                self.root.iconphoto(False, img_photo)
+                # Set window icon (keep reference on self to avoid Tk GC)
+                self._icon_photo = tk.PhotoImage(file=icon_path)
+                self.root.iconphoto(False, self._icon_photo)
                 
                 # Load as PIL Image for CTkImage in header (preserve aspect ratio)
                 from PIL import Image
@@ -68,6 +90,7 @@ class HECTOREditor:
         self.wiki_window = None
         self.aat_window = None
         self.lang_popup = None
+        self.search_debounce_id = None
         self.import_align_uris = False
 
         # Multilingual ISO 639-1 language parameter registry
@@ -161,7 +184,7 @@ class HECTOREditor:
 
         self.txt_search = ctk.CTkEntry(self.search_ctrl_frame, placeholder_text="Type to filter hierarchy...", font=("Arial", 12))
         self.txt_search.grid(row=0, column=0, padx=(0, 5), sticky="ew")
-        self.txt_search.bind("<KeyRelease>", lambda e: self.update_tree_ui())
+        self.txt_search.bind("<KeyRelease>", self._on_search_key_release)
 
         self.combo_tree_lang = ctk.CTkComboBox(self.search_ctrl_frame, width=70, font=("Arial", 12), values=[l.upper() for l in self.all_possible_languages], command=self.on_tree_lang_changed)
         self.combo_tree_lang.grid(row=0, column=1, padx=(0, 4), sticky="ew")
@@ -238,8 +261,21 @@ class HECTOREditor:
         self.btn_t_sync = ctk.CTkButton(self.tools_btn_frame, text="🔄 Sync Broader/Narrower", height=28, font=("Arial", 12), command=self.run_sync_relations)
         self.btn_t_sync.grid(row=0, column=2, padx=(5, 0), sticky="ew")
 
-        self.out_tools = ctk.CTkTextbox(self.right_frame, height=270, fg_color="black", text_color="white", font=("Consolas", 16))
+        mono_font = ("Menlo", 13) if sys.platform == "darwin" else ("Consolas", 14)
+        self.out_tools = ctk.CTkTextbox(self.right_frame, height=270, fg_color="black", text_color="white", font=mono_font)
         self.out_tools.grid(row=6, column=0, padx=15, pady=(5, 15), sticky="ew")
+
+    def _on_search_key_release(self, event=None):
+        if self.search_debounce_id is not None:
+            try:
+                self.root.after_cancel(self.search_debounce_id)
+            except Exception:
+                pass
+        self.search_debounce_id = self.root.after(180, self._run_debounced_search)
+
+    def _run_debounced_search(self):
+        self.search_debounce_id = None
+        self.update_tree_ui()
 
     def toggle_theme(self):
         if self.switch_theme.get() == 1:
@@ -293,7 +329,8 @@ class HECTOREditor:
                 if hasattr(e, "winfo_exists") and e.winfo_exists():
                     try:
                         val = e.get().strip()
-                        if val: cached_parents.append(val)
+                        if val:
+                            cached_parents.append((val, getattr(e, "_resolved_uri", None), getattr(e, "_resolved_label", None)))
                     except: pass
 
         for widget in self.form_frame.winfo_children():
@@ -406,7 +443,11 @@ class HECTOREditor:
         self.first_parent_widget.bind("<KeyRelease>", lambda e, ent=self.first_parent_widget: self.handle_entry_search(e, ent))
         self.parent_widgets.append(self.first_parent_widget)
         if cached_parents:
-            self.first_parent_widget.insert(0, cached_parents[0])
+            p_text, p_uri, p_lbl = cached_parents[0]
+            self.first_parent_widget.insert(0, p_text)
+            if p_uri and p_lbl == p_text:
+                self.first_parent_widget._resolved_uri = p_uri
+                self.first_parent_widget._resolved_label = p_lbl
 
         btn_frame = tk.Frame(self.form_frame, bg=bg_color)
         btn_frame.grid(row=current_row, column=2, padx=(5, 15), pady=4, sticky="e")
@@ -423,8 +464,8 @@ class HECTOREditor:
         self.parent_frame.grid_columnconfigure(0, weight=1)
         
         if cached_parents and len(cached_parents) > 1:
-            for parent_val in cached_parents[1:]:
-                self.add_parent_row(initial_text=parent_val)
+            for p_text, p_uri, p_lbl in cached_parents[1:]:
+                self.add_parent_row(initial_text=p_text, resolved_uri=(p_uri if p_lbl == p_text else None))
         current_row += 1
 
         tk.Label(self.form_frame, text="Wikidata Match:", font=("Arial", 12), bg=bg_color, fg=text_color, anchor="w").grid(row=current_row, column=0, padx=(15, 5), pady=3, sticky="w")
@@ -470,7 +511,7 @@ class HECTOREditor:
         row_frame.destroy()
         self.form_frame.update()
 
-    def add_parent_row(self, initial_text=""):
+    def add_parent_row(self, initial_text="", resolved_uri=None):
         is_dark = ctk.get_appearance_mode() == "Dark"
         bg_color = "#2b2b2b" if is_dark else "#eaeaea"
         
@@ -482,6 +523,9 @@ class HECTOREditor:
         entry.bind("<KeyRelease>", lambda e, ent=entry: self.handle_entry_search(e, ent))
         if initial_text: 
             entry.insert(0, initial_text)
+            if resolved_uri:
+                entry._resolved_uri = resolved_uri
+                entry._resolved_label = initial_text
             
         self.parent_widgets.append(entry)
         
@@ -494,16 +538,51 @@ class HECTOREditor:
         row_frame.destroy()
         self.form_frame.update()
 
+    def _ordered_languages(self, langs):
+        """Orders languages with priority languages (active, DE, EN) first, then alphabetical."""
+        priority = []
+        for code in list(self.active_languages) + ["de", "en"]:
+            if code in langs and code not in priority:
+                priority.append(code)
+        rest = sorted(l for l in langs if l and l not in priority)
+        return priority + rest
+
     def toggle_language_dropdown_popup(self):
-        if self.lang_popup: self.lang_popup.destroy(); self.lang_popup = None; return
+        if self.lang_popup:
+            self.close_language_dropdown_popup()
+            return
         x = self.btn_lang_dropdown.winfo_rootx()
         y = self.btn_lang_dropdown.winfo_rooty() + self.btn_lang_dropdown.winfo_height()
+        width = max(220, self.btn_lang_dropdown.winfo_width())
         self.lang_popup = ctk.CTkToplevel(self.root)
-        self.lang_popup.wm_overrideredirect(True) 
-        self.lang_popup.wm_geometry(f"{self.btn_lang_dropdown.winfo_width()}x280+{x}+{y}")
+        self.lang_popup.wm_overrideredirect(True)
+        self.lang_popup.wm_geometry(f"{width}x300+{x}+{y}")
         self.lang_popup.lift()
         self.lang_popup.attributes("-topmost", True)
         self.lang_popup.bind("<FocusOut>", self._on_lang_popup_focus_out)
+
+        scroll_frame = ctk.CTkScrollableFrame(self.lang_popup, label_text="Toggle View Languages:")
+        scroll_frame.pack(fill="both", expand=True)
+
+        self.checkbox_vars = {}
+        for lang in self._ordered_languages(self.all_possible_languages):
+            self.checkbox_vars[lang] = ctk.BooleanVar(value=(lang in self.active_languages))
+            cb = ctk.CTkCheckBox(scroll_frame, text=lang.upper(), variable=self.checkbox_vars[lang], command=self.on_checkbox_toggled, font=("Arial", 12))
+            cb.pack(fill="x", padx=10, pady=4)
+
+        separator = ctk.CTkFrame(scroll_frame, height=2, fg_color="gray")
+        separator.pack(fill="x", pady=8, padx=5)
+
+        add_frame = ctk.CTkFrame(scroll_frame, fg_color="transparent")
+        add_frame.pack(fill="x", padx=5, pady=2)
+        add_frame.grid_columnconfigure(0, weight=1)
+
+        self.ent_new_lang_code = ctk.CTkEntry(add_frame, placeholder_text="New code...", height=26, font=("Arial", 12))
+        self.ent_new_lang_code.grid(row=0, column=0, padx=(0, 5), sticky="ew")
+
+        btn_submit_lang = ctk.CTkButton(add_frame, text="＋", width=35, height=26, font=("Arial", 12), fg_color="#3a3a3a", command=self.run_register_new_language_to_pool)
+        btn_submit_lang.grid(row=0, column=1, sticky="e")
+        self.lang_popup.focus_set()
 
     def _on_lang_popup_focus_out(self, event):
         if self.lang_popup:
@@ -522,29 +601,6 @@ class HECTOREditor:
         except Exception:
             pass
         self.close_language_dropdown_popup()
-
-        scroll_frame = ctk.CTkScrollableFrame(self.lang_popup, label_text="Toggle View Languages:")
-        scroll_frame.pack(fill="both", expand=True)
-
-        self.checkbox_vars = {}
-        for lang in self.all_possible_languages:
-            self.checkbox_vars[lang] = ctk.BooleanVar(value=(lang in self.active_languages))
-            cb = ctk.CTkCheckBox(scroll_frame, text=lang.upper(), variable=self.checkbox_vars[lang], command=self.on_checkbox_toggled, font=("Arial", 12))
-            cb.pack(fill="x", padx=10, pady=4)
-
-        separator = ctk.CTkFrame(scroll_frame, height=2, fg_color="gray")
-        separator.pack(fill="x", pady=8, padx=5)
-
-        add_frame = ctk.CTkFrame(scroll_frame, fg_color="transparent")
-        add_frame.pack(fill="x", padx=5, pady=2)
-        add_frame.grid_columnconfigure(0, weight=1)
-
-        self.ent_new_lang_code = ctk.CTkEntry(add_frame, placeholder_text="New code...", height=26, font=("Arial", 12))
-        self.ent_new_lang_code.grid(row=0, column=0, padx=(0, 5), sticky="ew")
-
-        btn_submit_lang = ctk.CTkButton(add_frame, text="＋", width=35, height=26, font=("Arial", 12), fg_color="#3a3a3a", command=self.run_register_new_language_to_pool)
-        btn_submit_lang.grid(row=0, column=1, sticky="e")
-        self.lang_popup.focus_set()
 
     def close_language_dropdown_popup(self):
         if self.lang_popup: self.lang_popup.destroy(); self.lang_popup = None
@@ -618,8 +674,8 @@ class HECTOREditor:
         api_url = f"https://www.wikidata.org/w/api.php?action=wbsearchentities&search={encoded_term}&language={search_lang}&format=json&limit=15"
 
         try:
-            req = urllib.request.Request(api_url, headers={'User-Agent': 'HECTOR-Editor/1.0 (https://github.com/bcdhbonn/hector-editor-skos; matthias.lang@uni-bonn.de)'})
-            with urllib.request.urlopen(req) as response:
+            req = urllib.request.Request(api_url, headers={'User-Agent': 'HECTOR-Editor/2.2 (https://github.com/bcdhbonn/hector-editor-skos; matthias.lang@uni-bonn.de)'})
+            with urllib.request.urlopen(req, timeout=15) as response:
                 data = json.loads(response.read().decode())
                 results = data.get("search", [])
                 if not results:
@@ -665,8 +721,8 @@ class HECTOREditor:
         detail_url = f"https://www.wikidata.org/w/api.php?action=wbgetentities&ids={q_id}&props=labels|descriptions|claims&languages={languages_query}&format=json"
 
         try:
-            req = urllib.request.Request(detail_url, headers={'User-Agent': 'HECTOR-Editor/1.0 (https://github.com/bcdhbonn/hector-editor-skos; matthias.lang@uni-bonn.de)'})
-            with urllib.request.urlopen(req) as response:
+            req = urllib.request.Request(detail_url, headers={'User-Agent': 'HECTOR-Editor/2.2 (https://github.com/bcdhbonn/hector-editor-skos; matthias.lang@uni-bonn.de)'})
+            with urllib.request.urlopen(req, timeout=15) as response:
                 data = json.loads(response.read().decode())
                 entity = data["entities"][q_id]
 
@@ -728,18 +784,20 @@ class HECTOREditor:
 
         self.log(f"🌐 Querying Wikidata for Getty AAT and GND mappings (Scope: '{search_lang}') for: '{search_term}'...")
         # Query Wikidata for entities matching the label that have AAT IDs and optional GND IDs
+        safe_term = search_term.replace("\\", "\\\\").replace('"', '\\"')
+        safe_lang = re.sub(r"[^a-zA-Z0-9\-]", "", search_lang) or "en"
         sparql_query = f"""
         SELECT ?item ?itemLabel ?itemDescription ?aatId ?gndId WHERE {{
           SERVICE wikibase:mwapi {{
             bd:serviceParam wikibase:api "EntitySearch" .
             bd:serviceParam wikibase:endpoint "www.wikidata.org" .
-            bd:serviceParam mwapi:search "{search_term}" .
-            bd:serviceParam mwapi:language "{search_lang}" .
+            bd:serviceParam mwapi:search "{safe_term}" .
+            bd:serviceParam mwapi:language "{safe_lang}" .
             ?item wikibase:apiOutputItem mwapi:item .
           }}
           ?item wdt:P1014 ?aatId .
           OPTIONAL {{ ?item wdt:P227 ?gndId . }}
-          SERVICE wikibase:label {{ bd:serviceParam wikibase:language "{search_lang},en". }}
+          SERVICE wikibase:label {{ bd:serviceParam wikibase:language "{safe_lang},en". }}
         }}
         LIMIT 15
         """
@@ -748,10 +806,10 @@ class HECTOREditor:
 
         try:
             req = urllib.request.Request(api_url, headers={
-                'User-Agent': 'HECTOR-Editor/1.0 (https://github.com/bcdhbonn/hector-editor-skos; matthias.lang@uni-bonn.de)',
+                'User-Agent': 'HECTOR-Editor/2.2 (https://github.com/bcdhbonn/hector-editor-skos; matthias.lang@uni-bonn.de)',
                 'Accept': 'application/sparql-results+json'
             })
-            with urllib.request.urlopen(req) as response:
+            with urllib.request.urlopen(req, timeout=15) as response:
                 data = json.loads(response.read().decode())
                 bindings = data.get("results", {}).get("bindings", [])
                 if not bindings:
@@ -893,11 +951,11 @@ class HECTOREditor:
         url = f"http://vocab.getty.edu/sparql?query={encoded_query}"
         
         req = urllib.request.Request(url, headers={
-            'User-Agent': 'HECTOR-Editor/1.0',
+            'User-Agent': 'HECTOR-Editor/2.2 (https://github.com/bcdhbonn/hector-editor-skos; matthias.lang@uni-bonn.de)',
             'Accept': 'application/sparql-results+json'
         })
         try:
-            with urllib.request.urlopen(req) as response:
+            with urllib.request.urlopen(req, timeout=15) as response:
                 res_data = json.loads(response.read().decode('utf-8'))
                 results = {"prefLabel": {}, "scopeNote": {}}
                 for b in res_data.get("results", {}).get("bindings", []):
@@ -961,14 +1019,22 @@ class HECTOREditor:
         match_aat = self.entries["match_aat"].get().strip() if ("match_aat" in self.entries and self.entries["match_aat"].winfo_exists()) else ""
         match_gnd = self.entries["match_gnd"].get().strip() if ("match_gnd" in self.entries and self.entries["match_gnd"].winfo_exists()) else ""
 
-        # Retrieve parents
+        # Retrieve parents (prefer resolved URI when unmodified, fallback to label lookup or explicit URI)
         broader_parents = []
         if hasattr(self, "parent_widgets"):
             for widget in self.parent_widgets:
                 if widget.winfo_exists():
                     p_val = widget.get().strip()
-                    if p_val and p_val in self.parent_lookup:
+                    if not p_val:
+                        continue
+                    resolved_uri = getattr(widget, "_resolved_uri", None)
+                    resolved_lbl = getattr(widget, "_resolved_label", None)
+                    if resolved_uri and resolved_lbl == p_val:
+                        broader_parents.append(str(resolved_uri))
+                    elif p_val in self.parent_lookup:
                         broader_parents.append(str(self.parent_lookup[p_val]))
+                    elif p_val.startswith(("http://", "https://")):
+                        broader_parents.append(p_val)
 
         self.mgr.save_concept(uri, pref_labels, alt_labels, definitions, match_wiki, match_aat, match_gnd, broader_parents)
         self.update_tree_ui()
@@ -993,15 +1059,15 @@ class HECTOREditor:
 
         # Auto-detect language additions
         for text_val, lang_code in details["pref_labels"]:
-            if lang_code not in self.all_possible_languages:
+            if lang_code and lang_code not in self.all_possible_languages:
                 self.all_possible_languages.append(lang_code)
                 
         for text_val, lang_code in details["alt_labels"]:
-            if lang_code not in self.all_possible_languages:
+            if lang_code and lang_code not in self.all_possible_languages:
                 self.all_possible_languages.append(lang_code)
 
         for text_val, lang_code in details.get("definitions", []):
-            if lang_code not in self.all_possible_languages:
+            if lang_code and lang_code not in self.all_possible_languages:
                 self.all_possible_languages.append(lang_code)
 
         # Populate prefLabels
@@ -1026,10 +1092,13 @@ class HECTOREditor:
             parents = details["broaders"]
             if parents:
                 if hasattr(self, "first_parent_widget") and self.first_parent_widget.winfo_exists():
+                    first_lbl = self.get_label(URIRef(parents[0]), lang=self.tree_lang)
                     self.first_parent_widget.delete(0, "end")
-                    self.first_parent_widget.insert(0, self.get_label(URIRef(parents[0]), lang=self.tree_lang))
+                    self.first_parent_widget.insert(0, first_lbl)
+                    self.first_parent_widget._resolved_uri = parents[0]
+                    self.first_parent_widget._resolved_label = first_lbl
                 for p in parents[1:]:
-                    self.add_parent_row(initial_text=self.get_label(URIRef(p), lang=self.tree_lang))
+                    self.add_parent_row(initial_text=self.get_label(URIRef(p), lang=self.tree_lang), resolved_uri=p)
         
         # Populate exactMatch fields
         if details["match_wiki"] and "match_wiki" in self.entries and self.entries["match_wiki"].winfo_exists(): 
@@ -1069,6 +1138,8 @@ class HECTOREditor:
 
     def handle_entry_search(self, event, entry_widget):
         if not entry_widget.winfo_exists(): return
+        entry_widget._resolved_uri = None
+        entry_widget._resolved_label = None
         val = entry_widget.get().lower().strip()
         if self.search_popup: self.search_popup.destroy(); self.search_popup = None
         if not val or not self.parent_lookup: return
@@ -1079,6 +1150,8 @@ class HECTOREditor:
         self.search_popup = ctk.CTkToplevel(self.root)
         self.search_popup.wm_overrideredirect(True)
         self.search_popup.wm_geometry(f"{entry_widget.winfo_width()}x150+{x}+{y}")
+        self.search_popup.lift()
+        self.search_popup.attributes("-topmost", True)
         scroll_box = ctk.CTkScrollableFrame(self.search_popup, label_text="Matches found:")
         scroll_box.pack(fill="both", expand=True)
         for match in matches[:30]:
@@ -1089,6 +1162,9 @@ class HECTOREditor:
         if entry_widget.winfo_exists():
             entry_widget.delete(0, "end")
             entry_widget.insert(0, match_value)
+            if match_value in self.parent_lookup:
+                entry_widget._resolved_uri = str(self.parent_lookup[match_value])
+                entry_widget._resolved_label = match_value
         if self.search_popup: self.search_popup.destroy(); self.search_popup = None
 
     def clear_parent_to_top(self):
@@ -1103,20 +1179,28 @@ class HECTOREditor:
     def load_config(self):
         self.remembered_path = ""
         appearance = "System"
-        if os.path.exists(CONFIG_FILE):
+        cfg_path = get_config_path()
+        if os.path.exists(cfg_path):
             try:
-                with open(CONFIG_FILE, "r") as f:
+                with open(cfg_path, "r", encoding="utf-8") as f:
                     cfg = json.load(f)
                     self.remembered_path = cfg.get("last_path", "")
                     appearance = cfg.get("theme", "System")
-            except: pass
+            except Exception:
+                pass
         ctk.set_appearance_mode(appearance)
 
     def save_config(self):
         cfg = {"last_path": self.current_file_path, "theme": ctk.get_appearance_mode()}
+        cfg_path = get_config_path()
         try:
-            with open(CONFIG_FILE, "w") as f: json.dump(cfg, f, indent=4)
-        except: pass
+            cfg_dir = os.path.dirname(os.path.abspath(cfg_path))
+            if cfg_dir:
+                os.makedirs(cfg_dir, exist_ok=True)
+            with open(cfg_path, "w", encoding="utf-8") as f:
+                json.dump(cfg, f, indent=4, ensure_ascii=False)
+        except Exception:
+            pass
 
     def setup_styles(self):
         style = ttk.Style()
@@ -1173,23 +1257,14 @@ class HECTOREditor:
         text_widget.delete("1.0", "end")
         text_widget.insert("1.0", code)
         
-        is_dark = (ctk.get_appearance_mode() == "Dark")
-        if is_dark:
-            text_widget.tag_config("prefix", foreground="#569CD6")  # Blue
-            text_widget.tag_config("uri", foreground="#4EC9B0")     # Teal
-            text_widget.tag_config("literal", foreground="#CE9178") # Peach
-            text_widget.tag_config("pref_label", foreground="yellow") # Yellow
-            text_widget.tag_config("alt_label", foreground="orange")  # Orange
-            text_widget.tag_config("comment", foreground="#6A9955") # Green
-            text_widget.tag_config("keyword", foreground="#C586C0") # Purple
-        else:
-            text_widget.tag_config("prefix", foreground="#0000FF")  # Blue
-            text_widget.tag_config("uri", foreground="#008080")     # Teal
-            text_widget.tag_config("literal", foreground="#A31515") # Red
-            text_widget.tag_config("pref_label", foreground="yellow") # Yellow (visible on black bg)
-            text_widget.tag_config("alt_label", foreground="orange")  # Orange (visible on black bg)
-            text_widget.tag_config("comment", foreground="#008000") # Green
-            text_widget.tag_config("keyword", foreground="#7F007F") # Purple
+        # Output console always uses a dark/black background, so keep high-contrast bright syntax colors in both themes
+        text_widget.tag_config("prefix", foreground="#569CD6")    # Blue
+        text_widget.tag_config("uri", foreground="#4EC9B0")       # Teal
+        text_widget.tag_config("literal", foreground="#CE9178")   # Peach
+        text_widget.tag_config("pref_label", foreground="yellow") # Yellow
+        text_widget.tag_config("alt_label", foreground="orange")  # Orange
+        text_widget.tag_config("comment", foreground="#6A9955")   # Green
+        text_widget.tag_config("keyword", foreground="#C586C0")   # Purple
 
         # Highlight tags using regex Tkinter search
         self.apply_regex_tag(text_widget, r"#.*", "comment")
@@ -1259,7 +1334,7 @@ class HECTOREditor:
             self.delete_target_uri = None
             self.lbl_status.configure(text=os.path.basename(path))
             
-            self.all_possible_languages = detected_langs
+            self.all_possible_languages = self._ordered_languages(detected_langs)
             
             if hasattr(self, 'combo_tree_lang'):
                 self.combo_tree_lang.configure(values=[l.upper() for l in self.all_possible_languages])
@@ -1360,6 +1435,76 @@ class HECTOREditor:
 
         inserted_nodes = {}
 
+        de_cache = {}
+        main_epochs = {
+            "steinzeit": -10000,
+            "kupferzeit": -5000,
+            "bronzezeit": -3000,
+            "eisenzeit": -1200,
+            "altertum": -800,
+            "fruehmittelalter": 500,
+            "hochmittelalter": 1050,
+            "spaetmittelalter": 1250,
+            "mittelalter": 500,
+            "neuzeit": 1500
+        }
+        re_millennium = re.compile(r"^(\d+)\.\s+Jahrtausend\s+(v\.\s+Chr\.|n\.\s+Chr\.)$")
+        re_century = re.compile(r"^(\d+)\.\s+Jahrhundert\s+(v\.\s+Chr\.|n\.\s+Chr\.)$")
+        re_half = re.compile(r"^(\d+)\.\s+Hälfte\s+(\d+)\.\s+Jh\.\s+(v\.\s+Chr\.|n\.\s+Chr\.)$")
+        re_quarter = re.compile(r"^(\d+)\.\s+Viertel\s+(\d+)\.\s+Jh\.\s+(v\.\s+Chr\.|n\.\s+Chr\.)$")
+
+        def get_sort_key(item):
+            c_uri, lbl = item
+            if c_uri not in de_cache:
+                val = self.get_label(c_uri, lang="de")
+                de_cache[c_uri] = val if val else lbl
+            lbl_de = de_cache[c_uri]
+
+            if lbl_de == "Chronologisches Raster":
+                return (3, 99999, "")
+
+            lbl_norm = lbl_de.lower().replace("ü", "ue").replace("ä", "ae").replace("ö", "oe").replace("ß", "ss").replace(" ", "").replace("-", "")
+            if lbl_norm in main_epochs:
+                return (2, main_epochs[lbl_norm], "")
+
+            # Millennia (e.g. "3. Jahrtausend v. Chr.")
+            m = re_millennium.match(lbl_de)
+            if m:
+                num = int(m.group(1))
+                is_bc = "v." in m.group(2)
+                val = -num * 1000 if is_bc else (num - 1) * 1000 + 1
+                return (2, val, "")
+
+            # Centuries (e.g. "30. Jahrhundert v. Chr.")
+            m = re_century.match(lbl_de)
+            if m:
+                num = int(m.group(1))
+                is_bc = "v." in m.group(2)
+                val = -num * 100 if is_bc else (num - 1) * 100 + 1
+                return (2, val, "")
+
+            # Halves (e.g. "1. Hälfte 30. Jh. v. Chr.")
+            m = re_half.match(lbl_de)
+            if m:
+                h_num = int(m.group(1))
+                c_num = int(m.group(2))
+                is_bc = "v." in m.group(3)
+                c_start = -c_num * 100 if is_bc else (c_num - 1) * 100 + 1
+                val = c_start + (h_num - 1) * 50
+                return (2, val, "")
+
+            # Quarters (e.g. "1. Viertel 30. Jh. v. Chr.")
+            m = re_quarter.match(lbl_de)
+            if m:
+                q_num = int(m.group(1))
+                c_num = int(m.group(2))
+                is_bc = "v." in m.group(3)
+                c_start = -c_num * 100 if is_bc else (c_num - 1) * 100 + 1
+                val = c_start + (q_num - 1) * 25
+                return (2, val, "")
+
+            return (0, 0, lbl.lower())
+
         # Iterative stack-based DFS to insert items
         # Stack elements: (parent_id, concept_uri, path_set, is_root)
         # We push roots/children in reverse alphabetical order to pop and process in alphabetical order
@@ -1382,74 +1527,6 @@ class HECTOREditor:
             
             node_id = self.tree.insert(parent_id, "end", text=f"{prefix}{lbl}", values=(u_str,), open=is_open)
             inserted_nodes[u_str] = node_id
-            
-            def get_sort_key(item):
-                import re
-                if not hasattr(get_sort_key, "de_cache"):
-                    get_sort_key.de_cache = {}
-                c_uri, lbl = item
-                if c_uri not in get_sort_key.de_cache:
-                    val = self.get_label(c_uri, lang="de")
-                    get_sort_key.de_cache[c_uri] = val if val else lbl
-                lbl_de = get_sort_key.de_cache[c_uri]
-                
-                if lbl_de == "Chronologisches Raster":
-                    return (3, 99999, "")
-                
-                main_epochs = {
-                    "steinzeit": -10000,
-                    "kupferzeit": -5000,
-                    "bronzezeit": -3000,
-                    "eisenzeit": -1200,
-                    "altertum": -800,
-                    "fruehmittelalter": 500,
-                    "hochmittelalter": 1050,
-                    "spaetmittelalter": 1250,
-                    "mittelalter": 500,
-                    "neuzeit": 1500
-                }
-                
-                lbl_norm = lbl_de.lower().replace("ü", "ue").replace("ä", "ae").replace("ö", "oe").replace("ß", "ss").replace(" ", "").replace("-", "")
-                if lbl_norm in main_epochs:
-                    return (2, main_epochs[lbl_norm], "")
-                
-                # Millennia (e.g. "3. Jahrtausend v. Chr.")
-                m = re.match(r"^(\d+)\.\s+Jahrtausend\s+(v\.\s+Chr\.|n\.\s+Chr\.)$", lbl_de)
-                if m:
-                    num = int(m.group(1))
-                    is_bc = "v." in m.group(2)
-                    val = -num * 1000 if is_bc else (num - 1) * 1000 + 1
-                    return (2, val, "")
-                
-                # Centuries (e.g. "30. Jahrhundert v. Chr.")
-                m = re.match(r"^(\d+)\.\s+Jahrhundert\s+(v\.\s+Chr\.|n\.\s+Chr\.)$", lbl_de)
-                if m:
-                    num = int(m.group(1))
-                    is_bc = "v." in m.group(2)
-                    val = -num * 100 if is_bc else (num - 1) * 100 + 1
-                    return (2, val, "")
-                
-                # Halves (e.g. "1. Hälfte 30. Jh. v. Chr.")
-                m = re.match(r"^(\d+)\.\s+Hälfte\s+(\d+)\.\s+Jh\.\s+(v\.\s+Chr\.|n\.\s+Chr\.)$", lbl_de)
-                if m:
-                    h_num = int(m.group(1))
-                    c_num = int(m.group(2))
-                    is_bc = "v." in m.group(3)
-                    c_start = -c_num * 100 if is_bc else (c_num - 1) * 100 + 1
-                    val = c_start + (h_num - 1) * 50
-                    return (2, val, "")
-                
-                # Quarters (e.g. "1. Viertel 30. Jh. v. Chr.")
-                m = re.match(r"^(\d+)\.\s+Viertel\s+(\d+)\.\s+Jh\.\s+(v\.\s+Chr\.|n\.\s+Chr\.)$", lbl_de)
-                if m:
-                    q_num = int(m.group(1))
-                    c_num = int(m.group(2))
-                    is_bc = "v." in m.group(3)
-                    c_start = -c_num * 100 if is_bc else (c_num - 1) * 100 + 1
-                    val = c_start + (q_num - 1) * 25
-                    return (2, val, "")
-                
-                return (0, 0, lbl.lower())
 
             kids = sorted(
                 [(c, get_cached_label(c)) for c in self.mgr.get_child_concepts(concept_uri)],
@@ -1549,6 +1626,12 @@ class HECTOREditor:
                 self.mgr.delete_concept_single(uri)
                 self.log("🗑️ Core concept removed. Children re-allocated to vocabulary roots.")
         else:
+            confirm = messagebox.askyesno(
+                "Delete Concept?",
+                f"Do you really want to delete '{self.get_label(uri, lang=self.tree_lang)}'?"
+            )
+            if not confirm:
+                return
             self.mgr.delete_concept_single(uri)
             self.log("🗑️ Concept deleted.")
 
@@ -1651,7 +1734,7 @@ class HECTOREditor:
         else: self.log("✅ No orphan nodes. Validation clear.")
 
     def run_fix_labels(self):
-        self.log("🛠_ Re-indexing and repairing graph strings...")
+        self.log("🛠️ Re-indexing and repairing graph strings...")
         repaired_count = self.mgr.run_fix_labels()
         self.update_tree_ui()
         self.log(f"✅ Success. Repaired {repaired_count} concept resources.")

@@ -27,8 +27,8 @@ HECTOR-Editor is a lightweight, responsive desktop application built with Python
 
 1. Clone this repository:
    ```bash
-   git clone https://github.com/bcdhbonn/hector-editor.git
-   cd hector-editor
+   git clone https://github.com/bcdhbonn/hector-editor-skos.git
+   cd hector-editor-skos
    ```
 2. Install the required Python packages:
    ```bash

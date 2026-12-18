@@ -143,11 +143,13 @@ class VocabularyManager:
         }
         
         for literal in self.g.objects(uri, SKOS.prefLabel):
-            lang = getattr(literal, "language", "de")
+            lang = getattr(literal, "language", None)
+            lang = lang.lower() if lang else "de"
             details["pref_labels"].append((str(literal), lang))
             
         for literal in self.g.objects(uri, SKOS.altLabel):
-            lang = getattr(literal, "language", "de")
+            lang = getattr(literal, "language", None)
+            lang = lang.lower() if lang else "de"
             details["alt_labels"].append((str(literal), lang))
             
         # Keep single string definition as fallback
@@ -155,8 +157,7 @@ class VocabularyManager:
         
         for literal in self.g.objects(uri, SKOS.definition):
             lang = getattr(literal, "language", None)
-            if not lang:
-                lang = "en"
+            lang = lang.lower() if lang else "en"
             details["definitions"].append((str(literal), lang))
         
         details["broaders"] = [str(p) for p in self.g.objects(uri, SKOS.broader)]
@@ -184,6 +185,13 @@ class VocabularyManager:
             self.g.remove((uri, p, None))
         self.g.remove((None, SKOS.hasTopConcept, uri))
 
+        # Remove only managed authority exactMatch triples (preserve other vocab matches like LVR/Kerameikos/etc.)
+        managed_domains = ("wikidata.org", "getty.edu", "d-nb.info")
+        for existing_match in list(self.g.objects(uri, SKOS.exactMatch)):
+            match_str = str(existing_match)
+            if any(domain in match_str for domain in managed_domains):
+                self.g.remove((uri, SKOS.exactMatch, existing_match))
+
         self.g.add((uri, RDF.type, SKOS.Concept))
         self.g.add((uri, SKOS.inScheme, self.scheme_uri))
 
@@ -208,9 +216,13 @@ class VocabularyManager:
                 self.g.add((uri, SKOS.exactMatch, URIRef(val.strip())))
 
         has_parents = False
+        seen_parents = set()
         for p_uri_str in broader_parents:
             if p_uri_str:
                 p_ref = URIRef(p_uri_str)
+                if p_ref == uri or p_ref in seen_parents:
+                    continue
+                seen_parents.add(p_ref)
                 self.g.add((uri, SKOS.broader, p_ref))
                 self.g.add((p_ref, SKOS.narrower, uri))
                 has_parents = True
@@ -243,12 +255,14 @@ class VocabularyManager:
         self.serialize()
 
     def delete_concept_single(self, uri):
-        """Deletes a single concept and promotes its children to top concepts of the scheme."""
+        """Deletes a single concept and promotes orphaned children to top concepts of the scheme."""
         children = self.get_child_concepts(uri)
         for child in children:
             self.g.remove((child, SKOS.broader, uri))
-            self.g.add((child, SKOS.topConceptOf, self.scheme_uri))
-            self.g.add((self.scheme_uri, SKOS.hasTopConcept, child))
+            self.g.remove((uri, SKOS.narrower, child))
+            if not list(self.g.objects(child, SKOS.broader)):
+                self.g.add((child, SKOS.topConceptOf, self.scheme_uri))
+                self.g.add((self.scheme_uri, SKOS.hasTopConcept, child))
         self.g.remove((uri, None, None))
         self.g.remove((None, None, uri))
         self.serialize()
@@ -302,7 +316,9 @@ class VocabularyManager:
             new_r = transform_node(r)
             if parent_uri:
                 self.g.add((new_r, SKOS.broader, parent_uri))
+                self.g.add((parent_uri, SKOS.narrower, new_r))
                 self.g.remove((new_r, SKOS.topConceptOf, None))
+                self.g.remove((None, SKOS.hasTopConcept, new_r))
             else:
                 self.g.add((new_r, SKOS.topConceptOf, self.scheme_uri))
                 self.g.add((self.scheme_uri, SKOS.hasTopConcept, new_r))
@@ -330,7 +346,7 @@ class VocabularyManager:
         
         for c in export_set:
             for p, o in self.g.predicate_objects(c):
-                if p == SKOS.broader:
+                if p in (SKOS.broader, SKOS.narrower):
                     if o in export_set:
                         export_g.add((c, p, o))
                 elif p in [SKOS.topConceptOf, SKOS.hasTopConcept]:

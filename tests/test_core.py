@@ -225,5 +225,73 @@ class TestVocabularyManager(unittest.TestCase):
         # Verify that narrower relation is now present
         self.assertIn((p1, SKOS.narrower, c1), new_mgr.g)
 
+    def test_save_concept_updates_and_preserves_exact_matches(self):
+        self.mgr.create_new_vocabulary(self.vocab_path, "http://example.org/test/", "Test Vocab")
+        c1 = URIRef("http://example.org/test/concept_1")
+        external_match = URIRef("http://kerameikos.org/id/amphora")
+        self.mgr.g.add((c1, RDF.type, SKOS.Concept))
+        self.mgr.g.add((c1, SKOS.exactMatch, external_match))
+
+        # First save with Wikidata Q1 and AAT 100
+        self.mgr.save_concept(
+            c1, [("Amphora", "en")], [], [],
+            "http://www.wikidata.org/entity/Q1",
+            "http://vocab.getty.edu/aat/100",
+            "", []
+        )
+        # Update Wikidata to Q2 and clear AAT
+        self.mgr.save_concept(
+            c1, [("Amphora", "en")], [], [],
+            "http://www.wikidata.org/entity/Q2",
+            "",
+            "https://d-nb.info/gnd/4001783-7", []
+        )
+        matches = set(str(m) for m in self.mgr.g.objects(c1, SKOS.exactMatch))
+        self.assertIn("http://kerameikos.org/id/amphora", matches)
+        self.assertIn("http://www.wikidata.org/entity/Q2", matches)
+        self.assertIn("https://d-nb.info/gnd/4001783-7", matches)
+        self.assertNotIn("http://www.wikidata.org/entity/Q1", matches)
+        self.assertNotIn("http://vocab.getty.edu/aat/100", matches)
+
+    def test_language_less_literal_handling(self):
+        self.mgr.create_new_vocabulary(self.vocab_path, "http://example.org/test/", "Test Vocab")
+        c1 = URIRef("http://example.org/test/concept_nolang")
+        self.mgr.g.add((c1, RDF.type, SKOS.Concept))
+        self.mgr.g.add((c1, SKOS.prefLabel, Literal("No Lang Label")))
+        self.mgr.g.add((c1, SKOS.altLabel, Literal("No Lang Alt")))
+        details = self.mgr.get_concept_details(c1)
+        for _, lang in details["pref_labels"] + details["alt_labels"]:
+            self.assertIsInstance(lang, str)
+            self.assertTrue(len(lang) > 0)
+
+    def test_delete_concept_single_polyhierarchy(self):
+        self.mgr.create_new_vocabulary(self.vocab_path, "http://example.org/test/", "Test Vocab")
+        p1 = URIRef("http://example.org/test/p1")
+        p2 = URIRef("http://example.org/test/p2")
+        child = URIRef("http://example.org/test/child")
+        for u in (p1, p2, child):
+            self.mgr.g.add((u, RDF.type, SKOS.Concept))
+        self.mgr.g.add((child, SKOS.broader, p1))
+        self.mgr.g.add((child, SKOS.broader, p2))
+
+        self.mgr.delete_concept_single(p1)
+        self.assertIn((child, SKOS.broader, p2), self.mgr.g)
+        self.assertNotIn((child, SKOS.topConceptOf, self.mgr.scheme_uri), self.mgr.g)
+
+    def test_export_single_concept_strips_dangling_narrower(self):
+        self.mgr.create_new_vocabulary(self.vocab_path, "http://example.org/test/", "Test Vocab")
+        p1 = URIRef("http://example.org/test/p1")
+        c1 = URIRef("http://example.org/test/c1")
+        self.mgr.g.add((p1, RDF.type, SKOS.Concept))
+        self.mgr.g.add((c1, RDF.type, SKOS.Concept))
+        self.mgr.g.add((c1, SKOS.broader, p1))
+        self.mgr.g.add((p1, SKOS.narrower, c1))
+
+        out_path = os.path.join(self.test_dir, "single_export.ttl")
+        self.mgr.export_facet(p1, False, out_path)
+        exported = Graph()
+        exported.parse(out_path, format="turtle")
+        self.assertEqual(list(exported.objects(p1, SKOS.narrower)), [])
+
 if __name__ == "__main__":
     unittest.main()
