@@ -8,7 +8,6 @@ Teaching materials for a 60-minute introduction to controlled vocabularies, the 
 | --- | --- |
 | **[HECTOR_SKOS_Workshop_Slides.pdf](HECTOR_SKOS_Workshop_Slides.pdf)** | Presentation slides (16 slides: motivation, SKOS fundamentals, HECTOR case study, demonstration & exercise) |
 | **[HECTOR_SKOS_Workshop_Worksheet.pdf](HECTOR_SKOS_Workshop_Worksheet.pdf)** | 20-minute hands-on worksheet (4 tasks, additional tasks, solutions & SKOS reference table) |
-| **[HECTOR_SKOS_Workshop_Worksheet.docx](HECTOR_SKOS_Workshop_Worksheet.docx)** | Editable Word version of the worksheet for local adaptation |
 | **[workshop_vocabulary.ttl](workshop_vocabulary.ttl)** | Demo vocabulary (16 concepts in two facets — *Vessel* and *Material* — with 3 built-in errors for the quality-check exercise) |
 
 ## Session Outline (60 minutes)
