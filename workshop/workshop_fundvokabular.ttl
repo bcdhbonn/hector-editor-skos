@@ -1,0 +1,128 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix ex:   <http://example.org/workshop-fundvokabular/> .
+
+# =====================================================================
+# Demo-Vokabular zum Workshop „Kontrollierte Vokabulare mit SKOS“
+# Bonn Center for Digital Humanities (BCDH), Universität Bonn
+#
+# Umfang: 16 Konzepte in zwei Facetten (Gefäß, Material).
+# Für Aufgabe 4 (Qualitätsprüfung) enthält die Datei drei Fehler:
+#   (1) ex:amphore ohne skos:prefLabel        -> Repair Missing URI Labels
+#   (2) ex:vorratsgefaess ohne skos:narrower ex:dolium
+#                                             -> Sync Broader/Narrower
+#   (3) ex:glas weder untergeordnet noch Top Concept -> Health Check
+#
+# Namensraum example.org: nur für Übungszwecke, keine persistenten URIs.
+# =====================================================================
+
+ex:scheme a skos:ConceptScheme ;
+    skos:prefLabel "Workshop-Fundvokabular"@de , "Workshop Finds Vocabulary"@en ;
+    skos:hasTopConcept ex:gefaess , ex:material .
+
+# ---------------------------------------------------------------------
+# Facette 1: Gefäße
+# ---------------------------------------------------------------------
+
+ex:gefaess a skos:Concept ;
+    skos:inScheme ex:scheme ;
+    skos:topConceptOf ex:scheme ;
+    skos:prefLabel "Gefäß"@de , "Vessel"@en ;
+    skos:definition "Behälter zur Aufnahme, Aufbewahrung oder zum Transport von Flüssigkeiten oder Gütern."@de ;
+    skos:narrower ex:trinkgefaess , ex:schenkgefaess , ex:vorratsgefaess , ex:transportgefaess .
+
+ex:trinkgefaess a skos:Concept ;
+    skos:inScheme ex:scheme ;
+    skos:prefLabel "Trinkgefäß"@de , "Drinking vessel"@en ;
+    skos:broader ex:gefaess ;
+    skos:narrower ex:becher , ex:kantharos .
+
+ex:becher a skos:Concept ;
+    skos:inScheme ex:scheme ;
+    skos:prefLabel "Becher"@de , "Beaker"@en ;
+    skos:altLabel "Trinkbecher"@de , "Cup"@en ;
+    skos:broader ex:trinkgefaess .
+
+ex:kantharos a skos:Concept ;
+    skos:inScheme ex:scheme ;
+    skos:prefLabel "Kantharos"@de , "Kantharos"@en ;
+    skos:altLabel "Cantharus"@en ;
+    skos:definition "Tiefes Trinkgefäß mit zwei hochgezogenen Henkeln."@de ;
+    skos:broader ex:trinkgefaess .
+
+ex:schenkgefaess a skos:Concept ;
+    skos:inScheme ex:scheme ;
+    skos:prefLabel "Schenkgefäß"@de , "Pouring vessel"@en ;
+    skos:broader ex:gefaess ;
+    skos:narrower ex:kanne .
+
+ex:kanne a skos:Concept ;
+    skos:inScheme ex:scheme ;
+    skos:prefLabel "Kanne"@de , "Jug"@en ;
+    skos:altLabel "Krug"@de ;
+    skos:broader ex:schenkgefaess .
+
+ex:vorratsgefaess a skos:Concept ;
+    skos:inScheme ex:scheme ;
+    skos:prefLabel "Vorratsgefäß"@de , "Storage vessel"@en ;
+    skos:broader ex:gefaess ;
+    skos:narrower ex:amphore .
+    # Fehler (2): skos:narrower ex:dolium fehlt.
+
+ex:transportgefaess a skos:Concept ;
+    skos:inScheme ex:scheme ;
+    skos:prefLabel "Transportgefäß"@de , "Transport vessel"@en ;
+    skos:broader ex:gefaess ;
+    skos:narrower ex:amphore .
+
+# Polyhierarchie: zwei Oberbegriffe (Vorrats- und Transportgefäß).
+# Fehler (1): kein skos:prefLabel.
+ex:amphore a skos:Concept ;
+    skos:inScheme ex:scheme ;
+    skos:broader ex:vorratsgefaess , ex:transportgefaess .
+
+ex:dolium a skos:Concept ;
+    skos:inScheme ex:scheme ;
+    skos:prefLabel "Dolium"@de , "Dolium"@en ;
+    skos:altLabel "Großes Vorratsgefäß"@de ;
+    skos:definition "Sehr großes, bauchiges Vorratsgefäß aus Keramik, oft teilweise in den Boden eingelassen."@de ;
+    skos:broader ex:vorratsgefaess .
+
+# ---------------------------------------------------------------------
+# Facette 2: Material
+# ---------------------------------------------------------------------
+
+ex:material a skos:Concept ;
+    skos:inScheme ex:scheme ;
+    skos:topConceptOf ex:scheme ;
+    skos:prefLabel "Material"@de , "Material"@en ;
+    skos:narrower ex:keramik , ex:metall .
+
+ex:keramik a skos:Concept ;
+    skos:inScheme ex:scheme ;
+    skos:prefLabel "Keramik"@de , "Ceramic"@en ;
+    skos:altLabel "Ton"@de , "Pottery"@en ;
+    skos:broader ex:material ;
+    skos:narrower ex:terra_sigillata .
+
+ex:terra_sigillata a skos:Concept ;
+    skos:inScheme ex:scheme ;
+    skos:prefLabel "Terra Sigillata"@de , "Terra sigillata"@en ;
+    skos:altLabel "Sigillata"@de , "TS"@de , "Samian ware"@en ;
+    skos:broader ex:keramik .
+
+ex:metall a skos:Concept ;
+    skos:inScheme ex:scheme ;
+    skos:prefLabel "Metall"@de , "Metal"@en ;
+    skos:broader ex:material ;
+    skos:narrower ex:bronze .
+
+ex:bronze a skos:Concept ;
+    skos:inScheme ex:scheme ;
+    skos:prefLabel "Bronze"@de , "Bronze"@en ;
+    skos:broader ex:metall .
+
+# Fehler (3): weder skos:broader noch skos:topConceptOf.
+ex:glas a skos:Concept ;
+    skos:inScheme ex:scheme ;
+    skos:prefLabel "Glas"@de , "Glass"@en .

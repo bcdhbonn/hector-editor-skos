@@ -25,6 +25,13 @@ HECTOR-Editor is a lightweight, responsive desktop application built with Python
 
 ## 🚀 Installation & Usage
 
+### Prebuilt Executables (Windows & macOS)
+Ready-to-use binaries (no Python installation required) are available on the **[GitHub Releases](https://github.com/bcdhbonn/hector-editor-skos/releases/latest)** page:
+- **Windows (x64):** `HECTOR-Editor-Windows-x64.exe`
+- **macOS (Apple Silicon / M1–M4):** `HECTOR-Editor-macOS-arm64.dmg`
+- **macOS (Intel):** `HECTOR-Editor-macOS-x64.dmg`
+
+### Running from Source (Python 3.8+)
 1. Clone this repository:
    ```bash
    git clone https://github.com/bcdhbonn/hector-editor-skos.git
@@ -46,6 +53,15 @@ HECTOR-Editor is a lightweight, responsive desktop application built with Python
 This directory hosts the canonical unified **HECTOR v2.0** SKOS vocabulary at **`vocabularies/hector/hector.ttl`** (9,183 concepts across 9 orthogonal facets, published live at <https://vocabs.bcdh.uni-bonn.de/hector/de/>), along with the historical v1 base vocabularies archived under `vocabularies/legacy/`.
 
 For full documentation of the 9-facet architecture, migration report, and archived legacy files, please refer to **[vocabularies/README.md](vocabularies/README.md)** and **[vocabularies/hector/MIGRATION_AND_CHANGELOG.md](vocabularies/hector/MIGRATION_AND_CHANGELOG.md)**.
+
+---
+
+## 🎓 Workshop & Teaching Materials (`workshop/`)
+
+The **[`workshop/`](workshop/README.md)** folder contains a ready-to-use 60-minute workshop (*Kontrollierte Vokabulare mit SKOS*, in German) including:
+- Presentation slides ([`HECTOR_SKOS_Workshop_Folien.pdf`](workshop/HECTOR_SKOS_Workshop_Folien.pdf))
+- Hands-on exercise sheet ([`HECTOR_SKOS_Workshop_Uebungsblatt.pdf`](workshop/HECTOR_SKOS_Workshop_Uebungsblatt.pdf))
+- Demo vocabulary with 16 concepts and 3 built-in data-quality exercises ([`workshop_fundvokabular.ttl`](workshop/workshop_fundvokabular.ttl))
 
 ---
 
