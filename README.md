@@ -58,10 +58,10 @@ For full documentation of the 9-facet architecture, migration report, and archiv
 
 ## 🎓 Workshop & Teaching Materials (`workshop/`)
 
-The **[`workshop/`](workshop/README.md)** folder contains a ready-to-use 60-minute workshop (*Kontrollierte Vokabulare mit SKOS*, in German) including:
-- Presentation slides ([`HECTOR_SKOS_Workshop_Folien.pdf`](workshop/HECTOR_SKOS_Workshop_Folien.pdf))
-- Hands-on exercise sheet ([`HECTOR_SKOS_Workshop_Uebungsblatt.pdf`](workshop/HECTOR_SKOS_Workshop_Uebungsblatt.pdf))
-- Demo vocabulary with 16 concepts and 3 built-in data-quality exercises ([`workshop_fundvokabular.ttl`](workshop/workshop_fundvokabular.ttl))
+The **[`workshop/`](workshop/README.md)** folder contains a ready-to-use 60-minute workshop (*Controlled Vocabularies with SKOS*) including:
+- Presentation slides ([`HECTOR_SKOS_Workshop_Slides.pdf`](workshop/HECTOR_SKOS_Workshop_Slides.pdf))
+- Hands-on worksheet ([`HECTOR_SKOS_Workshop_Worksheet.pdf`](workshop/HECTOR_SKOS_Workshop_Worksheet.pdf) / [`.docx`](workshop/HECTOR_SKOS_Workshop_Worksheet.docx))
+- Demo vocabulary with 16 concepts and 3 built-in data-quality exercises ([`workshop_vocabulary.ttl`](workshop/workshop_vocabulary.ttl))
 
 ---
 

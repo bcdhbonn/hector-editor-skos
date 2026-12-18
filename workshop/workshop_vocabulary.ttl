@@ -1,0 +1,121 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix ex:   <http://example.org/workshop-vocab/> .
+
+# =====================================================================
+# Demo vocabulary for the workshop "Controlled Vocabularies with SKOS"
+# Bonn Center for Digital Humanities (BCDH), University of Bonn
+#
+# 16 concepts in two facets (Vessel, Material), labels in English and
+# German. Namespace example.org: for training only, no persistent URIs.
+# =====================================================================
+
+ex:scheme a skos:ConceptScheme ;
+    skos:prefLabel "Workshop Finds Vocabulary"@en , "Workshop-Fundvokabular"@de ;
+    skos:hasTopConcept ex:vessel , ex:material .
+
+# ---------------------------------------------------------------------
+# Facet 1: Vessels
+# ---------------------------------------------------------------------
+
+ex:vessel a skos:Concept ;
+    skos:inScheme ex:scheme ;
+    skos:topConceptOf ex:scheme ;
+    skos:prefLabel "Vessel"@en , "Gefäß"@de ;
+    skos:definition "Container for holding, storing or transporting liquids or goods."@en ,
+        "Behälter zur Aufnahme, Aufbewahrung oder zum Transport von Flüssigkeiten oder Gütern."@de ;
+    skos:narrower ex:drinking_vessel , ex:pouring_vessel , ex:storage_vessel , ex:transport_vessel .
+
+ex:drinking_vessel a skos:Concept ;
+    skos:inScheme ex:scheme ;
+    skos:prefLabel "Drinking vessel"@en , "Trinkgefäß"@de ;
+    skos:broader ex:vessel ;
+    skos:narrower ex:beaker , ex:kantharos .
+
+ex:beaker a skos:Concept ;
+    skos:inScheme ex:scheme ;
+    skos:prefLabel "Beaker"@en , "Becher"@de ;
+    skos:altLabel "Cup"@en , "Trinkbecher"@de ;
+    skos:broader ex:drinking_vessel .
+
+ex:kantharos a skos:Concept ;
+    skos:inScheme ex:scheme ;
+    skos:prefLabel "Kantharos"@en , "Kantharos"@de ;
+    skos:altLabel "Cantharus"@en ;
+    skos:definition "Deep drinking cup with two high-swung handles."@en ,
+        "Tiefes Trinkgefäß mit zwei hochgezogenen Henkeln."@de ;
+    skos:broader ex:drinking_vessel .
+
+ex:pouring_vessel a skos:Concept ;
+    skos:inScheme ex:scheme ;
+    skos:prefLabel "Pouring vessel"@en , "Schenkgefäß"@de ;
+    skos:broader ex:vessel ;
+    skos:narrower ex:jug .
+
+ex:jug a skos:Concept ;
+    skos:inScheme ex:scheme ;
+    skos:prefLabel "Jug"@en , "Kanne"@de ;
+    skos:altLabel "Krug"@de ;
+    skos:broader ex:pouring_vessel .
+
+ex:storage_vessel a skos:Concept ;
+    skos:inScheme ex:scheme ;
+    skos:prefLabel "Storage vessel"@en , "Vorratsgefäß"@de ;
+    skos:broader ex:vessel ;
+    skos:narrower ex:amphora .
+
+ex:transport_vessel a skos:Concept ;
+    skos:inScheme ex:scheme ;
+    skos:prefLabel "Transport vessel"@en , "Transportgefäß"@de ;
+    skos:broader ex:vessel ;
+    skos:narrower ex:amphora .
+
+ex:amphora a skos:Concept ;
+    skos:inScheme ex:scheme ;
+    skos:broader ex:storage_vessel , ex:transport_vessel .
+
+ex:dolium a skos:Concept ;
+    skos:inScheme ex:scheme ;
+    skos:prefLabel "Dolium"@en , "Dolium"@de ;
+    skos:altLabel "Large storage jar"@en , "Großes Vorratsgefäß"@de ;
+    skos:definition "Very large, bulbous ceramic storage jar, often partly sunk into the ground."@en ,
+        "Sehr großes, bauchiges Vorratsgefäß aus Keramik, oft teilweise in den Boden eingelassen."@de ;
+    skos:broader ex:storage_vessel .
+
+# ---------------------------------------------------------------------
+# Facet 2: Material
+# ---------------------------------------------------------------------
+
+ex:material a skos:Concept ;
+    skos:inScheme ex:scheme ;
+    skos:topConceptOf ex:scheme ;
+    skos:prefLabel "Material"@en , "Material"@de ;
+    skos:narrower ex:ceramic , ex:metal .
+
+ex:ceramic a skos:Concept ;
+    skos:inScheme ex:scheme ;
+    skos:prefLabel "Ceramic"@en , "Keramik"@de ;
+    skos:altLabel "Pottery"@en , "Ton"@de ;
+    skos:broader ex:material ;
+    skos:narrower ex:terra_sigillata .
+
+ex:terra_sigillata a skos:Concept ;
+    skos:inScheme ex:scheme ;
+    skos:prefLabel "Terra sigillata"@en , "Terra Sigillata"@de ;
+    skos:altLabel "Samian ware"@en , "Sigillata"@de , "TS"@de ;
+    skos:broader ex:ceramic .
+
+ex:metal a skos:Concept ;
+    skos:inScheme ex:scheme ;
+    skos:prefLabel "Metal"@en , "Metall"@de ;
+    skos:broader ex:material ;
+    skos:narrower ex:bronze .
+
+ex:bronze a skos:Concept ;
+    skos:inScheme ex:scheme ;
+    skos:prefLabel "Bronze"@en , "Bronze"@de ;
+    skos:broader ex:metal .
+
+ex:glass a skos:Concept ;
+    skos:inScheme ex:scheme ;
+    skos:prefLabel "Glass"@en , "Glas"@de .

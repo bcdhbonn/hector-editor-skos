@@ -1,42 +1,43 @@
-# Workshop: Kontrollierte Vokabulare mit SKOS & HECTOR-Editor
+# Workshop: Controlled Vocabularies with SKOS & the HECTOR Editor
 
-Materialien für eine 60-minütige Einführung in kontrollierte Vokabulare, den W3C-Standard **SKOS** (*Simple Knowledge Organization System*) und die praktische Arbeit mit dem **HECTOR-Editor** (Bonn Center for Digital Humanities, Universität Bonn / NFDI4Objects).
+Teaching materials for a 60-minute introduction to controlled vocabularies, the W3C **SKOS** (*Simple Knowledge Organization System*) standard, and hands-on vocabulary work with the **HECTOR Editor** (Bonn Center for Digital Humanities, University of Bonn / NFDI4Objects).
 
-## Materialien
+## Materials
 
-| Datei | Inhalt |
+| File | Description |
 | --- | --- |
-| **[HECTOR_SKOS_Workshop_Folien.pdf](HECTOR_SKOS_Workshop_Folien.pdf)** | Präsentationsfolien (16 Folien: Motivation, SKOS-Grundlagen, Fallbeispiel HECTOR, Demo & Übung) |
-| **[HECTOR_SKOS_Workshop_Uebungsblatt.pdf](HECTOR_SKOS_Workshop_Uebungsblatt.pdf)** | 20-minütiges Übungsblatt mit 4 Aufgaben, Zusatzaufgaben, Lösungen & SKOS-Übersicht |
-| **[workshop_fundvokabular.ttl](workshop_fundvokabular.ttl)** | Demo-Vokabular (16 Konzepte in den Facetten *Gefäß* und *Material* inkl. 3 eingebauter Fehler für die Qualitätsprüfung) |
+| **[HECTOR_SKOS_Workshop_Slides.pdf](HECTOR_SKOS_Workshop_Slides.pdf)** | Presentation slides (16 slides: motivation, SKOS fundamentals, HECTOR case study, demonstration & exercise) |
+| **[HECTOR_SKOS_Workshop_Worksheet.pdf](HECTOR_SKOS_Workshop_Worksheet.pdf)** | 20-minute hands-on worksheet (4 tasks, additional tasks, solutions & SKOS reference table) |
+| **[HECTOR_SKOS_Workshop_Worksheet.docx](HECTOR_SKOS_Workshop_Worksheet.docx)** | Editable Word version of the worksheet for local adaptation |
+| **[workshop_vocabulary.ttl](workshop_vocabulary.ttl)** | Demo vocabulary (16 concepts in two facets — *Vessel* and *Material* — with 3 built-in errors for the quality-check exercise) |
 
-## Ablauf der Einheit (60 Minuten)
+## Session Outline (60 minutes)
 
-| Dauer | Abschnitt | Inhalt |
+| Duration | Section | Topic |
 | --- | --- | --- |
-| 10′ | **Motivation** | Terminologische Heterogenität in Fachdaten |
-| 10′ | **SKOS-Grundlagen** | URI, Benennungen (`prefLabel`/`altLabel`), Hierarchie & Polyhierarchie, Definition, Mapping |
-| 5′ | **Fallbeispiel HECTOR** | Facettiertes Vokabular des BCDH (9 Facetten, Postkoordination) |
-| 10′ | **Demonstration** | Laden, Prüfen und Anlegen von Konzepten im HECTOR-Editor |
-| 20′ | **Übung** | Praktische Bearbeitung von `workshop_fundvokabular.ttl` nach Übungsblatt |
-| 5′ | **Diskussion** | Fragen und eigene Anwendungsfälle |
+| 10′ | **Motivation** | Terminological heterogeneity in research data |
+| 10′ | **SKOS fundamentals** | URIs, labels (`prefLabel`/`altLabel`), hierarchy & polyhierarchy, definitions, mappings |
+| 5′ | **Case study: HECTOR** | Faceted vocabulary of the BCDH (9 facets, post-coordination) |
+| 10′ | **Demonstration** | Loading, inspecting and creating concepts in the HECTOR Editor |
+| 20′ | **Exercise** | Editing `workshop_vocabulary.ttl` following the worksheet |
+| 5′ | **Discussion** | Questions and participant use cases |
 
-## Vorbereitung für Teilnehmende
+## Preparation for Participants
 
-### Option A: Fertige Desktop-App (empfohlen, ohne Python-Installation)
-Laden Sie die aktuelle Version für **Windows** oder **macOS** auf der [GitHub-Releases-Seite](https://github.com/bcdhbonn/hector-editor-skos/releases/latest) herunter:
+### Option A: Prebuilt Desktop App (recommended, no Python required)
+Download the latest release for **Windows** or **macOS** from the [GitHub Releases](https://github.com/bcdhbonn/hector-editor-skos/releases/latest) page:
 - **Windows (x64):** `HECTOR-Editor-Windows-x64.exe`
 - **macOS (Apple Silicon / M1–M4):** `HECTOR-Editor-macOS-arm64.dmg`
 - **macOS (Intel):** `HECTOR-Editor-macOS-x64.dmg`
 
-### Option B: Start über Python (ab Python 3.8)
+### Option B: Run from Source (Python 3.8+)
 ```bash
 git clone https://github.com/bcdhbonn/hector-editor-skos.git
 cd hector-editor-skos
 pip install -r requirements.txt
 python hector_editor.py
 ```
-*(Unter Linux ist ggf. Tkinter nachzuinstallieren: `sudo apt install python3-tk`.)*
+*(On Linux, Tkinter may need to be installed separately: `sudo apt install python3-tk`.)*
 
-### Arbeitskopie anlegen
-Erstellen Sie vor Beginn der Übung eine Kopie von [`workshop_fundvokabular.ttl`](workshop_fundvokabular.ttl) (z. B. `mein_vokabular.ttl`) und bearbeiten Sie ausschließlich diese Kopie. **Hinweis:** *Commit Changes / Save Concept* schreibt unmittelbar in die geöffnete `.ttl`-Datei.
+### Working Copy
+Before starting the exercise, make a copy of [`workshop_vocabulary.ttl`](workshop_vocabulary.ttl) (e.g., `my_vocabulary.ttl`) and edit only the copy. **Note:** *Commit Changes / Save Concept* writes directly to the open `.ttl` file and cannot be undone.
